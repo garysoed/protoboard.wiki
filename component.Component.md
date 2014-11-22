@@ -24,7 +24,7 @@ config(Object config)
 
 Configures the component.
 
-<table><tr><td>config</td><td><code>Object</code></td><td>Configuration used to configure the behavior of this component.</td></tr><tr><td>+-- draggable</td><td><code>Boolean</code></td><td>True iff the component should be draggable.</td></tr></table>
+<table></table>
 
 
 ---
