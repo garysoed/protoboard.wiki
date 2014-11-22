@@ -18,6 +18,8 @@ true as a child of this element.
 
 
 ## Methods
+### config
+
 ```javascript
 config(Object config)
 ```

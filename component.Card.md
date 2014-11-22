@@ -19,6 +19,8 @@ front face, add `pb-show-front="true"` to the `pb-c-card`.
 
 
 ## Methods
+### register
+
 ```javascript
 static register(!Document currentDoc, !Element cardTemplate)
 ```
