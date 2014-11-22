@@ -10,7 +10,7 @@ A representation of a card. To use this, create a pb-c-card element with two chi
 - One must have a pb-back class. This is the back face of the card.
 
 By default, the card starts by showing its back. If you want to make it start by showing the 
-front face, add &#x60;pb-show-front=&quot;true&quot;&#x60; to the pb-c-card.
+front face, add `pb-show-front="true"` to the pb-c-card.
 
 ## Constructor
 #### component.Card()
