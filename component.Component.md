@@ -1,0 +1,30 @@
+# component.Component
+
+
+**Extends**: [[<code>PbElement</code>|PbElement]]
+
+**Subclasses**: [[<code>component.Card</code>|component.Card]]
+
+Base class for all components. Classes extending this should call #config at the end of
+createdCallback.
+
+To make a component draggable, user must have an HTML element with a draggable attribute set to
+true as a child of this element.
+
+## Constructor
+#### component.Component()
+
+
+
+
+## Methods
+```javascript
+config(Object config)
+```
+
+Configures the component.
+
+<table><tr><td>config</td><td><code>Object</code></td><td>Configuration used to configure the behavior of this component.</td></tr></table>
+
+
+---
