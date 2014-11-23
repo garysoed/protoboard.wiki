@@ -3,7 +3,7 @@
 
 **Extends**: <code>HTMLElement</code>
 
-**Subclasses**: [[<code>component.Component</code>|component.Component]] [[<code>RectGrid</code>|RectGrid]]
+**Subclasses**: [[<code>component.Component</code>|component.Component]] [[<code>surface.RectGrid</code>|surface.RectGrid]]
 
 Base class of all ProtoBoard elements.
 
