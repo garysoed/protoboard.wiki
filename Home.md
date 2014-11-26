@@ -11,3 +11,4 @@ Classes:
 - [[<code>surface.RectGrid</code>|surface.RectGrid]]
 - [[<code>ui.Context</code>|ui.Context]]
 - [[<code>PbElement</code>|PbElement]]
+- [[<code>Utils</code>|Utils]]

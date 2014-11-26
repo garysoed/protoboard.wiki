@@ -16,10 +16,10 @@ the bag.
 
 
 ## Methods
-### dictribute
+### distribute
 
 ```javascript
-dictribute()
+distribute()
 ```
 
 Begins the distribute process.
