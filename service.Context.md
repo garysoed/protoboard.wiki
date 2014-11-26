@@ -10,6 +10,14 @@ Service that manages the context menu in the app.
 
 
 
+## Properties
+<table>
+<tr>
+<td>EventType.SWITCHED</td>
+<td><code>{string}</code></td>
+<td>Event type fired when the context menu that is opened has switched</td>
+</tr>
+</table>
 
 ## Methods
 ### setActive
