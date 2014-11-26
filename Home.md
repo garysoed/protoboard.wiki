@@ -8,7 +8,7 @@ Classes:
 - [[<code>region.Deck</code>|region.Deck]]
 - [[<code>region.Rect</code>|region.Rect]]
 - [[<code>region.Region</code>|region.Region]]
-- [[<code>Context</code>|Context]]
+- [[<code>service.Context</code>|service.Context]]
 - [[<code>surface.RectGrid</code>|surface.RectGrid]]
 - [[<code>ui.Context</code>|ui.Context]]
 - [[<code>PbElement</code>|PbElement]]
