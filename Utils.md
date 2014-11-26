@@ -77,12 +77,12 @@ condition.
 ### makeGlobal
 
 ```javascript
-makeGlobal(String The, Object= target)
+makeGlobal(String namespace, Object= target)
 ```
 
 Makes the given target to be globally available.
 
-<table><tr><td colspan="1">The</td><td><code>String</code></td><td>namespace of the target. This should be separated by '.'.</td></tr>
+<table><tr><td colspan="1">namespace</td><td><code>String</code></td><td>The namespace of the target. This should be separated by '.'.</td></tr>
 <tr><td colspan="1">target</td><td><code>Object</code>=</td><td>The target object to be made globally available.</td></tr></table>
 
 
