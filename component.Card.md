@@ -28,7 +28,7 @@ static register(!Document currentDoc, !Element cardTemplate)
 Registers `pb-c-card` to the document.
 
 <table><tr><td colspan="1">currentDoc</td><td>!<code>Document</code></td><td>The document object to register the element to.</td></tr>
-<tr><td colspan="1">cardTemplate</td><td>!<code>Element</code></td><td>The template for the `pb-c-card`'s element shadow DOM.</td></tr></table>
+<tr><td colspan="1">cardTemplate</td><td>!<code>Element</code></td><td>The template for the pb-c-card's element shadow DOM.</td></tr></table>
 
 
 ---

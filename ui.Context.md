@@ -17,6 +17,30 @@ Each child of the context menu is a menu item.
 
 
 ## Methods
+### handleContextMenu
+
+```javascript
+handleContextMenu(!Event event)
+```
+
+Handles context menu on the parent element.
+
+<table><tr><td colspan="1">event</td><td>!<code>Event</code></td><td>The event object.</td></tr></table>
+
+
+---
+### handleClick
+
+```javascript
+handleClick(!Event event)
+```
+
+Handles click event in a document.
+
+<table><tr><td colspan="1">event</td><td>!<code>Event</code></td><td>The event object</td></tr></table>
+
+
+---
 ### show
 
 ```javascript
@@ -28,6 +52,18 @@ the menu doesn't go off screen.
 
 <table><tr><td colspan="1">mouseX</td><td><code>Number</code></td><td>The X coordinate to display the menu on.</td></tr>
 <tr><td colspan="1">mouseY</td><td><code>Number</code></td><td>The Y coordinate to display the menu on.</td></tr></table>
+
+
+---
+### hide
+
+```javascript
+hide()
+```
+
+Hides the context menu.
+
+
 
 
 ---

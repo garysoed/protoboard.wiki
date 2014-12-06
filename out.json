@@ -1,0 +1,1109 @@
+{
+	"project": {},
+	"files": {
+		"src/component/card.js": {
+			"name": "src/component/card.js",
+			"modules": {},
+			"classes": {
+				"component.Card": 1
+			},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/component/component.js": {
+			"name": "src/component/component.js",
+			"modules": {},
+			"classes": {
+				"component.Component": 1
+			},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/component/token.js": {
+			"name": "src/component/token.js",
+			"modules": {},
+			"classes": {
+				"component.Token": 1
+			},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/region/bank.js": {
+			"name": "src/region/bank.js",
+			"modules": {},
+			"classes": {
+				"region.Bank": 1
+			},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/region/deck.js": {
+			"name": "src/region/deck.js",
+			"modules": {},
+			"classes": {
+				"region.Deck": 1
+			},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/region/modules.js": {
+			"name": "src/region/modules.js",
+			"modules": {},
+			"classes": {},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/region/rect.js": {
+			"name": "src/region/rect.js",
+			"modules": {},
+			"classes": {
+				"region.Rect": 1
+			},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/region/region.js": {
+			"name": "src/region/region.js",
+			"modules": {},
+			"classes": {
+				"region.Region": 1
+			},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/service/context.js": {
+			"name": "src/service/context.js",
+			"modules": {},
+			"classes": {
+				"service.Context": 1
+			},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/service/distribute.js": {
+			"name": "src/service/distribute.js",
+			"modules": {},
+			"classes": {
+				"service.Distribute": 1
+			},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/service/dragdrop.js": {
+			"name": "src/service/dragdrop.js",
+			"modules": {},
+			"classes": {
+				"service.DragDrop": 1
+			},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/service/preview.js": {
+			"name": "src/service/preview.js",
+			"modules": {},
+			"classes": {
+				"service.Preview": 1
+			},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/surface/modules.js": {
+			"name": "src/surface/modules.js",
+			"modules": {},
+			"classes": {},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/surface/rectgrid.js": {
+			"name": "src/surface/rectgrid.js",
+			"modules": {},
+			"classes": {
+				"surface.RectGrid": 1
+			},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/ui/context.js": {
+			"name": "src/ui/context.js",
+			"modules": {},
+			"classes": {
+				"ui.Context": 1
+			},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/ui/preview.js": {
+			"name": "src/ui/preview.js",
+			"modules": {},
+			"classes": {
+				"ui.Preview": 1
+			},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/ui/previewer.js": {
+			"name": "src/ui/previewer.js",
+			"modules": {},
+			"classes": {
+				"ui.Previewer": 1
+			},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/ui/template.js": {
+			"name": "src/ui/template.js",
+			"modules": {},
+			"classes": {
+				"ui.Template": 1
+			},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/modules.js": {
+			"name": "src/modules.js",
+			"modules": {},
+			"classes": {},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/pbelement.js": {
+			"name": "src/pbelement.js",
+			"modules": {},
+			"classes": {
+				"PbElement": 1
+			},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/utils.js": {
+			"name": "src/utils.js",
+			"modules": {},
+			"classes": {
+				"Utils": 1
+			},
+			"fors": {},
+			"namespaces": {}
+		}
+	},
+	"modules": {},
+	"classes": {
+		"component.Card": {
+			"name": "component.Card",
+			"shortname": "component.Card",
+			"classitems": [],
+			"plugins": [],
+			"extensions": [],
+			"plugin_for": [],
+			"extension_for": [],
+			"file": "src/component/card.js",
+			"line": 16,
+			"description": "A representation of a card. To use this, create a `pb-c-card` element with two child elements:\n- One must have a `pb-front` class. This is the front face of the card.\n- One must have a `pb-back` class. This is the back face of the card.\n\nBy default, the card starts by showing its back. If you want to make it start by showing the \nfront face, add `pb-show-front=\"true\"` to the `pb-c-card`.",
+			"extends": "component.Component"
+		},
+		"component.Component": {
+			"name": "component.Component",
+			"shortname": "component.Component",
+			"classitems": [],
+			"plugins": [],
+			"extensions": [],
+			"plugin_for": [],
+			"extension_for": [],
+			"file": "src/component/component.js",
+			"line": 30,
+			"description": "Base class for all components. Classes extending this should call \n[[#config|component.Component#config]] at the end of `createdCallback`.\n\nTo make a component draggable, user must have an HTML element with a draggable attribute set to\ntrue as a child of this element.",
+			"extends": "PbElement"
+		},
+		"component.Token": {
+			"name": "component.Token",
+			"shortname": "component.Token",
+			"classitems": [],
+			"plugins": [],
+			"extensions": [],
+			"plugin_for": [],
+			"extension_for": [],
+			"file": "src/component/token.js",
+			"line": 9,
+			"description": "A simple movable component with only one state. Examples of token:\n- Chess piece\n- Cubes\n- Damage marker\n\nTo use this, create a `pb-c-token` element with one child element. This child element will be\ndisplayed as the token.",
+			"extends": "component.Component"
+		},
+		"region.Bank": {
+			"name": "region.Bank",
+			"shortname": "region.Bank",
+			"classitems": [],
+			"plugins": [],
+			"extensions": [],
+			"plugin_for": [],
+			"extension_for": [],
+			"file": "src/region/bank.js",
+			"line": 21,
+			"description": "A generic collection of items. To use this, create a `pb-r-bank` element. Set the size of the \nelement by CSS selector: `pb-r-bank::shadow #root`. Any children of this element are considered \nin the bank.\n\nOnly the last child will be visible.",
+			"extends": "region.Region"
+		},
+		"region.Deck": {
+			"name": "region.Deck",
+			"shortname": "region.Deck",
+			"classitems": [],
+			"plugins": [],
+			"extensions": [],
+			"plugin_for": [],
+			"extension_for": [],
+			"file": "src/region/deck.js",
+			"line": 9,
+			"description": "Represents a collection of items that can be sorted. To use this, create a `pb-r-deck` element.\nAny child elements of this class are considered to be in the deck.",
+			"extends": "region.Region"
+		},
+		"region.Rect": {
+			"name": "region.Rect",
+			"shortname": "region.Rect",
+			"classitems": [],
+			"plugins": [],
+			"extensions": [],
+			"plugin_for": [],
+			"extension_for": [],
+			"file": "src/region/rect.js",
+			"line": 9,
+			"description": "An arbitrary rectangular region.",
+			"extends": "region.Region"
+		},
+		"region.Region": {
+			"name": "region.Region",
+			"shortname": "region.Region",
+			"classitems": [],
+			"plugins": [],
+			"extensions": [],
+			"plugin_for": [],
+			"extension_for": [],
+			"file": "src/region/region.js",
+			"line": 61,
+			"description": "Base class of all regions. All regions are drop targets.",
+			"extends": "HTMLElement"
+		},
+		"service.Context": {
+			"name": "service.Context",
+			"shortname": "service.Context",
+			"classitems": [],
+			"plugins": [],
+			"extensions": [],
+			"plugin_for": [],
+			"extension_for": [],
+			"file": "src/service/context.js",
+			"line": 5,
+			"description": "Service that manages the context menu in the app.",
+			"static": 1
+		},
+		"service.Distribute": {
+			"name": "service.Distribute",
+			"shortname": "service.Distribute",
+			"classitems": [],
+			"plugins": [],
+			"extensions": [],
+			"plugin_for": [],
+			"extension_for": [],
+			"file": "src/service/distribute.js",
+			"line": 7,
+			"description": "Service that manages the distributing action.",
+			"static": 1
+		},
+		"service.DragDrop": {
+			"name": "service.DragDrop",
+			"shortname": "service.DragDrop",
+			"classitems": [],
+			"plugins": [],
+			"extensions": [],
+			"plugin_for": [],
+			"extension_for": [],
+			"file": "src/service/dragdrop.js",
+			"line": 3,
+			"description": "Service that keeps track of drag and drop."
+		},
+		"service.Preview": {
+			"name": "service.Preview",
+			"shortname": "service.Preview",
+			"classitems": [],
+			"plugins": [],
+			"extensions": [],
+			"plugin_for": [],
+			"extension_for": [],
+			"file": "src/service/preview.js",
+			"line": 3,
+			"description": "Service that lets the user preview an element on mouse hover.",
+			"static": 1
+		},
+		"surface.RectGrid": {
+			"name": "surface.RectGrid",
+			"shortname": "surface.RectGrid",
+			"classitems": [],
+			"plugins": [],
+			"extensions": [],
+			"plugin_for": [],
+			"extension_for": [],
+			"file": "src/surface/rectgrid.js",
+			"line": 12,
+			"description": "A surface that lays out its components in a grid. To use this, add attributes `pb-row` and\n`pb-col` to the element `pb-s-rectgrid`. These are the number of rows and columns in the grid.\n\nAdd the contents of the grid as children of this element. Use `pb-row` and `pb-col` attributes on\nthem to indicate their positions in the grid.",
+			"extends": "PbElement"
+		},
+		"ui.Context": {
+			"name": "ui.Context",
+			"shortname": "ui.Context",
+			"classitems": [],
+			"plugins": [],
+			"extensions": [],
+			"plugin_for": [],
+			"extension_for": [],
+			"file": "src/ui/context.js",
+			"line": 43,
+			"description": "A context menu. To use this, add `pb-u-context` as a child of the element you want to attach the\nmenu to. When you right click on the parent element, the context menu will open.\n\nEach child of the context menu is a menu item.",
+			"extends": "HTMLElement"
+		},
+		"ui.Preview": {
+			"name": "ui.Preview",
+			"shortname": "ui.Preview",
+			"classitems": [],
+			"plugins": [],
+			"extensions": [],
+			"plugin_for": [],
+			"extension_for": [],
+			"file": "src/ui/preview.js",
+			"line": 5,
+			"description": "Class that contains a preview if the mouse enters the parent element. This will display\nthe children element as preview.",
+			"extends": "PbElement"
+		},
+		"ui.Previewer": {
+			"name": "ui.Previewer",
+			"shortname": "ui.Previewer",
+			"classitems": [],
+			"plugins": [],
+			"extensions": [],
+			"plugin_for": [],
+			"extension_for": [],
+			"file": "src/ui/previewer.js",
+			"line": 5,
+			"description": "Element that displays the innerHTML of the `pb-u-preview` of element currently being hovered \nover. This works in tandem with [[ui.Preview|ui.Preview]] and \n[[service.Preview|service.Preview]].",
+			"extends": "PbElement"
+		},
+		"ui.Template": {
+			"name": "ui.Template",
+			"shortname": "ui.Template",
+			"classitems": [],
+			"plugins": [],
+			"extensions": [],
+			"plugin_for": [],
+			"extension_for": [],
+			"file": "src/ui/template.js",
+			"line": 10,
+			"description": "Contains a handlebars js template. When this element is created, it will process the handlebars\njs template within it and replace itself with the processed templates. To pass in variables into\nthe template, add `data-<name>=\"<var>\"` attributes to the element, where `name` is the key to be\nused in the template, and var is the property name accessible globally.\n\nThis class also registers a `{{#pb-for <from> <to> <step>}}` block helper. This is a simple for\nloop that copies the inner block several times. You can access the index of the loop using the\n`@index` variable."
+		},
+		"PbElement": {
+			"name": "PbElement",
+			"shortname": "PbElement",
+			"classitems": [],
+			"plugins": [],
+			"extensions": [],
+			"plugin_for": [],
+			"extension_for": [],
+			"file": "src/pbelement.js",
+			"line": 3,
+			"description": "Base class of all ProtoBoard elements.",
+			"extends": "HTMLElement"
+		},
+		"Utils": {
+			"name": "Utils",
+			"shortname": "Utils",
+			"classitems": [],
+			"plugins": [],
+			"extensions": [],
+			"plugin_for": [],
+			"extension_for": [],
+			"file": "src/utils.js",
+			"line": 1,
+			"description": "Various miscellaneous utilities.",
+			"static": 1
+		}
+	},
+	"classitems": [
+		{
+			"file": "src/component/card.js",
+			"line": 45,
+			"description": "Registers `pb-c-card` to the document.",
+			"itemtype": "method",
+			"name": "register",
+			"static": 1,
+			"params": [
+				{
+					"name": "currentDoc",
+					"description": "The document object to register the element to.",
+					"type": "!Document"
+				},
+				{
+					"name": "cardTemplate",
+					"description": "The template for the pb-c-card's element shadow DOM.",
+					"type": "!Element"
+				}
+			],
+			"class": "component.Card"
+		},
+		{
+			"file": "src/component/component.js",
+			"line": 42,
+			"description": "For testing only.",
+			"class": "component.Component"
+		},
+		{
+			"file": "src/component/component.js",
+			"line": 51,
+			"description": "Configures the component.",
+			"itemtype": "method",
+			"name": "config",
+			"params": [
+				{
+					"name": "config",
+					"description": "Configuration used to configure the behavior of this component.",
+					"type": "!Object",
+					"props": [
+						{
+							"name": "draggable",
+							"description": "True iff the component should be draggable.",
+							"type": "Boolean"
+						}
+					]
+				}
+			],
+			"class": "component.Component"
+		},
+		{
+			"file": "src/component/token.js",
+			"line": 30,
+			"description": "Registers `pb-c-token` to the document.",
+			"itemtype": "method",
+			"name": "register",
+			"static": 1,
+			"params": [
+				{
+					"name": "currentDoc",
+					"description": "The document object to register the element to.",
+					"type": "!Document"
+				},
+				{
+					"name": "tokenTemplate",
+					"description": "The template for the `pb-c-token`'s shadow DOM.",
+					"type": "!Element"
+				}
+			],
+			"class": "component.Token"
+		},
+		{
+			"file": "src/region/bank.js",
+			"line": 10,
+			"description": "Handles event called when the \"Distribute\" option in the context menu is clicked.",
+			"params": [
+				{
+					"name": "event",
+					"description": "The event object",
+					"type": "!Event"
+				}
+			],
+			"access": "private",
+			"tagname": "",
+			"class": "region.Bank"
+		},
+		{
+			"file": "src/region/bank.js",
+			"line": 44,
+			"description": "Begins the distribute process.",
+			"itemtype": "method",
+			"name": "distribute",
+			"class": "region.Bank"
+		},
+		{
+			"file": "src/region/bank.js",
+			"line": 52,
+			"itemtype": "method",
+			"name": "next",
+			"return": {
+				"description": "The first child of the element.",
+				"type": "Element"
+			},
+			"class": "region.Bank"
+		},
+		{
+			"file": "src/region/bank.js",
+			"line": 60,
+			"description": "Registers `pb-r-bank` to the document.",
+			"itemtype": "method",
+			"name": "register",
+			"static": 1,
+			"params": [
+				{
+					"name": "currentDoc",
+					"description": "The document object to register the element to.",
+					"type": "!Document"
+				},
+				{
+					"name": "bankTemplate",
+					"description": "The template for the `pb-r-bank`'s element shadow DOM.",
+					"type": "!Element"
+				}
+			],
+			"class": "region.Bank"
+		},
+		{
+			"file": "src/region/deck.js",
+			"line": 34,
+			"description": "Shuffles the children of this element.",
+			"itemtype": "method",
+			"name": "shuffle",
+			"class": "region.Deck"
+		},
+		{
+			"file": "src/region/deck.js",
+			"line": 46,
+			"description": "Registers `pb-r-deck` to the document.",
+			"itemtype": "method",
+			"name": "register",
+			"static": 1,
+			"params": [
+				{
+					"name": "currentDoc",
+					"description": "The document object to register the element to.",
+					"type": "!Document"
+				},
+				{
+					"name": "deckTemplate",
+					"description": "The template for the `pb-r-deck`'s element shadow DOM.",
+					"type": "!Element"
+				}
+			],
+			"class": "region.Deck"
+		},
+		{
+			"file": "src/region/modules.js",
+			"line": 1,
+			"description": "References all region files.",
+			"class": "region.Rect"
+		},
+		{
+			"file": "src/region/rect.js",
+			"line": 25,
+			"description": "Registers `pb-r-rect` to the document.",
+			"itemtype": "method",
+			"name": "register",
+			"static": 1,
+			"params": [
+				{
+					"name": "currentDoc",
+					"description": "The document object to register the element to.",
+					"type": "!Document"
+				},
+				{
+					"name": "rectTemplate",
+					"description": "The template for the `pb-r-rect`'s element shadow DOM.",
+					"type": "!Element"
+				}
+			],
+			"class": "region.Rect"
+		},
+		{
+			"file": "src/region/region.js",
+			"line": 68,
+			"class": "region.Region"
+		},
+		{
+			"file": "src/service/context.js",
+			"line": 13,
+			"description": "Sets the given element as the currently active context menu.",
+			"itemtype": "method",
+			"name": "setActive",
+			"params": [
+				{
+					"name": "active",
+					"description": "The currently active context menu.",
+					"type": "Object"
+				}
+			],
+			"class": "service.Context"
+		},
+		{
+			"file": "src/service/context.js",
+			"line": 24,
+			"itemtype": "method",
+			"name": "getActive",
+			"return": {
+				"description": "The currently active context menu, if any.",
+				"type": "Object"
+			},
+			"class": "service.Context"
+		},
+		{
+			"file": "src/service/context.js",
+			"line": 33,
+			"description": "Event type fired when the context menu that is opened has switched",
+			"type": "string",
+			"itemtype": "property",
+			"name": "EventType.SWITCHED",
+			"class": "service.Context"
+		},
+		{
+			"file": "src/service/distribute.js",
+			"line": 15,
+			"description": "Starts the distribution action.",
+			"itemtype": "method",
+			"name": "begin",
+			"params": [
+				{
+					"name": "distributeSource",
+					"description": "Source to distribute the elements from.",
+					"type": "!Bag"
+				}
+			],
+			"class": "service.Distribute"
+		},
+		{
+			"file": "src/service/distribute.js",
+			"line": 29,
+			"description": "Ends the distribution process.",
+			"itemtype": "method",
+			"name": "end",
+			"class": "service.Distribute"
+		},
+		{
+			"file": "src/service/distribute.js",
+			"line": 42,
+			"itemtype": "method",
+			"name": "isActive",
+			"return": {
+				"description": "True iff the distribution is active.",
+				"type": "Boolean"
+			},
+			"class": "service.Distribute"
+		},
+		{
+			"file": "src/service/distribute.js",
+			"line": 50,
+			"itemtype": "method",
+			"name": "next",
+			"return": {
+				"description": "The first child of the distribution source.",
+				"type": "Element"
+			},
+			"class": "service.Distribute"
+		},
+		{
+			"file": "src/service/distribute.js",
+			"line": 59,
+			"description": "Event type dispatched when the distribution is starting.",
+			"type": "string",
+			"itemtype": "property",
+			"name": "EventType.BEGIN",
+			"class": "service.Distribute"
+		},
+		{
+			"file": "src/service/distribute.js",
+			"line": 67,
+			"description": "Event type dispatched when the distribution is ending.",
+			"type": "string",
+			"itemtype": "property",
+			"name": "EventType.END",
+			"class": "service.Distribute"
+		},
+		{
+			"file": "src/service/dragdrop.js",
+			"line": 10,
+			"description": "Last element that was dragged.",
+			"type": "Element",
+			"itemtype": "property",
+			"name": "lastDraggedEl",
+			"class": "service.DragDrop"
+		},
+		{
+			"file": "src/service/dragdrop.js",
+			"line": 18,
+			"description": "Start dragging the given element.",
+			"itemtype": "method",
+			"name": "dragStart",
+			"params": [
+				{
+					"name": "draggedEl",
+					"description": "The element that is dragged.",
+					"type": "!Element"
+				}
+			],
+			"class": "service.DragDrop"
+		},
+		{
+			"file": "src/service/preview.js",
+			"line": 11,
+			"description": "Element that is being previewed, if any.",
+			"type": "Element",
+			"itemtype": "property",
+			"name": "previewedEl",
+			"class": "service.Preview"
+		},
+		{
+			"file": "src/surface/modules.js",
+			"line": 1,
+			"description": "References all surface files.",
+			"class": "surface.RectGrid"
+		},
+		{
+			"file": "src/surface/rectgrid.js",
+			"line": 57,
+			"description": "Returns the element at the given row and column, or null if not found.",
+			"params": [
+				{
+					"name": "row",
+					"description": "The row index of the element to be returned.",
+					"type": "Number"
+				},
+				{
+					"name": "col",
+					"description": "The col index of the element to be returned.",
+					"type": "Number"
+				}
+			],
+			"return": {
+				"description": "The HTML element at the given row and col, or null if not\n    found.",
+				"type": "HTMLElement|null"
+			},
+			"class": "surface.RectGrid"
+		},
+		{
+			"file": "src/surface/rectgrid.js",
+			"line": 70,
+			"description": "Registers `pb-s-rectgrid` to the document.",
+			"itemtype": "method",
+			"name": "register",
+			"static": 1,
+			"params": [
+				{
+					"name": "currentDoc",
+					"description": "The document object to register the element to.",
+					"type": "!Document"
+				},
+				{
+					"name": "gridTemplates",
+					"description": "Object containing template for the `pb-s-rectgrid`'s element \n    shadow DOM.",
+					"type": "!Object",
+					"props": [
+						{
+							"name": "main",
+							"description": "The main template for the element.",
+							"type": "!Element"
+						},
+						{
+							"name": "row",
+							"description": "The template for every row in the grid.",
+							"type": "!Element"
+						},
+						{
+							"name": "col",
+							"description": "The template for every column in the grid.",
+							"type": "!Element"
+						}
+					]
+				}
+			],
+			"class": "surface.RectGrid"
+		},
+		{
+			"file": "src/ui/context.js",
+			"line": 12,
+			"description": "Handles context menu on the parent element.",
+			"itemtype": "method",
+			"name": "handleContextMenu",
+			"params": [
+				{
+					"name": "event",
+					"description": "The event object.",
+					"type": "!Event"
+				}
+			],
+			"access": "private",
+			"tagname": "",
+			"class": "ui.Context"
+		},
+		{
+			"file": "src/ui/context.js",
+			"line": 24,
+			"description": "Handles click event in a document.",
+			"itemtype": "method",
+			"name": "handleClick",
+			"params": [
+				{
+					"name": "event",
+					"description": "The event object",
+					"type": "!Event"
+				}
+			],
+			"access": "private",
+			"tagname": "",
+			"class": "ui.Context"
+		},
+		{
+			"file": "src/ui/context.js",
+			"line": 69,
+			"description": "Displays the context menu at the specified coordinate. The menu will position its anchor so it\nthe menu doesn't go off screen.",
+			"itemtype": "method",
+			"name": "show",
+			"params": [
+				{
+					"name": "mouseX",
+					"description": "The X coordinate to display the menu on.",
+					"type": "Number"
+				},
+				{
+					"name": "mouseY",
+					"description": "The Y coordinate to display the menu on.",
+					"type": "Number"
+				}
+			],
+			"class": "ui.Context"
+		},
+		{
+			"file": "src/ui/context.js",
+			"line": 117,
+			"description": "Hides the context menu.",
+			"itemtype": "method",
+			"name": "hide",
+			"class": "ui.Context"
+		},
+		{
+			"file": "src/ui/context.js",
+			"line": 126,
+			"description": "Registers `pb-u-context` to the document.",
+			"itemtype": "method",
+			"name": "register",
+			"static": 1,
+			"params": [
+				{
+					"name": "currentDoc",
+					"description": "The document object to register the element to.",
+					"type": "!Document"
+				},
+				{
+					"name": "contextTemplate",
+					"description": "The template for the `pb-u-context`'s element shadow DOM.",
+					"type": "!Element"
+				}
+			],
+			"class": "ui.Context"
+		},
+		{
+			"file": "src/ui/preview.js",
+			"line": 56,
+			"description": "Registers `pb-u-preview` to the document.",
+			"itemtype": "method",
+			"name": "register",
+			"static": 1,
+			"class": "ui.Preview"
+		},
+		{
+			"file": "src/ui/previewer.js",
+			"line": 52,
+			"description": "Registers `pb-u-previewer` to the document.",
+			"itemtype": "method",
+			"name": "register",
+			"static": 1,
+			"params": [
+				{
+					"name": "currentDoc",
+					"description": "The document object to register the element to.",
+					"type": "!Document"
+				},
+				{
+					"name": "previewerTemplate",
+					"description": "The template for the `pb-u-previewer`'s element shadow DOM.",
+					"type": "!Element"
+				}
+			],
+			"class": "ui.Previewer"
+		},
+		{
+			"file": "src/ui/template.js",
+			"line": 38,
+			"description": "Registers `pb-u-template` to the document.",
+			"itemtype": "method",
+			"name": "register",
+			"static": 1,
+			"params": [
+				{
+					"name": "currentDoc",
+					"description": "The document object to register the element to.",
+					"type": "!Document"
+				},
+				{
+					"name": "handlebars_ref",
+					"description": "Reference to the Handlebars library.",
+					"type": "!Handlebars"
+				}
+			],
+			"class": "ui.Template"
+		},
+		{
+			"file": "src/modules.js",
+			"line": 1,
+			"description": "References all the modules.",
+			"class": "PbElement"
+		},
+		{
+			"file": "src/pbelement.js",
+			"line": 12,
+			"description": "True iff the element has been created and attached.",
+			"type": "boolean",
+			"itemtype": "property",
+			"name": "isCreated",
+			"class": "PbElement"
+		},
+		{
+			"file": "src/utils.js",
+			"line": 8,
+			"description": "Extracts the given template from the given document.",
+			"itemtype": "method",
+			"name": "extractTemplate",
+			"params": [
+				{
+					"name": "templateQuery",
+					"description": "The query used to obtain the template.",
+					"type": "String"
+				},
+				{
+					"name": "doc",
+					"description": "The document object to obtain the template from.",
+					"type": "!Document"
+				}
+			],
+			"return": {
+				"description": "The node in the template.",
+				"type": "!Node"
+			},
+			"class": "Utils"
+		},
+		{
+			"file": "src/utils.js",
+			"line": 24,
+			"description": "Returns the referenced function, or noop function if the referenced function does not exist.",
+			"itemtype": "method",
+			"name": "nonNullFn",
+			"params": [
+				{
+					"name": "scope",
+					"description": "Object containing the referenced function.",
+					"type": "!Object"
+				},
+				{
+					"name": "name",
+					"description": "Name of the function to return.",
+					"type": "String"
+				}
+			],
+			"return": {
+				"description": "The referenced function, or noop function if the referenced function does\n    not exist.",
+				"type": "!Function"
+			},
+			"class": "Utils"
+		},
+		{
+			"file": "src/utils.js",
+			"line": 37,
+			"description": "Observes the given property on the given object.",
+			"itemtype": "method",
+			"name": "observe",
+			"params": [
+				{
+					"name": "object",
+					"description": "Object to observe changes to.",
+					"type": "!Object"
+				},
+				{
+					"name": "property",
+					"description": "The property name to listen to, or null to listen to all \n    properties.",
+					"type": "String|null"
+				},
+				{
+					"name": "handler",
+					"description": "Handler called when a property has changed. The handler accepts 3\n    arguments: property name, change type, and the old value of the property.",
+					"type": "Function"
+				}
+			],
+			"return": {
+				"description": "The handler used to unobserve the object.",
+				"type": "Function"
+			},
+			"class": "Utils"
+		},
+		{
+			"file": "src/utils.js",
+			"line": 61,
+			"description": "Returns a Promise that waits for the given property of the given object to fulfill the given \ncondition.",
+			"itemtype": "method",
+			"name": "waitFor",
+			"params": [
+				{
+					"name": "object",
+					"description": "Object containing the property to wait for.",
+					"type": "!Object"
+				},
+				{
+					"name": "property",
+					"description": "The name of the property to wait for.",
+					"type": "String"
+				},
+				{
+					"name": "condition",
+					"description": "If Function, this method will call the function with the property value\n    and will wait for the function to return true. Otherwise, this will wait for the property\n    to match this.",
+					"type": "*"
+				}
+			],
+			"class": "Utils"
+		},
+		{
+			"file": "src/utils.js",
+			"line": 114,
+			"description": "Makes the given target to be globally available.",
+			"itemtype": "method",
+			"name": "makeGlobal",
+			"params": [
+				{
+					"name": "namespace",
+					"description": "The namespace of the target. This should be separated by '.'.",
+					"type": "String"
+				},
+				{
+					"name": "target",
+					"description": "The target object to be made globally available.",
+					"type": "Object="
+				}
+			],
+			"class": "Utils"
+		}
+	],
+	"warnings": [
+		{
+			"message": "Missing item type\nFor testing only.",
+			"line": " src/component/component.js:42"
+		},
+		{
+			"message": "Missing item type\nHandles event called when the \"Distribute\" option in the context menu is clicked.",
+			"line": " src/region/bank.js:10"
+		},
+		{
+			"message": "Missing item type\nReferences all region files.",
+			"line": " src/region/modules.js:1"
+		},
+		{
+			"message": "Missing item type",
+			"line": " src/region/region.js:68"
+		},
+		{
+			"message": "Missing item type\nReferences all surface files.",
+			"line": " src/surface/modules.js:1"
+		},
+		{
+			"message": "Missing item type\nReturns the element at the given row and column, or null if not found.",
+			"line": " src/surface/rectgrid.js:57"
+		},
+		{
+			"message": "Missing item type\nReferences all the modules.",
+			"line": " src/modules.js:1"
+		}
+	]
+}

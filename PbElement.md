@@ -3,7 +3,7 @@
 
 **Extends**: <code>HTMLElement</code>
 
-**Subclasses**: [[<code>component.Component</code>|component.Component]] [[<code>surface.RectGrid</code>|surface.RectGrid]]
+**Subclasses**: [[<code>component.Component</code>|component.Component]] [[<code>surface.RectGrid</code>|surface.RectGrid]] [[<code>ui.Preview</code>|ui.Preview]] [[<code>ui.Previewer</code>|ui.Previewer]]
 
 Base class of all ProtoBoard elements.
 
@@ -17,7 +17,7 @@ Base class of all ProtoBoard elements.
 <tr>
 <td>isCreated</td>
 <td><code>boolean</code></td>
-<td>True iff the element has been created.</td>
+<td>True iff the element has been created and attached.</td>
 </tr>
 </table>
 
