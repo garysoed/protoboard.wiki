@@ -10,6 +10,7 @@ Service that manages the distributing action.
 
 
 
+
 ## Properties
 <table>
 <tr>

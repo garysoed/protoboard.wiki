@@ -12,6 +12,7 @@ Base class of all ProtoBoard elements.
 
 
 
+
 ## Properties
 <table>
 <tr>

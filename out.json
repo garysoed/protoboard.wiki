@@ -209,8 +209,8 @@
 			"plugin_for": [],
 			"extension_for": [],
 			"file": "src/component/component.js",
-			"line": 30,
-			"description": "Base class for all components. Classes extending this should call \n[[#config|component.Component#config]] at the end of `createdCallback`.\n\nTo make a component draggable, user must have an HTML element with a draggable attribute set to\ntrue as a child of this element.",
+			"line": 28,
+			"description": "Base class for all components. Classes extending this should call \n[[#config|component.Component#config]] at the end of `createdCallback`.",
 			"extends": "PbElement"
 		},
 		"component.Token": {
@@ -423,7 +423,7 @@
 	"classitems": [
 		{
 			"file": "src/component/card.js",
-			"line": 45,
+			"line": 51,
 			"description": "Registers `pb-c-card` to the document.",
 			"itemtype": "method",
 			"name": "register",
@@ -444,35 +444,57 @@
 		},
 		{
 			"file": "src/component/component.js",
-			"line": 42,
+			"line": 37,
 			"description": "For testing only.",
 			"class": "component.Component"
 		},
 		{
 			"file": "src/component/component.js",
-			"line": 51,
-			"description": "Configures the component.",
+			"line": 46,
+			"description": "Configures the component by reading from the attributes.",
 			"itemtype": "method",
 			"name": "config",
+			"class": "component.Component"
+		},
+		{
+			"file": "src/component/component.js",
+			"line": 61,
+			"description": "Sets the default attribute to the specified value.",
 			"params": [
 				{
-					"name": "config",
-					"description": "Configuration used to configure the behavior of this component.",
-					"type": "!Object",
-					"props": [
-						{
-							"name": "draggable",
-							"description": "True iff the component should be draggable.",
-							"type": "Boolean"
-						}
-					]
+					"name": "name",
+					"description": "Name of the attribute to set.",
+					"type": "String"
+				},
+				{
+					"name": "value",
+					"description": "Value of the attribute to set.",
+					"type": "Object="
 				}
 			],
 			"class": "component.Component"
 		},
 		{
+			"file": "src/component/component.js",
+			"line": 73,
+			"description": "See [[pb-draggable|Component#pb-draggable]]",
+			"type": "{string}",
+			"itemtype": "property",
+			"name": "ATTR_DRAGGABLE",
+			"static": 1,
+			"class": "component.Component"
+		},
+		{
+			"file": "src/component/component.js",
+			"line": 82,
+			"description": "Set to true to make this element draggable.",
+			"itemtype": "attribute",
+			"name": "pb-draggable",
+			"class": "component.Component"
+		},
+		{
 			"file": "src/component/token.js",
-			"line": 30,
+			"line": 33,
 			"description": "Registers `pb-c-token` to the document.",
 			"itemtype": "method",
 			"name": "register",
@@ -1079,7 +1101,11 @@
 	"warnings": [
 		{
 			"message": "Missing item type\nFor testing only.",
-			"line": " src/component/component.js:42"
+			"line": " src/component/component.js:37"
+		},
+		{
+			"message": "Missing item type\nSets the default attribute to the specified value.",
+			"line": " src/component/component.js:61"
 		},
 		{
 			"message": "Missing item type\nHandles event called when the \"Distribute\" option in the context menu is clicked.",

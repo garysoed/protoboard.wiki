@@ -14,6 +14,7 @@ Any child elements of this class are considered to be in the deck.
 
 
 
+
 ## Methods
 ### shuffle
 

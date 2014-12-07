@@ -10,6 +10,7 @@ Service that manages the context menu in the app.
 
 
 
+
 ## Properties
 <table>
 <tr>
