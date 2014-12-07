@@ -478,7 +478,7 @@
 			"file": "src/component/component.js",
 			"line": 73,
 			"description": "Refers to pb-draggable attribute.",
-			"type": "{string}",
+			"type": "string",
 			"itemtype": "property",
 			"name": "ATTR_DRAGGABLE",
 			"static": 1,
