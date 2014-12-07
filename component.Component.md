@@ -14,14 +14,18 @@ Base class for all components. Classes extending this should call
 
 
 ## Attributes
-### pb-draggable
-Set to true to make this element draggable.
+<table>
+<tr>
+<td>pb-draggable</td>
+<td>Set to true to make this element draggable.</td>
+</tr>
+</table>
 
 ## Properties
 <table>
 <tr>
 <td>ATTR_DRAGGABLE</td>
-<td>**Static** <code>{string}</code></td>
+<td><b>Static</b> <code>{string}</code></td>
 <td>See [[pb-draggable|Component#pb-draggable]]</td>
 </tr>
 </table>
