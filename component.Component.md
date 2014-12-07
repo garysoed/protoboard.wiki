@@ -16,7 +16,7 @@ Base class for all components. Classes extending this should call
 ## Attributes
 <table>
 <tr>
-<td>pb-draggable</td>
+<td><code>pb-draggable</code></td>
 <td>Set to true to make this element draggable.</td>
 </tr>
 </table>
@@ -26,7 +26,7 @@ Base class for all components. Classes extending this should call
 <tr>
 <td>ATTR_DRAGGABLE</td>
 <td><b>Static</b> <code>{string}</code></td>
-<td>See [[pb-draggable|Component#Attributes]]</td>
+<td>Refers to pb-draggable attribute.</td>
 </tr>
 </table>
 
