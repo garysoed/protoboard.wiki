@@ -14,10 +14,10 @@ elements.
 
 
 ## Methods
-### \__register__
+### \_\_register\_\_
 
 ```javascript
-static \__register__(!Object ctorProto, !ability.Ability ability)
+static __register__(!Object ctorProto, !ability.Ability ability)
 ```
 
 Registers the given ability to the given constructor.

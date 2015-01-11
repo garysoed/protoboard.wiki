@@ -42,7 +42,7 @@ Supported triggers:
 
 
 ## Methods
-### __getEvent__
+### \_\_getEvent\_\_
 
 ```javascript
 String __getEvent__(ability.Triggerable.TYPES triggerType)
@@ -56,7 +56,7 @@ Returns the event associated with the trigger type.
 **returns** <code>String</code>: The event related to the trigger type.
 
 ---
-### __getTriggers__
+### \_\_getTriggers\_\_
 
 ```javascript
 Object __getTriggers__(!Element el)
@@ -70,7 +70,7 @@ Returns the triggers registered to the given element.
     is triggered by the key.
 
 ---
-### __isRegistered__
+### \_\_isRegistered\_\_
 
 ```javascript
 Boolean __isRegistered__(!Element el, !ability.Triggerable.TYPES triggerType, String abilityName)
@@ -86,7 +86,7 @@ Returns if the element is registered with the given ability.
     given trigger type.
 
 ---
-### __register__
+### \_\_register\_\_
 
 ```javascript
 __register__(!Element el, !ability.Triggerable.TYPES triggerType, ability.Ability ability)
@@ -100,7 +100,7 @@ Registers the given element to trigger the given ability.
 
 
 ---
-### __unregister__
+### \_\_unregister\_\_
 
 ```javascript
 __unregister__(!Element el, !ability.Triggerable.TYPES triggerType)

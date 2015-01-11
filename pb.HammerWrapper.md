@@ -13,7 +13,7 @@ Wrapper around Hammer JS.
 
 
 ## Methods
-### __getHammer__
+### \_\_getHammer\_\_
 
 ```javascript
 !Hammer __getHammer__(!Element el)

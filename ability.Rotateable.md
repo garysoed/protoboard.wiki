@@ -23,7 +23,7 @@ Makes the component rotateable. This adds a transform rotateZ CSS rule to the co
 
 
 ## Methods
-### __setOrientationIndex__
+### \_\_setOrientationIndex\_\_
 
 ```javascript
 __setOrientationIndex__(!Element el, Number index)
