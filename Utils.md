@@ -54,7 +54,8 @@ Observes the given property on the given object.
 <tr><td colspan="1">property</td><td><code>String</code>|<code>null</code></td><td>The property name to listen to, or null to listen to all 
     properties.</td></tr>
 <tr><td colspan="1">handler</td><td><code>Function</code></td><td>Handler called when a property has changed. The handler accepts 3
-    arguments: property name, change type, and the old value of the property.</td></tr></table>
+    arguments: property name, change type, and the old value of the property.
+TODO(gs): Make this work with scopes.</td></tr></table>
 
 **returns** <code>Function</code>: The handler used to unobserve the object.
 
@@ -87,5 +88,36 @@ Makes the given target to be globally available.
 <table><tr><td colspan="1">namespace</td><td><code>String</code></td><td>The namespace of the target. This should be separated by '.'.</td></tr>
 <tr><td colspan="1">target</td><td><code>Object</code>=</td><td>The target object to be made globally available.</td></tr></table>
 
+
+---
+### extendFn
+
+```javascript
+extendFn(Object scope, String name, !Function fn, Boolean callBefore)
+```
+
+Replaces the specified function to call the given function before or after the original 
+function. The given function will be called with the same arguments and scope as the original
+function.
+
+<table><tr><td colspan="1">scope</td><td><code>Object</code></td><td>The object containing the function to replace.</td></tr>
+<tr><td colspan="1">name</td><td><code>String</code></td><td>The name of the function to replace.</td></tr>
+<tr><td colspan="1">fn</td><td>!<code>Function</code></td><td>Function to be called.</td></tr>
+<tr><td colspan="1">callBefore</td><td><code>Boolean</code></td><td>True iff the function should be called before the original 
+    function. Defaults to false.</td></tr></table>
+
+
+---
+### curry
+
+```javascript
+!Function curry(!Function fn)
+```
+
+Makes the given function curried.
+
+<table><tr><td colspan="1">fn</td><td>!<code>Function</code></td><td>The function to be curried.</td></tr></table>
+
+**returns** !<code>Function</code>: The curried function.
 
 ---

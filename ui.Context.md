@@ -10,6 +10,8 @@ menu to. When you right click on the parent element, the context menu will open.
 
 Each child of the context menu is a menu item.
 
+TODO(gs): Redo this with menu polyfill.
+
 ## Constructor
 #### ui.Context()
 

@@ -3,7 +3,7 @@
 
 **Extends**: <code>HTMLElement</code>
 
-**Subclasses**: [[<code>component.Component</code>|component.Component]] [[<code>surface.RectGrid</code>|surface.RectGrid]] [[<code>ui.Preview</code>|ui.Preview]] [[<code>ui.Previewer</code>|ui.Previewer]]
+**Subclasses**: [[<code>component.Component</code>|component.Component]] [[<code>surface.RectGrid</code>|surface.RectGrid]] [[<code>ui.Preview</code>|ui.Preview]] [[<code>ui.Previewer</code>|ui.Previewer]] [[<code>ui.Template</code>|ui.Template]]
 
 Base class of all ProtoBoard elements.
 

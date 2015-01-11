@@ -5,7 +5,7 @@
 
 
 
-An arbitrary rectangular region.
+An arbitrary rectangular region. You can position elements anywhere in this region.
 
 ## Constructor
 #### region.Rect()
@@ -15,6 +15,19 @@ An arbitrary rectangular region.
 
 
 ## Methods
+### trigger
+
+```javascript
+trigger(!Element el, !Event event)
+```
+
+Drop the last dragged element on the given element
+
+<table><tr><td colspan="1">el</td><td>!<code>Element</code></td><td>The element to drop the dragged element into.</td></tr>
+<tr><td colspan="1">event</td><td>!<code>Event</code></td><td>Event object that triggered the call.</td></tr></table>
+
+
+---
 ### register
 
 ```javascript

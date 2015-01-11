@@ -1,6 +1,87 @@
 {
 	"project": {},
 	"files": {
+		"src/ability/abilities.js": {
+			"name": "src/ability/abilities.js",
+			"modules": {},
+			"classes": {
+				"ability.Abilities": 1
+			},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/ability/ability.js": {
+			"name": "src/ability/ability.js",
+			"modules": {},
+			"classes": {
+				"ability.Ability": 1
+			},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/ability/contextable.js": {
+			"name": "src/ability/contextable.js",
+			"modules": {},
+			"classes": {
+				"ability.Contextable": 1
+			},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/ability/draggable.js": {
+			"name": "src/ability/draggable.js",
+			"modules": {},
+			"classes": {
+				"ability.Draggable": 1
+			},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/ability/droppable.js": {
+			"name": "src/ability/droppable.js",
+			"modules": {},
+			"classes": {
+				"ability.Droppable": 1
+			},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/ability/rotateable.js": {
+			"name": "src/ability/rotateable.js",
+			"modules": {},
+			"classes": {
+				"ability.Rotateable": 1
+			},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/ability/shuffleable.js": {
+			"name": "src/ability/shuffleable.js",
+			"modules": {},
+			"classes": {
+				"ability.Shuffleable": 1
+			},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/ability/toggleable.js": {
+			"name": "src/ability/toggleable.js",
+			"modules": {},
+			"classes": {
+				"ability.Toggleable": 1
+			},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/ability/triggerable.js": {
+			"name": "src/ability/triggerable.js",
+			"modules": {},
+			"classes": {
+				"ability.Triggerable": 1
+			},
+			"fors": {},
+			"namespaces": {}
+		},
 		"src/component/card.js": {
 			"name": "src/component/card.js",
 			"modules": {},
@@ -28,11 +109,11 @@
 			"fors": {},
 			"namespaces": {}
 		},
-		"src/region/bank.js": {
-			"name": "src/region/bank.js",
+		"src/region/bag.js": {
+			"name": "src/region/bag.js",
 			"modules": {},
 			"classes": {
-				"region.Bank": 1
+				"region.Bag": 1
 			},
 			"fors": {},
 			"namespaces": {}
@@ -67,15 +148,6 @@
 			"modules": {},
 			"classes": {
 				"region.Region": 1
-			},
-			"fors": {},
-			"namespaces": {}
-		},
-		"src/service/context.js": {
-			"name": "src/service/context.js",
-			"modules": {},
-			"classes": {
-				"service.Context": 1
 			},
 			"fors": {},
 			"namespaces": {}
@@ -123,15 +195,6 @@
 			"fors": {},
 			"namespaces": {}
 		},
-		"src/ui/context.js": {
-			"name": "src/ui/context.js",
-			"modules": {},
-			"classes": {
-				"ui.Context": 1
-			},
-			"fors": {},
-			"namespaces": {}
-		},
 		"src/ui/preview.js": {
 			"name": "src/ui/preview.js",
 			"modules": {},
@@ -155,6 +218,24 @@
 			"modules": {},
 			"classes": {
 				"ui.Template": 1
+			},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/events.js": {
+			"name": "src/events.js",
+			"modules": {},
+			"classes": {
+				"Events": 1
+			},
+			"fors": {},
+			"namespaces": {}
+		},
+		"src/hammerwrapper.js": {
+			"name": "src/hammerwrapper.js",
+			"modules": {},
+			"classes": {
+				"pb.HammerWrapper": 1
 			},
 			"fors": {},
 			"namespaces": {}
@@ -187,6 +268,125 @@
 	},
 	"modules": {},
 	"classes": {
+		"ability.Abilities": {
+			"name": "ability.Abilities",
+			"shortname": "ability.Abilities",
+			"classitems": [],
+			"plugins": [],
+			"extensions": [],
+			"plugin_for": [],
+			"extension_for": [],
+			"file": "src/ability/abilities.js",
+			"line": 10,
+			"description": "Entry point to add any abilities to custom elements. Note that this only works on custom\nelements.",
+			"static": 1
+		},
+		"ability.Ability": {
+			"name": "ability.Ability",
+			"shortname": "ability.Ability",
+			"classitems": [],
+			"plugins": [],
+			"extensions": [],
+			"plugin_for": [],
+			"extension_for": [],
+			"file": "src/ability/ability.js",
+			"line": 3,
+			"description": "Base class for all abilities.",
+			"static": 1
+		},
+		"ability.Contextable": {
+			"name": "ability.Contextable",
+			"shortname": "ability.Contextable",
+			"classitems": [],
+			"plugins": [],
+			"extensions": [],
+			"plugin_for": [],
+			"extension_for": [],
+			"file": "src/ability/contextable.js",
+			"line": 5,
+			"description": "Provides decorator to show context menu on an element. To use this, pass a configuration object\ninto the constructor. The configuration object determines the structure of the menu. The key of\nthe object is the label to be shown on the menu. The value can be any of the following:\n- ability.Ability object: This will display the label as a menu item which triggers the ability\n  when clicked.\n- undefined: This will display a horizontal line. The label's value is ignored.\n- Configuration object: This will use the label as a menu item to open a submenu specified by the\n  given configuration.\n\nTODO(gs): Maybe change the config to take an array of objects?",
+			"static": 1,
+			"extends": "ability.Ability"
+		},
+		"ability.Draggable": {
+			"name": "ability.Draggable",
+			"shortname": "ability.Draggable",
+			"classitems": [],
+			"plugins": [],
+			"extensions": [],
+			"plugin_for": [],
+			"extension_for": [],
+			"file": "src/ability/draggable.js",
+			"line": 9,
+			"description": "Provides decorator to make an element draggable. Use [[Abilities|ability.Abilities]] to decorate\nthe element. Note that these methods should be called with the element to be decorated as the\nscope.",
+			"static": 1,
+			"extends": "ability.Ability"
+		},
+		"ability.Droppable": {
+			"name": "ability.Droppable",
+			"shortname": "ability.Droppable",
+			"classitems": [],
+			"plugins": [],
+			"extensions": [],
+			"plugin_for": [],
+			"extension_for": [],
+			"file": "src/ability/droppable.js",
+			"line": 9,
+			"description": "Provides decorator to make an element be a drop target for drag and drop.",
+			"static": 1,
+			"extends": "ability.Ability"
+		},
+		"ability.Rotateable": {
+			"name": "ability.Rotateable",
+			"shortname": "ability.Rotateable",
+			"classitems": [],
+			"plugins": [],
+			"extensions": [],
+			"plugin_for": [],
+			"extension_for": [],
+			"file": "src/ability/rotateable.js",
+			"line": 6,
+			"description": "Makes the component rotateable. This adds a transform rotateZ CSS rule to the component.",
+			"extends": "ability.Ability"
+		},
+		"ability.Shuffleable": {
+			"name": "ability.Shuffleable",
+			"shortname": "ability.Shuffleable",
+			"classitems": [],
+			"plugins": [],
+			"extensions": [],
+			"plugin_for": [],
+			"extension_for": [],
+			"file": "src/ability/shuffleable.js",
+			"line": 6,
+			"extends": "ability.Ability"
+		},
+		"ability.Toggleable": {
+			"name": "ability.Toggleable",
+			"shortname": "ability.Toggleable",
+			"classitems": [],
+			"plugins": [],
+			"extensions": [],
+			"plugin_for": [],
+			"extension_for": [],
+			"file": "src/ability/toggleable.js",
+			"line": 32,
+			"static": 1,
+			"extends": "ability.Ability"
+		},
+		"ability.Triggerable": {
+			"name": "ability.Triggerable",
+			"shortname": "ability.Triggerable",
+			"classitems": [],
+			"plugins": [],
+			"extensions": [],
+			"plugin_for": [],
+			"extension_for": [],
+			"file": "src/ability/triggerable.js",
+			"line": 6,
+			"description": "Provides triggers to abilities supported by the app. Normally you don't need to register this to\nthe app. [[ability.Abilities|ability.Abilities]] should do this for you.\n\nTo use this class, add the trigger as an attribute name, and the name of the ability as its \nvalue.\n\nSupported triggers:\n- `pb-click`: Triggers when the element is clicked.\n- `pb-dblclick`: Triggers when the element is double clicked.",
+			"extends": "ability.Ability"
+		},
 		"component.Card": {
 			"name": "component.Card",
 			"shortname": "component.Card",
@@ -197,7 +397,7 @@
 			"extension_for": [],
 			"file": "src/component/card.js",
 			"line": 16,
-			"description": "A representation of a card. To use this, create a `pb-c-card` element with two child elements:\n- One must have a `pb-front` class. This is the front face of the card.\n- One must have a `pb-back` class. This is the back face of the card.\n\nBy default, the card starts by showing its back. If you want to make it start by showing the \nfront face, add `pb-show-front=\"true\"` to the `pb-c-card`.",
+			"description": "A representation of a card. To use this, create a `pb-c-card` element with two child elements:\n- One must have a `pb-front` class. This is the front face of the card.\n- One must have a `pb-back` class. This is the back face of the card.\n\nBy default, the card starts by showing its back. If you want to make it start by showing the \nfront face, add `pb-showfront=\"true\"` to the `pb-c-card`.",
 			"extends": "component.Component"
 		},
 		"component.Component": {
@@ -209,8 +409,8 @@
 			"plugin_for": [],
 			"extension_for": [],
 			"file": "src/component/component.js",
-			"line": 28,
-			"description": "Base class for all components. Classes extending this should call \n[[#config|component.Component#config]] at the end of `createdCallback`.",
+			"line": 5,
+			"description": "Base class for all components.",
 			"extends": "PbElement"
 		},
 		"component.Token": {
@@ -222,21 +422,21 @@
 			"plugin_for": [],
 			"extension_for": [],
 			"file": "src/component/token.js",
-			"line": 9,
+			"line": 11,
 			"description": "A simple movable component with only one state. Examples of token:\n- Chess piece\n- Cubes\n- Damage marker\n\nTo use this, create a `pb-c-token` element with one child element. This child element will be\ndisplayed as the token.",
 			"extends": "component.Component"
 		},
-		"region.Bank": {
-			"name": "region.Bank",
-			"shortname": "region.Bank",
+		"region.Bag": {
+			"name": "region.Bag",
+			"shortname": "region.Bag",
 			"classitems": [],
 			"plugins": [],
 			"extensions": [],
 			"plugin_for": [],
 			"extension_for": [],
-			"file": "src/region/bank.js",
-			"line": 21,
-			"description": "A generic collection of items. To use this, create a `pb-r-bank` element. Set the size of the \nelement by CSS selector: `pb-r-bank::shadow #root`. Any children of this element are considered \nin the bank.\n\nOnly the last child will be visible.",
+			"file": "src/region/bag.js",
+			"line": 9,
+			"description": "A collection of components. You cannot see the component until you drag one out of it.\n\nTo make a bag, create a `pb-r-bag` element. You can override the content of the placeholder by\ncreating a child element with a `pb-placeholder-content` attribute. This element will be used for\nthe placeholder content.",
 			"extends": "region.Region"
 		},
 		"region.Deck": {
@@ -248,7 +448,7 @@
 			"plugin_for": [],
 			"extension_for": [],
 			"file": "src/region/deck.js",
-			"line": 9,
+			"line": 16,
 			"description": "Represents a collection of items that can be sorted. To use this, create a `pb-r-deck` element.\nAny child elements of this class are considered to be in the deck.",
 			"extends": "region.Region"
 		},
@@ -261,8 +461,8 @@
 			"plugin_for": [],
 			"extension_for": [],
 			"file": "src/region/rect.js",
-			"line": 9,
-			"description": "An arbitrary rectangular region.",
+			"line": 15,
+			"description": "An arbitrary rectangular region. You can position elements anywhere in this region.",
 			"extends": "region.Region"
 		},
 		"region.Region": {
@@ -274,22 +474,9 @@
 			"plugin_for": [],
 			"extension_for": [],
 			"file": "src/region/region.js",
-			"line": 61,
+			"line": 17,
 			"description": "Base class of all regions. All regions are drop targets.",
 			"extends": "HTMLElement"
-		},
-		"service.Context": {
-			"name": "service.Context",
-			"shortname": "service.Context",
-			"classitems": [],
-			"plugins": [],
-			"extensions": [],
-			"plugin_for": [],
-			"extension_for": [],
-			"file": "src/service/context.js",
-			"line": 5,
-			"description": "Service that manages the context menu in the app.",
-			"static": 1
 		},
 		"service.Distribute": {
 			"name": "service.Distribute",
@@ -313,7 +500,7 @@
 			"plugin_for": [],
 			"extension_for": [],
 			"file": "src/service/dragdrop.js",
-			"line": 3,
+			"line": 8,
 			"description": "Service that keeps track of drag and drop."
 		},
 		"service.Preview": {
@@ -342,19 +529,6 @@
 			"description": "A surface that lays out its components in a grid. To use this, add attributes `pb-row` and\n`pb-col` to the element `pb-s-rectgrid`. These are the number of rows and columns in the grid.\n\nAdd the contents of the grid as children of this element. Use `pb-row` and `pb-col` attributes on\nthem to indicate their positions in the grid.",
 			"extends": "PbElement"
 		},
-		"ui.Context": {
-			"name": "ui.Context",
-			"shortname": "ui.Context",
-			"classitems": [],
-			"plugins": [],
-			"extensions": [],
-			"plugin_for": [],
-			"extension_for": [],
-			"file": "src/ui/context.js",
-			"line": 43,
-			"description": "A context menu. To use this, add `pb-u-context` as a child of the element you want to attach the\nmenu to. When you right click on the parent element, the context menu will open.\n\nEach child of the context menu is a menu item.",
-			"extends": "HTMLElement"
-		},
 		"ui.Preview": {
 			"name": "ui.Preview",
 			"shortname": "ui.Preview",
@@ -364,7 +538,7 @@
 			"plugin_for": [],
 			"extension_for": [],
 			"file": "src/ui/preview.js",
-			"line": 5,
+			"line": 7,
 			"description": "Class that contains a preview if the mouse enters the parent element. This will display\nthe children element as preview.",
 			"extends": "PbElement"
 		},
@@ -391,7 +565,34 @@
 			"extension_for": [],
 			"file": "src/ui/template.js",
 			"line": 10,
-			"description": "Contains a handlebars js template. When this element is created, it will process the handlebars\njs template within it and replace itself with the processed templates. To pass in variables into\nthe template, add `data-<name>=\"<var>\"` attributes to the element, where `name` is the key to be\nused in the template, and var is the property name accessible globally.\n\nThis class also registers a `{{#pb-for <from> <to> <step>}}` block helper. This is a simple for\nloop that copies the inner block several times. You can access the index of the loop using the\n`@index` variable."
+			"description": "Contains a handlebars js template. When this element is created, it will process the handlebars\njs template within it and replace itself with the processed templates. To pass in variables into\nthe template, add `data-<name>=\"<var>\"` attributes to the element, where `name` is the key to be\nused in the template, and var is the property name accessible globally.\n\nThis class also registers a `{{#pb-for <from> <to> <step>}}` block helper. This is a simple for\nloop that copies the inner block several times. You can access the index of the loop using the\n`@index` variable.",
+			"extends": "PbElement"
+		},
+		"Events": {
+			"name": "Events",
+			"shortname": "Events",
+			"classitems": [],
+			"plugins": [],
+			"extensions": [],
+			"plugin_for": [],
+			"extension_for": [],
+			"file": "src/events.js",
+			"line": 3,
+			"description": "Utility class to register / unregister events easily.",
+			"static": 1
+		},
+		"pb.HammerWrapper": {
+			"name": "pb.HammerWrapper",
+			"shortname": "pb.HammerWrapper",
+			"classitems": [],
+			"plugins": [],
+			"extensions": [],
+			"plugin_for": [],
+			"extension_for": [],
+			"file": "src/hammerwrapper.js",
+			"line": 3,
+			"description": "Wrapper around Hammer JS.",
+			"static": 1
 		},
 		"PbElement": {
 			"name": "PbElement",
@@ -422,8 +623,921 @@
 	},
 	"classitems": [
 		{
-			"file": "src/component/card.js",
+			"file": "src/ability/abilities.js",
+			"line": 19,
+			"description": "Registers the given ability to the given constructor.",
+			"itemtype": "method",
+			"name": "__register__",
+			"params": [
+				{
+					"name": "ctorProto",
+					"description": "The prototype of the constructor to register to.",
+					"type": "!Object"
+				},
+				{
+					"name": "ability",
+					"description": "The ability to register.",
+					"type": "!ability.Ability"
+				}
+			],
+			"access": "private",
+			"tagname": "",
+			"static": 1,
+			"class": "ability.Abilities"
+		},
+		{
+			"file": "src/ability/abilities.js",
+			"line": 60,
+			"description": "Configures the given constructor to add abilities. This only works if the constructor is used\nfor custom elements.\n\nLook at other classes in ability module to see what are supported.",
+			"itemtype": "method",
+			"name": "config",
+			"params": [
+				{
+					"name": "ctor",
+					"description": "Constructor of the element to add the abilities to.",
+					"type": "!Function"
+				},
+				{
+					"name": "cfg",
+					"description": "Map with the trigger type as the key, and ability\n   to be triggered as the value.",
+					"type": "!Map.<string, ability.Ability>"
+				},
+				{
+					"name": "contextual",
+					"description": "Array of abilities to show on the context menu.",
+					"type": "Array.<ability.Ability>"
+				},
+				{
+					"name": "abilities",
+					"description": "Other abilities to register.",
+					"type": "ability.Ability",
+					"optional": true,
+					"multiple": true
+				}
+			],
+			"static": 1,
+			"class": "ability.Abilities"
+		},
+		{
+			"file": "src/ability/ability.js",
+			"line": 11,
+			"description": "Sets the default value of the given element.",
+			"itemtype": "method",
+			"name": "setDefaultValue",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element whose default value should be set.",
+					"type": "!Element"
+				}
+			],
+			"class": "ability.Ability"
+		},
+		{
+			"file": "src/ability/ability.js",
+			"line": 19,
+			"description": "Called when an attribute was changed.",
+			"itemtype": "method",
+			"name": "attributeChangedCallback",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element whose attribute was changed.",
+					"type": "!Element"
+				},
+				{
+					"name": "name",
+					"description": "The name of the attribute that was changed.",
+					"type": "String"
+				},
+				{
+					"name": "oldValue",
+					"description": "The old value of the attribute.",
+					"type": "Object="
+				},
+				{
+					"name": "newValue",
+					"description": "The new value of the attribute.",
+					"type": "Object="
+				}
+			],
+			"class": "ability.Ability"
+		},
+		{
+			"file": "src/ability/ability.js",
+			"line": 30,
+			"description": "Called when the element is attached to the document.",
+			"itemtype": "method",
+			"name": "attachedCallback",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element that was attached.",
+					"type": "!Element"
+				}
+			],
+			"class": "ability.Ability"
+		},
+		{
+			"file": "src/ability/ability.js",
+			"line": 38,
+			"description": "Called when the element is detached from the document.",
+			"itemtype": "method",
+			"name": "detachedCallback",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element that was detached.",
+					"type": "!Element"
+				}
+			],
+			"class": "ability.Ability"
+		},
+		{
+			"file": "src/ability/ability.js",
+			"line": 46,
+			"description": "Triggers the effect of the ability on the given element.",
+			"itemtype": "method",
+			"name": "trigger",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element to trigger the ability on.",
+					"type": "!Element"
+				}
+			],
+			"class": "ability.Ability"
+		},
+		{
+			"file": "src/ability/ability.js",
+			"line": 54,
+			"description": "The name of the ability.",
+			"itemtype": "attribute",
+			"name": "name",
+			"type": "string",
+			"class": "ability.Ability"
+		},
+		{
+			"file": "src/ability/contextable.js",
+			"line": 33,
+			"is_constructor": 1,
+			"params": [
+				{
+					"name": "config",
+					"description": "The configuration object to describe the menu. See the class' \n   description for this.",
+					"type": "Object"
+				}
+			],
+			"class": "ability.Contextable"
+		},
+		{
+			"file": "src/ability/contextable.js",
+			"line": 79,
+			"description": "Creates the context menu and append it to the element.",
+			"itemtype": "method",
+			"name": "setDefaultValue",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element whose default value should be set.",
+					"type": "!Element"
+				}
+			],
+			"class": "ability.Contextable"
+		},
+		{
+			"file": "src/ability/contextable.js",
+			"line": 102,
+			"description": "The name of the ability.",
+			"itemtype": "attribute",
+			"name": "name",
+			"type": "string",
+			"class": "ability.Contextable"
+		},
+		{
+			"file": "src/ability/draggable.js",
+			"line": 19,
+			"description": "Set to true to make this element draggable.",
+			"itemtype": "attribute",
+			"name": "pb-draggable",
+			"class": "ability.Draggable"
+		},
+		{
+			"file": "src/ability/draggable.js",
+			"line": 36,
+			"is_constructor": 1,
+			"params": [
+				{
+					"name": "defaultValue",
+					"description": "Default value of the element. True iff the element should be\n    enabled by default.",
+					"type": "Boolean"
+				}
+			],
+			"class": "ability.Draggable"
+		},
+		{
+			"file": "src/ability/draggable.js",
+			"line": 78,
+			"description": "Sets the default value of the given element.",
+			"itemtype": "method",
+			"name": "setDefaultValue",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element whose default value should be set.",
+					"type": "!Element"
+				}
+			],
+			"class": "ability.Draggable"
+		},
+		{
+			"file": "src/ability/draggable.js",
+			"line": 90,
+			"description": "Handles attribute change.",
+			"itemtype": "method",
+			"name": "attributeChangedCallback",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element whose attribute was changed.",
+					"type": "!Element"
+				},
+				{
+					"name": "name",
+					"description": "Name of the attribute that was changed.",
+					"type": "String"
+				},
+				{
+					"name": "oldValue",
+					"description": "Old value of the changed attribute.",
+					"type": "String"
+				},
+				{
+					"name": "newValue",
+					"description": "New value of the changed attribute.",
+					"type": "String"
+				}
+			],
+			"class": "ability.Draggable"
+		},
+		{
+			"file": "src/ability/draggable.js",
+			"line": 110,
+			"description": "Handles registration when the element is attached to the document.",
+			"itemtype": "method",
+			"name": "attachedCallback",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element that was attached.",
+					"type": "!Element"
+				}
+			],
+			"class": "ability.Draggable"
+		},
+		{
+			"file": "src/ability/draggable.js",
+			"line": 122,
+			"description": "Handles unregistration when the element is detached from the document.",
+			"itemtype": "method",
+			"name": "detachedCallback",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element that was detached.",
+					"type": "!Element"
+				}
+			],
+			"class": "ability.Draggable"
+		},
+		{
+			"file": "src/ability/draggable.js",
+			"line": 132,
+			"description": "Returns the element that will be moved, if the given element were to be dragged and dropped.",
+			"itemtype": "method",
+			"name": "getMovedElement",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element that is dragged.",
+					"type": "!Element"
+				}
+			],
+			"return": {
+				"description": "The element that will be moved if the given element was dragged and dropped.",
+				"type": "!Element"
+			},
+			"class": "ability.Draggable"
+		},
+		{
+			"file": "src/ability/draggable.js",
+			"line": 143,
+			"description": "The name of the ability.",
+			"itemtype": "attribute",
+			"name": "name",
+			"type": "string",
+			"class": "ability.Draggable"
+		},
+		{
+			"file": "src/ability/droppable.js",
+			"line": 81,
+			"description": "Sets the default value of the given element.",
+			"itemtype": "method",
+			"name": "setDefaultValue",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element whose default value should be set.",
+					"type": "!Element"
+				}
+			],
+			"class": "ability.Droppable"
+		},
+		{
+			"file": "src/ability/droppable.js",
+			"line": 93,
+			"description": "Handles attribute change.",
+			"itemtype": "method",
+			"name": "attributeChangedCallback",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element whose attribute was changed.",
+					"type": "!Element"
+				},
+				{
+					"name": "name",
+					"description": "Name of the attribute that was changed.",
+					"type": "String"
+				},
+				{
+					"name": "oldValue",
+					"description": "Old value of the changed attribute.",
+					"type": "String"
+				},
+				{
+					"name": "newValue",
+					"description": "New value of the changed attribute.",
+					"type": "String"
+				}
+			],
+			"class": "ability.Droppable"
+		},
+		{
+			"file": "src/ability/droppable.js",
+			"line": 113,
+			"description": "Handles registration when the element is attached to the document.",
+			"itemtype": "method",
+			"name": "attachedCallback",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element that was attached.",
+					"type": "!Element"
+				}
+			],
+			"class": "ability.Droppable"
+		},
+		{
+			"file": "src/ability/droppable.js",
+			"line": 125,
+			"description": "Handles unregistration when the element is detached from the document.",
+			"itemtype": "method",
+			"name": "detachedCallback",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element that was detached.",
+					"type": "!Element"
+				}
+			],
+			"class": "ability.Droppable"
+		},
+		{
+			"file": "src/ability/droppable.js",
+			"line": 135,
+			"description": "Returns the element that will be moved, if the given element were to be dragged and dropped.",
+			"itemtype": "method",
+			"name": "getMovedElement",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element that is dragged.",
+					"type": "!Element"
+				}
+			],
+			"return": {
+				"description": "The element that will be moved if the given element was dragged and dropped.",
+				"type": "!Element"
+			},
+			"class": "ability.Droppable"
+		},
+		{
+			"file": "src/ability/droppable.js",
+			"line": 146,
+			"description": "Drop the last dragged element on the given element",
+			"itemtype": "method",
+			"name": "trigger",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element to drop the dragged element into.",
+					"type": "!Element"
+				},
+				{
+					"name": "event",
+					"description": "Event object that triggered the call.",
+					"type": "!Event"
+				}
+			],
+			"class": "ability.Droppable"
+		},
+		{
+			"file": "src/ability/droppable.js",
+			"line": 169,
+			"description": "The name of the ability.",
+			"itemtype": "attribute",
+			"name": "name",
+			"type": "string",
+			"class": "ability.Droppable"
+		},
+		{
+			"file": "src/ability/rotateable.js",
+			"line": 34,
+			"description": "Sets the orientation index of the given element to the given value. This only updates\nthe pb-orientation-index attribute value.",
+			"itemtype": "method",
+			"name": "__setOrientationIndex__",
+			"params": [
+				{
+					"name": "el",
+					"description": "The Element to set the orientation index of.",
+					"type": "!Element"
+				},
+				{
+					"name": "index",
+					"description": "The orientation index to set to",
+					"type": "Number"
+				}
+			],
+			"access": "private",
+			"tagname": "",
+			"class": "ability.Rotateable"
+		},
+		{
+			"file": "src/ability/rotateable.js",
+			"line": 59,
+			"is_constructor": 1,
+			"params": [
+				{
+					"name": "defaultOrientations",
+					"description": "Array of default orientations, in degrees.",
+					"type": "Array.<number>"
+				},
+				{
+					"name": "defaultIndex",
+					"description": "The index of the default orientation.",
+					"type": "Number"
+				}
+			],
+			"class": "ability.Rotateable"
+		},
+		{
+			"file": "src/ability/rotateable.js",
+			"line": 69,
+			"description": "Sets the default value of the given element.",
+			"itemtype": "method",
+			"name": "setDefaultValue",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element whose default value should be set.",
+					"type": "!Element"
+				}
+			],
+			"class": "ability.Rotateable"
+		},
+		{
+			"file": "src/ability/rotateable.js",
+			"line": 85,
+			"description": "Handles attribute change.",
+			"itemtype": "method",
+			"name": "attributeChangedCallback",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element whose attribute was changed.",
+					"type": "!Element"
+				},
+				{
+					"name": "name",
+					"description": "Name of the attribute that was changed.",
+					"type": "String"
+				},
+				{
+					"name": "oldValue",
+					"description": "Old value of the changed attribute.",
+					"type": "String"
+				},
+				{
+					"name": "newValue",
+					"description": "New value of the changed attribute.",
+					"type": "String"
+				}
+			],
+			"class": "ability.Rotateable"
+		},
+		{
+			"file": "src/ability/rotateable.js",
+			"line": 106,
+			"description": "Change the orientation of the element.",
+			"itemtype": "method",
+			"name": "trigger",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element to trigger the ability on.",
+					"type": "!Element"
+				}
+			],
+			"class": "ability.Rotateable"
+		},
+		{
+			"file": "src/ability/rotateable.js",
+			"line": 116,
+			"description": "The name of the ability.",
+			"itemtype": "attribute",
+			"name": "name",
+			"type": "string",
+			"class": "ability.Rotateable"
+		},
+		{
+			"file": "src/ability/shuffleable.js",
+			"line": 18,
+			"is_constructor": 1,
+			"params": [
+				{
+					"name": "defaultEnabled",
+					"description": "True iff this ability should be enabled by default. Defaults\n    to true.",
+					"type": "Boolean="
+				}
+			],
+			"class": "ability.Shuffleable"
+		},
+		{
+			"file": "src/ability/shuffleable.js",
+			"line": 27,
+			"description": "Sets the default value of the given element.",
+			"itemtype": "method",
+			"name": "setDefaultValue",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element whose default value should be set.",
+					"type": "!Element"
+				}
+			],
+			"class": "ability.Shuffleable"
+		},
+		{
+			"file": "src/ability/shuffleable.js",
+			"line": 39,
+			"description": "Shuffles the children of the given element.",
+			"itemtype": "method",
+			"name": "trigger",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element whose children should be shuffled.",
+					"type": "!Element"
+				}
+			],
+			"class": "ability.Shuffleable"
+		},
+		{
+			"file": "src/ability/shuffleable.js",
+			"line": 55,
+			"description": "The name of the ability.",
+			"itemtype": "attribute",
+			"name": "name",
+			"type": "string",
+			"class": "ability.Shuffleable"
+		},
+		{
+			"file": "src/ability/toggleable.js",
+			"line": 7,
+			"description": "Set to true to make this element toggleable.",
+			"itemtype": "attribute",
+			"name": "pb-toggleable",
+			"class": "ability.Toggleable"
+		},
+		{
+			"file": "src/ability/toggleable.js",
+			"line": 13,
+			"description": "Set to true to show the front side of the element, however front is defined.",
+			"itemtype": "attribute",
+			"name": "pb-showfront",
+			"class": "ability.Toggleable"
+		},
+		{
+			"file": "src/ability/toggleable.js",
+			"line": 39,
+			"is_constructor": 1,
+			"params": [
+				{
+					"name": "defaultEnabled",
+					"description": "True iff the element registered to this ability will have\n    this ability enabled by default.",
+					"type": "Boolean"
+				},
+				{
+					"name": "defaultShowFront",
+					"description": "True iff the element registered to this ability will\n    show the front side by default.",
+					"type": "Boolean"
+				}
+			],
+			"class": "ability.Toggleable"
+		},
+		{
+			"file": "src/ability/toggleable.js",
 			"line": 51,
+			"description": "Sets the default value of the given element.",
+			"itemtype": "method",
+			"name": "setDefaultValue",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element whose default value should be set.",
+					"type": "!Element"
+				}
+			],
+			"class": "ability.Toggleable"
+		},
+		{
+			"file": "src/ability/toggleable.js",
+			"line": 67,
+			"description": "Toggles the state of the element.",
+			"itemtype": "method",
+			"name": "trigger",
+			"params": [
+				{
+					"name": "el",
+					"description": "Element to toggle the state of.",
+					"type": "!Element"
+				}
+			],
+			"class": "ability.Toggleable"
+		},
+		{
+			"file": "src/ability/toggleable.js",
+			"line": 79,
+			"description": "The name of the ability.",
+			"itemtype": "attribute",
+			"name": "name",
+			"type": "string",
+			"class": "ability.Toggleable"
+		},
+		{
+			"file": "src/ability/triggerable.js",
+			"line": 34,
+			"description": "Returns the event associated with the trigger type.",
+			"itemtype": "method",
+			"name": "__getEvent__",
+			"params": [
+				{
+					"name": "triggerType",
+					"description": "The type of trigger whose event should be \n    returned.",
+					"type": "ability.Triggerable.TYPES"
+				}
+			],
+			"return": {
+				"description": "The event related to the trigger type.",
+				"type": "String"
+			},
+			"access": "private",
+			"tagname": "",
+			"class": "ability.Triggerable"
+		},
+		{
+			"file": "src/ability/triggerable.js",
+			"line": 54,
+			"description": "Returns the triggers registered to the given element.",
+			"itemtype": "method",
+			"name": "__getTriggers__",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element to return the registered triggers from.",
+					"type": "!Element"
+				}
+			],
+			"return": {
+				"description": "Object with key being the trigger type, and the value being the ability that\n    is triggered by the key.",
+				"type": "Object"
+			},
+			"access": "private",
+			"tagname": "",
+			"class": "ability.Triggerable"
+		},
+		{
+			"file": "src/ability/triggerable.js",
+			"line": 70,
+			"description": "Returns if the element is registered with the given ability.",
+			"itemtype": "method",
+			"name": "__isRegistered__",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element to check.",
+					"type": "!Element"
+				},
+				{
+					"name": "triggerType",
+					"description": "The type of trigger to check.",
+					"type": "!ability.Triggerable.TYPES"
+				},
+				{
+					"name": "abilityName",
+					"description": "The name of ability to check.",
+					"type": "String"
+				}
+			],
+			"return": {
+				"description": "True iff the element is registered to trigger the given ability name on the\n    given trigger type.",
+				"type": "Boolean"
+			},
+			"access": "private",
+			"tagname": "",
+			"class": "ability.Triggerable"
+		},
+		{
+			"file": "src/ability/triggerable.js",
+			"line": 89,
+			"description": "Registers the given element to trigger the given ability.",
+			"itemtype": "method",
+			"name": "__register__",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element to register.",
+					"type": "!Element"
+				},
+				{
+					"name": "triggerType",
+					"description": "The type of trigger to register.",
+					"type": "!ability.Triggerable.TYPES"
+				},
+				{
+					"name": "ability",
+					"description": "The ability to register.",
+					"type": "ability.Ability"
+				}
+			],
+			"access": "private",
+			"tagname": "",
+			"class": "ability.Triggerable"
+		},
+		{
+			"file": "src/ability/triggerable.js",
+			"line": 107,
+			"description": "Unregisters the given trigger type from the element.",
+			"itemtype": "method",
+			"name": "__unregister__",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element to unregister from.",
+					"type": "!Element"
+				},
+				{
+					"name": "triggerType",
+					"description": "The type of trigger to unregister.",
+					"type": "!ability.Triggerable.TYPES"
+				}
+			],
+			"access": "private",
+			"tagname": "",
+			"class": "ability.Triggerable"
+		},
+		{
+			"file": "src/ability/triggerable.js",
+			"line": 123,
+			"is_constructor": 1,
+			"params": [
+				{
+					"name": "defaultValue",
+					"description": "An object with the triggerable type string as the key, and \n    the triggered ability's name as the value. These keys correspond to the element's \n    attributes. Defaults to empty object.",
+					"type": "Object="
+				},
+				{
+					"name": "knownAbilities",
+					"description": "A list of known abilities. This is used \n    when the element's attribute value is changed. Defaults to empty array.",
+					"type": "Array.<ability.Ability>="
+				}
+			],
+			"class": "ability.Triggerable"
+		},
+		{
+			"file": "src/ability/triggerable.js",
+			"line": 139,
+			"description": "Sets the default value of the given element.",
+			"itemtype": "method",
+			"name": "setDefaultValue",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element whose default value should be set.",
+					"type": "!Element"
+				}
+			],
+			"class": "ability.Triggerable"
+		},
+		{
+			"file": "src/ability/triggerable.js",
+			"line": 155,
+			"description": "Handles attribute change.",
+			"itemtype": "method",
+			"name": "attributeChangedCallback",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element whose attribute was changed.",
+					"type": "!Element"
+				},
+				{
+					"name": "name",
+					"description": "Name of the attribute that was changed.",
+					"type": "String"
+				},
+				{
+					"name": "oldValue",
+					"description": "Old value of the changed attribute.",
+					"type": "String"
+				},
+				{
+					"name": "newValue",
+					"description": "New value of the changed attribute.",
+					"type": "String"
+				}
+			],
+			"class": "ability.Triggerable"
+		},
+		{
+			"file": "src/ability/triggerable.js",
+			"line": 179,
+			"description": "Called when the element is attached to the document.",
+			"itemtype": "method",
+			"name": "attachedCallback",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element that was attached.",
+					"type": "!Element"
+				}
+			],
+			"class": "ability.Triggerable"
+		},
+		{
+			"file": "src/ability/triggerable.js",
+			"line": 195,
+			"description": "Called when the element is detached from the document.",
+			"itemtype": "method",
+			"name": "detachedCallback",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element that was detached.",
+					"type": "!Element"
+				}
+			],
+			"class": "ability.Triggerable"
+		},
+		{
+			"file": "src/ability/triggerable.js",
+			"line": 207,
+			"description": "The name of the ability.",
+			"itemtype": "attribute",
+			"name": "name",
+			"type": "string",
+			"class": "ability.Triggerable"
+		},
+		{
+			"file": "src/ability/triggerable.js",
+			"line": 219,
+			"description": "Triggers when the element is clicked.",
+			"itemtype": "attribute",
+			"name": "pb-click",
+			"class": "ability.Triggerable"
+		},
+		{
+			"file": "src/ability/triggerable.js",
+			"line": 226,
+			"description": "Triggers when the element is double clicked.",
+			"itemtype": "attribute",
+			"name": "pb-dblclick",
+			"class": "ability.Triggerable"
+		},
+		{
+			"file": "src/component/card.js",
+			"line": 36,
 			"description": "Registers `pb-c-card` to the document.",
 			"itemtype": "method",
 			"name": "register",
@@ -444,57 +1558,13 @@
 		},
 		{
 			"file": "src/component/component.js",
-			"line": 37,
+			"line": 13,
 			"description": "For testing only.",
 			"class": "component.Component"
 		},
 		{
-			"file": "src/component/component.js",
-			"line": 46,
-			"description": "Configures the component by reading from the attributes.",
-			"itemtype": "method",
-			"name": "config",
-			"class": "component.Component"
-		},
-		{
-			"file": "src/component/component.js",
-			"line": 61,
-			"description": "Sets the default attribute to the specified value.",
-			"params": [
-				{
-					"name": "name",
-					"description": "Name of the attribute to set.",
-					"type": "String"
-				},
-				{
-					"name": "value",
-					"description": "Value of the attribute to set.",
-					"type": "Object="
-				}
-			],
-			"class": "component.Component"
-		},
-		{
-			"file": "src/component/component.js",
-			"line": 73,
-			"description": "Refers to pb-draggable attribute.",
-			"type": "string",
-			"itemtype": "property",
-			"name": "ATTR_DRAGGABLE",
-			"static": 1,
-			"class": "component.Component"
-		},
-		{
-			"file": "src/component/component.js",
-			"line": 82,
-			"description": "Set to true to make this element draggable.",
-			"itemtype": "attribute",
-			"name": "pb-draggable",
-			"class": "component.Component"
-		},
-		{
 			"file": "src/component/token.js",
-			"line": 33,
+			"line": 30,
 			"description": "Registers `pb-c-token` to the document.",
 			"itemtype": "method",
 			"name": "register",
@@ -514,43 +1584,58 @@
 			"class": "component.Token"
 		},
 		{
-			"file": "src/region/bank.js",
-			"line": 10,
-			"description": "Handles event called when the \"Distribute\" option in the context menu is clicked.",
+			"file": "src/region/bag.js",
+			"line": 50,
+			"description": "Called when the element is created.",
+			"itemtype": "method",
+			"name": "createdCallback",
+			"class": "region.Bag"
+		},
+		{
+			"file": "src/region/bag.js",
+			"line": 77,
+			"description": "Called when the element is attached to the document.",
+			"itemtype": "method",
+			"name": "attachedCallback",
+			"class": "region.Bag"
+		},
+		{
+			"file": "src/region/bag.js",
+			"line": 87,
+			"description": "Called when the element is detached from the document.",
+			"itemtype": "method",
+			"name": "detachedCallback",
+			"class": "region.Bag"
+		},
+		{
+			"file": "src/region/bag.js",
+			"line": 97,
+			"description": "Called when the element's attribute has changed",
+			"itemtype": "method",
+			"name": "attributeChangedCallback",
 			"params": [
 				{
-					"name": "event",
-					"description": "The event object",
-					"type": "!Event"
+					"name": "name",
+					"description": "The name of the changed attribute.",
+					"type": "String"
+				},
+				{
+					"name": "oldValue",
+					"description": "The old value of the attribute.",
+					"type": "String"
+				},
+				{
+					"name": "newValue",
+					"description": "The new value of the attribute.",
+					"type": "String"
 				}
 			],
-			"access": "private",
-			"tagname": "",
-			"class": "region.Bank"
+			"class": "region.Bag"
 		},
 		{
-			"file": "src/region/bank.js",
-			"line": 44,
-			"description": "Begins the distribute process.",
-			"itemtype": "method",
-			"name": "distribute",
-			"class": "region.Bank"
-		},
-		{
-			"file": "src/region/bank.js",
-			"line": 52,
-			"itemtype": "method",
-			"name": "next",
-			"return": {
-				"description": "The first child of the element.",
-				"type": "Element"
-			},
-			"class": "region.Bank"
-		},
-		{
-			"file": "src/region/bank.js",
-			"line": 60,
-			"description": "Registers `pb-r-bank` to the document.",
+			"file": "src/region/bag.js",
+			"line": 109,
+			"description": "Registers `pb-r-bag` to the document.",
 			"itemtype": "method",
 			"name": "register",
 			"static": 1,
@@ -561,24 +1646,36 @@
 					"type": "!Document"
 				},
 				{
-					"name": "bankTemplate",
-					"description": "The template for the `pb-r-bank`'s element shadow DOM.",
+					"name": "bagTemplate",
+					"description": "The template for the pb-r-bag's element DOM.",
 					"type": "!Element"
 				}
 			],
-			"class": "region.Bank"
+			"return": {
+				"description": "[description]",
+				"type": "[type]"
+			},
+			"class": "region.Bag"
 		},
 		{
 			"file": "src/region/deck.js",
-			"line": 34,
-			"description": "Shuffles the children of this element.",
+			"line": 31,
+			"description": "Called when the element is attached to the document.",
 			"itemtype": "method",
-			"name": "shuffle",
+			"name": "attachedCallback",
 			"class": "region.Deck"
 		},
 		{
 			"file": "src/region/deck.js",
-			"line": 46,
+			"line": 40,
+			"description": "Called when the element is detached from the document.",
+			"itemtype": "method",
+			"name": "detachedCallback",
+			"class": "region.Deck"
+		},
+		{
+			"file": "src/region/deck.js",
+			"line": 49,
 			"description": "Registers `pb-r-deck` to the document.",
 			"itemtype": "method",
 			"name": "register",
@@ -605,7 +1702,27 @@
 		},
 		{
 			"file": "src/region/rect.js",
-			"line": 25,
+			"line": 28,
+			"description": "Drop the last dragged element on the given element",
+			"itemtype": "method",
+			"name": "trigger",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element to drop the dragged element into.",
+					"type": "!Element"
+				},
+				{
+					"name": "event",
+					"description": "Event object that triggered the call.",
+					"type": "!Event"
+				}
+			],
+			"class": "region.Rect"
+		},
+		{
+			"file": "src/region/rect.js",
+			"line": 69,
 			"description": "Registers `pb-r-rect` to the document.",
 			"itemtype": "method",
 			"name": "register",
@@ -626,43 +1743,26 @@
 		},
 		{
 			"file": "src/region/region.js",
-			"line": 68,
+			"line": 24,
 			"class": "region.Region"
 		},
 		{
-			"file": "src/service/context.js",
-			"line": 13,
-			"description": "Sets the given element as the currently active context menu.",
-			"itemtype": "method",
-			"name": "setActive",
-			"params": [
-				{
-					"name": "active",
-					"description": "The currently active context menu.",
-					"type": "Object"
-				}
-			],
-			"class": "service.Context"
-		},
-		{
-			"file": "src/service/context.js",
-			"line": 24,
-			"itemtype": "method",
-			"name": "getActive",
-			"return": {
-				"description": "The currently active context menu, if any.",
-				"type": "Object"
-			},
-			"class": "service.Context"
-		},
-		{
-			"file": "src/service/context.js",
-			"line": 33,
-			"description": "Event type fired when the context menu that is opened has switched",
+			"file": "src/region/region.js",
+			"line": 63,
+			"description": "Refers to pb-droppable attribute",
 			"type": "string",
 			"itemtype": "property",
-			"name": "EventType.SWITCHED",
-			"class": "service.Context"
+			"name": "ATTR_DROPPABLE",
+			"static": 1,
+			"class": "region.Region"
+		},
+		{
+			"file": "src/region/region.js",
+			"line": 71,
+			"description": "If set to true, this will be droppable for any kind of elements.\nIf set to false, this will not be droppable.\nOtherwise, the string will be treated as a selector for elements that can be dropped into this\nelement.",
+			"itemtype": "attribute",
+			"name": "pb-droppable",
+			"class": "region.Region"
 		},
 		{
 			"file": "src/service/distribute.js",
@@ -729,16 +1829,7 @@
 		},
 		{
 			"file": "src/service/dragdrop.js",
-			"line": 10,
-			"description": "Last element that was dragged.",
-			"type": "Element",
-			"itemtype": "property",
-			"name": "lastDraggedEl",
-			"class": "service.DragDrop"
-		},
-		{
-			"file": "src/service/dragdrop.js",
-			"line": 18,
+			"line": 17,
 			"description": "Start dragging the given element.",
 			"itemtype": "method",
 			"name": "dragStart",
@@ -747,8 +1838,56 @@
 					"name": "draggedEl",
 					"description": "The element that is dragged.",
 					"type": "!Element"
+				},
+				{
+					"name": "offsetX",
+					"description": "The x offset from the mouse cursor to the top left edge of the element\n    being dragged.",
+					"type": "Number"
+				},
+				{
+					"name": "offsetY",
+					"description": "The y offset from the mouse cursor to the top left edge of the element\n    being dragged.",
+					"type": "Number"
 				}
 			],
+			"class": "service.DragDrop"
+		},
+		{
+			"file": "src/service/dragdrop.js",
+			"line": 34,
+			"description": "Ends the drag process.",
+			"itemtype": "method",
+			"name": "dragEnd",
+			"class": "service.DragDrop"
+		},
+		{
+			"file": "src/service/dragdrop.js",
+			"line": 46,
+			"description": "Last element that was dragged.",
+			"itemtype": "property",
+			"name": "lastDraggedEl",
+			"type": "Element",
+			"readonly": "",
+			"class": "service.DragDrop"
+		},
+		{
+			"file": "src/service/dragdrop.js",
+			"line": 57,
+			"description": "The x offset from the mouse cursor to the top left edge of the element being dragged.",
+			"itemtype": "property",
+			"name": "offsetX",
+			"type": "number",
+			"readonly": "",
+			"class": "service.DragDrop"
+		},
+		{
+			"file": "src/service/dragdrop.js",
+			"line": 68,
+			"description": "The y offset from the mouse cursor to the top left edge of the element being dragged.",
+			"itemtype": "property",
+			"name": "offsetY",
+			"type": "number",
+			"readonly": "",
 			"class": "service.DragDrop"
 		},
 		{
@@ -827,91 +1966,8 @@
 			"class": "surface.RectGrid"
 		},
 		{
-			"file": "src/ui/context.js",
-			"line": 12,
-			"description": "Handles context menu on the parent element.",
-			"itemtype": "method",
-			"name": "handleContextMenu",
-			"params": [
-				{
-					"name": "event",
-					"description": "The event object.",
-					"type": "!Event"
-				}
-			],
-			"access": "private",
-			"tagname": "",
-			"class": "ui.Context"
-		},
-		{
-			"file": "src/ui/context.js",
-			"line": 24,
-			"description": "Handles click event in a document.",
-			"itemtype": "method",
-			"name": "handleClick",
-			"params": [
-				{
-					"name": "event",
-					"description": "The event object",
-					"type": "!Event"
-				}
-			],
-			"access": "private",
-			"tagname": "",
-			"class": "ui.Context"
-		},
-		{
-			"file": "src/ui/context.js",
-			"line": 69,
-			"description": "Displays the context menu at the specified coordinate. The menu will position its anchor so it\nthe menu doesn't go off screen.",
-			"itemtype": "method",
-			"name": "show",
-			"params": [
-				{
-					"name": "mouseX",
-					"description": "The X coordinate to display the menu on.",
-					"type": "Number"
-				},
-				{
-					"name": "mouseY",
-					"description": "The Y coordinate to display the menu on.",
-					"type": "Number"
-				}
-			],
-			"class": "ui.Context"
-		},
-		{
-			"file": "src/ui/context.js",
-			"line": 117,
-			"description": "Hides the context menu.",
-			"itemtype": "method",
-			"name": "hide",
-			"class": "ui.Context"
-		},
-		{
-			"file": "src/ui/context.js",
-			"line": 126,
-			"description": "Registers `pb-u-context` to the document.",
-			"itemtype": "method",
-			"name": "register",
-			"static": 1,
-			"params": [
-				{
-					"name": "currentDoc",
-					"description": "The document object to register the element to.",
-					"type": "!Document"
-				},
-				{
-					"name": "contextTemplate",
-					"description": "The template for the `pb-u-context`'s element shadow DOM.",
-					"type": "!Element"
-				}
-			],
-			"class": "ui.Context"
-		},
-		{
 			"file": "src/ui/preview.js",
-			"line": 56,
+			"line": 50,
 			"description": "Registers `pb-u-preview` to the document.",
 			"itemtype": "method",
 			"name": "register",
@@ -920,7 +1976,7 @@
 		},
 		{
 			"file": "src/ui/previewer.js",
-			"line": 52,
+			"line": 51,
 			"description": "Registers `pb-u-previewer` to the document.",
 			"itemtype": "method",
 			"name": "register",
@@ -941,7 +1997,7 @@
 		},
 		{
 			"file": "src/ui/template.js",
-			"line": 38,
+			"line": 39,
 			"description": "Registers `pb-u-template` to the document.",
 			"itemtype": "method",
 			"name": "register",
@@ -959,6 +2015,189 @@
 				}
 			],
 			"class": "ui.Template"
+		},
+		{
+			"file": "src/events.js",
+			"line": 17,
+			"is_constructor": 1,
+			"params": [
+				{
+					"name": "element",
+					"description": "Element to operate on.",
+					"type": "!Element"
+				},
+				{
+					"name": "scope",
+					"description": "Scope of the registered events.",
+					"type": "!Object"
+				}
+			],
+			"class": "Events"
+		},
+		{
+			"file": "src/events.js",
+			"line": 30,
+			"itemtype": "method",
+			"name": "isRegistered",
+			"params": [
+				{
+					"name": "eventName",
+					"description": "Name of the event to be checked.",
+					"type": "String"
+				},
+				{
+					"name": "handler",
+					"description": "The function to be checked.",
+					"type": "Function="
+				}
+			],
+			"return": {
+				"description": "If handler is given, true iff the handler is registered to the given event\n    name. Otherwise, true iff there is a handler registered to the event.",
+				"type": "Boolean"
+			},
+			"class": "Events"
+		},
+		{
+			"file": "src/events.js",
+			"line": 47,
+			"description": "Registers the given handler to the given event.",
+			"itemtype": "method",
+			"name": "register",
+			"params": [
+				{
+					"name": "eventName",
+					"description": "Name of event to listen to.",
+					"type": "String"
+				},
+				{
+					"name": "handler",
+					"description": "Handler to be called for the given event.",
+					"type": "!Function"
+				}
+			],
+			"return": {
+				"description": "The Events object for chaining.",
+				"type": "Events"
+			},
+			"class": "Events"
+		},
+		{
+			"file": "src/events.js",
+			"line": 69,
+			"description": "Unregisters the handlers in the scope for the element.\n\n- If eventName and handler are given, only the handler listening to that event will be\nunregistered.\n- If only eventName is given, all handlers listening to that event name will be unregistered.\n- If no eventName is given, all handlers in the scope will be unregistered.",
+			"params": [
+				{
+					"name": "eventName",
+					"description": "If given, all handlers listening to this event will be \n    unregistered.",
+					"type": "String="
+				},
+				{
+					"name": "handler",
+					"description": "Handler to unregister.",
+					"type": "Function="
+				}
+			],
+			"return": {
+				"description": "The Events object for chaining.",
+				"type": "!Events"
+			},
+			"class": "Events"
+		},
+		{
+			"file": "src/events.js",
+			"line": 111,
+			"description": "Creates an Events object that operates on the given element with the given scope.",
+			"itemtype": "method",
+			"name": "of",
+			"params": [
+				{
+					"name": "element",
+					"description": "The element to operate on.",
+					"type": "!Element"
+				},
+				{
+					"name": "scope",
+					"description": "Scope of the registered events.",
+					"type": "!Object"
+				}
+			],
+			"return": {
+				"description": "Chainable Events object.",
+				"type": "!Events"
+			},
+			"static": 1,
+			"class": "Events"
+		},
+		{
+			"file": "src/hammerwrapper.js",
+			"line": 16,
+			"description": "Creates a new Hammer object, or return a cached one if one already exists.",
+			"itemtype": "method",
+			"name": "__getHammer__",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element associated with the Hammer JS object.",
+					"type": "!Element"
+				}
+			],
+			"return": {
+				"description": "The Hammer JS object.",
+				"type": "!Hammer"
+			},
+			"access": "private",
+			"tagname": "",
+			"class": "pb.HammerWrapper"
+		},
+		{
+			"file": "src/hammerwrapper.js",
+			"line": 43,
+			"description": "Registers the given gesture to the given element and handler.",
+			"itemtype": "method",
+			"name": "on",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element to register.",
+					"type": "!Element"
+				},
+				{
+					"name": "gestureType",
+					"description": "The type of Hammer JS gesture to register.",
+					"type": "String"
+				},
+				{
+					"name": "handler",
+					"description": "The handler function to register.",
+					"type": "!Function"
+				}
+			],
+			"class": "pb.HammerWrapper"
+		},
+		{
+			"file": "src/hammerwrapper.js",
+			"line": 55,
+			"description": "Unregisters the given gesture from the given element and handler.",
+			"itemtype": "method",
+			"name": "off",
+			"params": [
+				{
+					"name": "el",
+					"description": "Element to unregister from.",
+					"type": "!Element"
+				},
+				{
+					"name": "gestureType",
+					"description": "Type of Hammer JS gesture to register.",
+					"type": "String"
+				},
+				{
+					"name": "handler",
+					"description": "The handler function to unregister.",
+					"type": "!Function"
+				}
+			],
+			"class": "pb.HammerWrapper"
 		},
 		{
 			"file": "src/modules.js",
@@ -1042,7 +2281,7 @@
 				},
 				{
 					"name": "handler",
-					"description": "Handler called when a property has changed. The handler accepts 3\n    arguments: property name, change type, and the old value of the property.",
+					"description": "Handler called when a property has changed. The handler accepts 3\n    arguments: property name, change type, and the old value of the property.\nTODO(gs): Make this work with scopes.",
 					"type": "Function"
 				}
 			],
@@ -1054,7 +2293,7 @@
 		},
 		{
 			"file": "src/utils.js",
-			"line": 61,
+			"line": 62,
 			"description": "Returns a Promise that waits for the given property of the given object to fulfill the given \ncondition.",
 			"itemtype": "method",
 			"name": "waitFor",
@@ -1079,7 +2318,7 @@
 		},
 		{
 			"file": "src/utils.js",
-			"line": 114,
+			"line": 115,
 			"description": "Makes the given target to be globally available.",
 			"itemtype": "method",
 			"name": "makeGlobal",
@@ -1096,20 +2335,85 @@
 				}
 			],
 			"class": "Utils"
+		},
+		{
+			"file": "src/utils.js",
+			"line": 141,
+			"description": "Replaces the specified function to call the given function before or after the original \nfunction. The given function will be called with the same arguments and scope as the original\nfunction.",
+			"itemtype": "method",
+			"name": "extendFn",
+			"params": [
+				{
+					"name": "scope",
+					"description": "The object containing the function to replace.",
+					"type": "Object"
+				},
+				{
+					"name": "name",
+					"description": "The name of the function to replace.",
+					"type": "String"
+				},
+				{
+					"name": "fn",
+					"description": "Function to be called.",
+					"type": "!Function"
+				},
+				{
+					"name": "callBefore",
+					"description": "True iff the function should be called before the original \n    function. Defaults to false.",
+					"type": "Boolean"
+				}
+			],
+			"class": "Utils"
+		},
+		{
+			"file": "src/utils.js",
+			"line": 176,
+			"description": "Makes the given function curried.",
+			"itemtype": "method",
+			"name": "curry",
+			"params": [
+				{
+					"name": "fn",
+					"description": "The function to be curried.",
+					"type": "!Function"
+				}
+			],
+			"return": {
+				"description": "The curried function.",
+				"type": "!Function"
+			},
+			"class": "Utils"
 		}
 	],
 	"warnings": [
 		{
+			"message": "Missing item type",
+			"line": " src/ability/contextable.js:33"
+		},
+		{
+			"message": "Missing item type",
+			"line": " src/ability/draggable.js:36"
+		},
+		{
+			"message": "Missing item type",
+			"line": " src/ability/rotateable.js:59"
+		},
+		{
+			"message": "Missing item type",
+			"line": " src/ability/shuffleable.js:18"
+		},
+		{
+			"message": "Missing item type",
+			"line": " src/ability/toggleable.js:39"
+		},
+		{
+			"message": "Missing item type",
+			"line": " src/ability/triggerable.js:123"
+		},
+		{
 			"message": "Missing item type\nFor testing only.",
-			"line": " src/component/component.js:37"
-		},
-		{
-			"message": "Missing item type\nSets the default attribute to the specified value.",
-			"line": " src/component/component.js:61"
-		},
-		{
-			"message": "Missing item type\nHandles event called when the \"Distribute\" option in the context menu is clicked.",
-			"line": " src/region/bank.js:10"
+			"line": " src/component/component.js:13"
 		},
 		{
 			"message": "Missing item type\nReferences all region files.",
@@ -1117,7 +2421,7 @@
 		},
 		{
 			"message": "Missing item type",
-			"line": " src/region/region.js:68"
+			"line": " src/region/region.js:24"
 		},
 		{
 			"message": "Missing item type\nReferences all surface files.",
@@ -1126,6 +2430,14 @@
 		{
 			"message": "Missing item type\nReturns the element at the given row and column, or null if not found.",
 			"line": " src/surface/rectgrid.js:57"
+		},
+		{
+			"message": "Missing item type",
+			"line": " src/events.js:17"
+		},
+		{
+			"message": "Missing item type\nUnregisters the handlers in the scope for the element.\n\n- If eventName and handler are given, only the handler listening to that event will be\nunregistered.\n- If only eventName is given, all handlers listening to that event name will be unregistered.\n- If no eventName is given, all handlers in the scope will be unregistered.",
+			"line": " src/events.js:69"
 		},
 		{
 			"message": "Missing item type\nReferences all the modules.",

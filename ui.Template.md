@@ -1,7 +1,7 @@
 # ui.Template
 
 
-
+**Extends**: [[<code>PbElement</code>|PbElement]]
 
 
 

@@ -16,13 +16,25 @@ Any child elements of this class are considered to be in the deck.
 
 
 ## Methods
-### shuffle
+### attachedCallback
 
 ```javascript
-shuffle()
+attachedCallback()
 ```
 
-Shuffles the children of this element.
+Called when the element is attached to the document.
+
+
+
+
+---
+### detachedCallback
+
+```javascript
+detachedCallback()
+```
+
+Called when the element is detached from the document.
 
 
 
