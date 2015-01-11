@@ -14,10 +14,10 @@ elements.
 
 
 ## Methods
-### __register__
+### \__register__
 
 ```javascript
-static __register__(!Object ctorProto, !ability.Ability ability)
+static \__register__(!Object ctorProto, !ability.Ability ability)
 ```
 
 Registers the given ability to the given constructor.
@@ -30,7 +30,7 @@ Registers the given ability to the given constructor.
 ### config
 
 ```javascript
-static config(!Function ctor, !Map.&lt;string, ability.Ability&gt; cfg, Array.&lt;ability.Ability&gt; contextual, ability.Ability abilities)
+static config(!Function ctor, !Map.<string, ability.Ability> cfg, Array.<ability.Ability> contextual, ability.Ability abilities)
 ```
 
 Configures the given constructor to add abilities. This only works if the constructor is used

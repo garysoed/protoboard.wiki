@@ -627,7 +627,7 @@
 			"line": 19,
 			"description": "Registers the given ability to the given constructor.",
 			"itemtype": "method",
-			"name": "__register__",
+			"name": "\\__register__",
 			"params": [
 				{
 					"name": "ctorProto",
