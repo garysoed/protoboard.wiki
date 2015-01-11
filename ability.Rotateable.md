@@ -23,20 +23,6 @@ Makes the component rotateable. This adds a transform rotateZ CSS rule to the co
 
 
 ## Methods
-### \_\_setOrientationIndex\_\_
-
-```javascript
-__setOrientationIndex__(!Element el, Number index)
-```
-
-Sets the orientation index of the given element to the given value. This only updates
-the pb-orientation-index attribute value.
-
-<table><tr><td colspan="1">el</td><td>!<code>Element</code></td><td>The Element to set the orientation index of.</td></tr>
-<tr><td colspan="1">index</td><td><code>Number</code></td><td>The orientation index to set to</td></tr></table>
-
-
----
 ### setDefaultValue
 
 ```javascript

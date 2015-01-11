@@ -14,19 +14,6 @@ elements.
 
 
 ## Methods
-### \_\_register\_\_
-
-```javascript
-static __register__(!Object ctorProto, !ability.Ability ability)
-```
-
-Registers the given ability to the given constructor.
-
-<table><tr><td colspan="1">ctorProto</td><td>!<code>Object</code></td><td>The prototype of the constructor to register to.</td></tr>
-<tr><td colspan="1">ability</td><td>![[<code>ability.Ability</code>|ability.Ability]]</td><td>The ability to register.</td></tr></table>
-
-
----
 ### config
 
 ```javascript

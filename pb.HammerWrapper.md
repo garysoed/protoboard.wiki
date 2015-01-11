@@ -13,19 +13,6 @@ Wrapper around Hammer JS.
 
 
 ## Methods
-### \_\_getHammer\_\_
-
-```javascript
-!Hammer __getHammer__(!Element el)
-```
-
-Creates a new Hammer object, or return a cached one if one already exists.
-
-<table><tr><td colspan="1">el</td><td>!<code>Element</code></td><td>The element associated with the Hammer JS object.</td></tr></table>
-
-**returns** !<code>Hammer</code>: The Hammer JS object.
-
----
 ### on
 
 ```javascript
