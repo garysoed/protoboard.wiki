@@ -16,12 +16,12 @@ Supported triggers:
 - `pb-dblclick`: Triggers when the element is double clicked.
 
 ## Constructor
-#### ability.Triggerable(<code>Object</code>= defaultValue, <code>Array.&lt;ability.Ability&gt;</code>= knownAbilities)
+#### ability.Triggerable(<code>Object</code>= defaultValue, <code>Array.</code>&lt;[[<code>ability.Ability</code>|ability.Ability]]&gt;= knownAbilities)
 
 <table><tr><td colspan="1">defaultValue</td><td><code>Object</code>=</td><td>An object with the triggerable type string as the key, and 
     the triggered ability's name as the value. These keys correspond to the element's 
     attributes. Defaults to empty object.</td></tr>
-<tr><td colspan="1">knownAbilities</td><td><code>Array.&lt;ability.Ability&gt;</code>=</td><td>A list of known abilities. This is used 
+<tr><td colspan="1">knownAbilities</td><td><code>Array.</code>&lt;[[<code>ability.Ability</code>|ability.Ability]]&gt;=</td><td>A list of known abilities. This is used 
     when the element's attribute value is changed. Defaults to empty array.</td></tr></table>
 
 ## Attributes
