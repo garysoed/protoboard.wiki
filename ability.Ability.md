@@ -8,14 +8,15 @@ Base class for all abilities.
 
 
 
-## Attributes
+
+## Properties
 <table>
 <tr>
-<td><code>name</code></td>
+<td>name</td>
+<td><code>string</code></td>
 <td>The name of the ability.</td>
 </tr>
 </table>
-
 
 ## Methods
 ### setDefaultValue
