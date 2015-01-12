@@ -3,6 +3,8 @@
 
 
 
+
+
 Various miscellaneous utilities.
 
 
@@ -49,11 +51,8 @@ Function observe(!Object object, String|null property, Function handler)
 Observes the given property on the given object.
 
 <table><tr><td colspan="1">object</td><td>!<code>Object</code></td><td>Object to observe changes to.</td></tr>
-<tr><td colspan="1">property</td><td><code>String</code>|<code>null</code></td><td>The property name to listen to, or null to listen to all 
-    properties.</td></tr>
-<tr><td colspan="1">handler</td><td><code>Function</code></td><td>Handler called when a property has changed. The handler accepts 3
-    arguments: property name, change type, and the old value of the property.
-TODO(gs): Make this work with scopes.</td></tr></table>
+<tr><td colspan="1">property</td><td><code>String</code>|<code>null</code></td><td>The property name to listen to, or null to listen to all     properties.</td></tr>
+<tr><td colspan="1">handler</td><td><code>Function</code></td><td>Handler called when a property has changed. The handler accepts 3    arguments: property name, change type, and the old value of the property.TODO(gs): Make this work with scopes.</td></tr></table>
 
 **returns** <code>Function</code>: The handler used to unobserve the object.
 
@@ -69,9 +68,7 @@ condition.
 
 <table><tr><td colspan="1">object</td><td>!<code>Object</code></td><td>Object containing the property to wait for.</td></tr>
 <tr><td colspan="1">property</td><td><code>String</code></td><td>The name of the property to wait for.</td></tr>
-<tr><td colspan="1">condition</td><td><code>*</code></td><td>If Function, this method will call the function with the property value
-    and will wait for the function to return true. Otherwise, this will wait for the property
-    to match this.</td></tr></table>
+<tr><td colspan="1">condition</td><td><code>*</code></td><td>If Function, this method will call the function with the property value    and will wait for the function to return true. Otherwise, this will wait for the property    to match this.</td></tr></table>
 
 
 ---
@@ -101,8 +98,7 @@ function.
 <table><tr><td colspan="1">scope</td><td><code>Object</code></td><td>The object containing the function to replace.</td></tr>
 <tr><td colspan="1">name</td><td><code>String</code></td><td>The name of the function to replace.</td></tr>
 <tr><td colspan="1">fn</td><td>!<code>Function</code></td><td>Function to be called.</td></tr>
-<tr><td colspan="1">callBefore</td><td><code>Boolean</code></td><td>True iff the function should be called before the original 
-    function. Defaults to false.</td></tr></table>
+<tr><td colspan="1">callBefore</td><td><code>Boolean</code></td><td>True iff the function should be called before the original     function. Defaults to false.</td></tr></table>
 
 
 ---

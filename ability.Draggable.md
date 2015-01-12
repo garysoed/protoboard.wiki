@@ -1,6 +1,8 @@
 # ability.Draggable
 **static**
+
 **extends**: [[<code>ability.Ability</code>|ability.Ability]]
+
 
 
 Provides decorator to make an element draggable. Use [[Abilities|ability.Abilities]] to decorate
@@ -8,8 +10,7 @@ the element. Note that these methods should be called with the element to be dec
 scope.
 
 
-<table><tr><td colspan="1">defaultValue</td><td><code>Boolean</code></td><td>Default value of the element. True iff the element should be
-    enabled by default.</td></tr></table>
+<table><tr><td colspan="1">defaultValue</td><td><code>Boolean</code></td><td>Default value of the element. True iff the element should be    enabled by default.</td></tr></table>
 
 ## Attributes
 <table>

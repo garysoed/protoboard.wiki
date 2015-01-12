@@ -1,6 +1,8 @@
 # ability.Shuffleable
 
+
 **extends**: [[<code>ability.Ability</code>|ability.Ability]]
+
 
 
 
@@ -8,8 +10,7 @@
 ## Constructor
 #### ability.Shuffleable(<code>Boolean</code>= defaultEnabled)
 
-<table><tr><td colspan="1">defaultEnabled</td><td><code>Boolean</code>=</td><td>True iff this ability should be enabled by default. Defaults
-    to true.</td></tr></table>
+<table><tr><td colspan="1">defaultEnabled</td><td><code>Boolean</code>=</td><td>True iff this ability should be enabled by default. Defaults    to true.</td></tr></table>
 
 ## Attributes
 <table>

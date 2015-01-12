@@ -1,6 +1,8 @@
 # ability.Rotateable
 
+
 **extends**: [[<code>ability.Ability</code>|ability.Ability]]
+
 
 
 Makes the component rotateable. This adds a transform rotateZ CSS rule to the component.

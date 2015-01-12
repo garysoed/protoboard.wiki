@@ -1,11 +1,15 @@
 # ability.Ability
-**static**
+
+
+
 
 **subclasses**: [[<code>ability.Contextable</code>|ability.Contextable]] [[<code>ability.Draggable</code>|ability.Draggable]] [[<code>ability.Droppable</code>|ability.Droppable]] [[<code>ability.Rotateable</code>|ability.Rotateable]] [[<code>ability.Shuffleable</code>|ability.Shuffleable]] [[<code>ability.Toggleable</code>|ability.Toggleable]] [[<code>ability.Triggerable</code>|ability.Triggerable]]
 
-Base class for all abilities. Any new abilities must extend this class and implement the methods
+Base class for all abilities. Any abilities must extend this class and implement the methods
 in this class.
 
+## Constructor
+#### ability.Ability()
 
 
 

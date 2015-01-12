@@ -1,6 +1,8 @@
 # ui.Previewer
 
+
 **extends**: [[<code>PbElement</code>|PbElement]]
+
 
 
 Element that displays the innerHTML of the `pb-u-preview` of element currently being hovered 

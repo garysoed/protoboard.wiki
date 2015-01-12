@@ -1,6 +1,8 @@
 # region.Rect
 
+
 **extends**: [[<code>region.Region</code>|region.Region]]
+
 
 
 An arbitrary rectangular region. You can position elements anywhere in this region.

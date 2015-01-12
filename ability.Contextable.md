@@ -1,6 +1,8 @@
 # ability.Contextable
-**static**
+
+
 **extends**: [[<code>ability.Ability</code>|ability.Ability]]
+
 
 
 Provides decorator to show context menu on an element. To use this, pass a configuration object
@@ -14,9 +16,10 @@ the object is the label to be shown on the menu. The value can be any of the fol
 
 TODO(gs): Maybe change the config to take an array of objects?
 
+## Constructor
+#### ability.Contextable(<code>Object</code> config)
 
-<table><tr><td colspan="1">config</td><td><code>Object</code></td><td>The configuration object to describe the menu. See the class' 
-   description for this.</td></tr></table>
+<table><tr><td colspan="1">config</td><td><code>Object</code></td><td>The configuration object to describe the menu. See the class'   description for this.</td></tr></table>
 
 ## Attributes
 <table>

@@ -1,6 +1,8 @@
 # ui.Preview
 
+
 **extends**: [[<code>PbElement</code>|PbElement]]
+
 
 
 Class that contains a preview if the mouse enters the parent element. This will display

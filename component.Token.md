@@ -1,6 +1,8 @@
 # component.Token
 
+
 **extends**: [[<code>component.Component</code>|component.Component]]
+
 
 
 A simple movable component with only one state. Examples of token:

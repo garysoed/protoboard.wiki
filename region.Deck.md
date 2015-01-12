@@ -1,6 +1,8 @@
 # region.Deck
 
+
 **extends**: [[<code>region.Region</code>|region.Region]]
+
 
 
 Represents a collection of items that can be sorted. To use this, create a `pb-r-deck` element.
