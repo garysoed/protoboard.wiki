@@ -330,7 +330,6 @@
 			"file": "src/ability/droppable.js",
 			"line": 9,
 			"description": "Provides decorator to make an element be a drop target for drag and drop.",
-			"static": 1,
 			"extends": "ability.Ability"
 		},
 		"ability.Rotateable": {
@@ -1073,7 +1072,110 @@
 		},
 		{
 			"file": "src/ability/droppable.js",
+			"line": 32,
+			"is_constructor": 1,
+			"params": [
+				{
+					"name": "defaultValue",
+					"description": "True iff the ability should be enabled.",
+					"type": "Boolean"
+				}
+			],
+			"class": "ability.Droppable"
+		},
+		{
+			"file": "src/ability/droppable.js",
+			"line": 41,
+			"description": "Handler called when an element has entered the given element.",
+			"itemtype": "method",
+			"name": "__onDragEnter__",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element that is being entered.",
+					"type": "!Element"
+				}
+			],
+			"access": "private",
+			"tagname": "",
+			"class": "ability.Droppable"
+		},
+		{
+			"file": "src/ability/droppable.js",
+			"line": 53,
+			"description": "Handler called when an element has left the given element.",
+			"itemtype": "method",
+			"name": "__onDragLeave__",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element being left behind.",
+					"type": "!Element"
+				}
+			],
+			"access": "private",
+			"tagname": "",
+			"class": "ability.Droppable"
+		},
+		{
+			"file": "src/ability/droppable.js",
+			"line": 68,
+			"description": "Handler called when an element is dragged over the given element.",
+			"itemtype": "method",
+			"name": "__onDragOver__",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element where another element is dragged over it.",
+					"type": "!Element"
+				},
+				{
+					"name": "event",
+					"description": "The event object.",
+					"type": "!Event"
+				}
+			],
+			"access": "private",
+			"tagname": "",
+			"class": "ability.Droppable"
+		},
+		{
+			"file": "src/ability/droppable.js",
 			"line": 81,
+			"description": "Handler called when the last element being dragged has changed.",
+			"itemtype": "method",
+			"name": "__onLastDraggedElChange__",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element that this ability is registered to.",
+					"type": "!Element"
+				}
+			],
+			"access": "private",
+			"tagname": "",
+			"class": "ability.Droppable"
+		},
+		{
+			"file": "src/ability/droppable.js",
+			"line": 95,
+			"description": "Registers the handlers for this ability to the given element.",
+			"itemtype": "method",
+			"name": "__register__",
+			"params": [
+				{
+					"name": "el",
+					"description": "The element to register the ability to.",
+					"type": "!Element"
+				}
+			],
+			"access": "private",
+			"tagname": "",
+			"class": "ability.Droppable"
+		},
+		{
+			"file": "src/ability/droppable.js",
+			"line": 120,
 			"description": "Sets the default value of the given element.",
 			"itemtype": "method",
 			"name": "setDefaultValue",
@@ -1088,7 +1190,7 @@
 		},
 		{
 			"file": "src/ability/droppable.js",
-			"line": 93,
+			"line": 132,
 			"description": "Handles attribute change.",
 			"itemtype": "method",
 			"name": "attributeChangedCallback",
@@ -1118,7 +1220,7 @@
 		},
 		{
 			"file": "src/ability/droppable.js",
-			"line": 113,
+			"line": 152,
 			"description": "Handles registration when the element is attached to the document.",
 			"itemtype": "method",
 			"name": "attachedCallback",
@@ -1133,7 +1235,7 @@
 		},
 		{
 			"file": "src/ability/droppable.js",
-			"line": 125,
+			"line": 164,
 			"description": "Handles unregistration when the element is detached from the document.",
 			"itemtype": "method",
 			"name": "detachedCallback",
@@ -1148,7 +1250,7 @@
 		},
 		{
 			"file": "src/ability/droppable.js",
-			"line": 135,
+			"line": 174,
 			"description": "Returns the element that will be moved, if the given element were to be dragged and dropped.",
 			"itemtype": "method",
 			"name": "getMovedElement",
@@ -1167,7 +1269,7 @@
 		},
 		{
 			"file": "src/ability/droppable.js",
-			"line": 146,
+			"line": 185,
 			"description": "Drop the last dragged element on the given element",
 			"itemtype": "method",
 			"name": "trigger",
@@ -1187,11 +1289,12 @@
 		},
 		{
 			"file": "src/ability/droppable.js",
-			"line": 169,
-			"description": "The name of the ability.",
-			"itemtype": "attribute",
+			"line": 208,
+			"description": "The name of the ability. This is used as an ID to refer to the registered abilities.",
+			"itemtype": "property",
 			"name": "name",
 			"type": "string",
+			"readonly": "",
 			"class": "ability.Droppable"
 		},
 		{
@@ -2151,7 +2254,7 @@
 		},
 		{
 			"file": "src/events.js",
-			"line": 17,
+			"line": 45,
 			"is_constructor": 1,
 			"params": [
 				{
@@ -2169,10 +2272,15 @@
 		},
 		{
 			"file": "src/events.js",
-			"line": 30,
+			"line": 58,
 			"itemtype": "method",
-			"name": "isRegistered",
+			"name": "__isRegistered__",
 			"params": [
+				{
+					"name": "type",
+					"description": "The type of event to be checked.",
+					"type": "String"
+				},
 				{
 					"name": "eventName",
 					"description": "Name of the event to be checked.",
@@ -2185,21 +2293,85 @@
 				}
 			],
 			"return": {
-				"description": "If handler is given, true iff the handler is registered to the given event\n    name. Otherwise, true iff there is a handler registered to the event.",
+				"description": "If handler is given, true iff the handler is registered to the given event\n    name and type. Otherwise, true iff there is a handler registered to the event name and \n    type.",
 				"type": "Boolean"
 			},
+			"access": "private",
+			"tagname": "",
 			"class": "Events"
 		},
 		{
 			"file": "src/events.js",
-			"line": 47,
-			"description": "Registers the given handler to the given event.",
+			"line": 82,
+			"description": "Registers the given handler to the given event name for the given type.",
 			"itemtype": "method",
-			"name": "register",
+			"name": "__register__",
+			"params": [
+				{
+					"name": "type",
+					"description": "The type of event to register the handler to.",
+					"type": "String"
+				},
+				{
+					"name": "eventName",
+					"description": "Name of the event to register the handler to.",
+					"type": "String"
+				},
+				{
+					"name": "handler",
+					"description": "Handler to be called for the given event.",
+					"type": "!Function"
+				}
+			],
+			"return": {
+				"description": "The Events object for chaining.",
+				"type": "Events"
+			},
+			"access": "private",
+			"tagname": "",
+			"class": "Events"
+		},
+		{
+			"file": "src/events.js",
+			"line": 110,
+			"description": "Unregisters the handlers in the scope for the element.\n\n- If type, eventName and handler are given, only the handler listening to that event of that\n  type will be unregistered.\n- If only type and eventName are given, all handlers listening to that event name of that type\n  will be unregistered.\n- If only type is given, all handlers listening for that type will be unregistered.\n- If nothing is given, all handlers in the scope will be unregistered.",
+			"itemtype": "method",
+			"name": "__unregister__",
+			"params": [
+				{
+					"name": "type",
+					"description": "Type of event to unregister.",
+					"type": "String="
+				},
+				{
+					"name": "eventName",
+					"description": "If given, all handlers listening to this event will be \n    unregistered.",
+					"type": "String="
+				},
+				{
+					"name": "handler",
+					"description": "Handler to unlisten.",
+					"type": "Function="
+				}
+			],
+			"return": {
+				"description": "The Events object for chaining.",
+				"type": "!Events"
+			},
+			"access": "private",
+			"tagname": "",
+			"class": "Events"
+		},
+		{
+			"file": "src/events.js",
+			"line": 164,
+			"description": "Calls addEventListener to the element, registering the given event name and handler.",
+			"itemtype": "method",
+			"name": "listen",
 			"params": [
 				{
 					"name": "eventName",
-					"description": "Name of event to listen to.",
+					"description": "Name of the event to register the handler to.",
 					"type": "String"
 				},
 				{
@@ -2216,17 +2388,19 @@
 		},
 		{
 			"file": "src/events.js",
-			"line": 69,
-			"description": "Unregisters the handlers in the scope for the element.\n\n- If eventName and handler are given, only the handler listening to that event will be\nunregistered.\n- If only eventName is given, all handlers listening to that event name will be unregistered.\n- If no eventName is given, all handlers in the scope will be unregistered.",
+			"line": 176,
+			"description": "Calls removeEventListener to the element, unregistering the handlers in the scope for the \nelement.\n\n- If eventName and handler are given, only the handler listening to that event will be \n  unlistened.\n- If only eventName is given, all handlers listening to that event name will be unlistened.\n- If nothing is given, all handlers in the scope will be unlistened.",
+			"itemtype": "method",
+			"name": "unlisten",
 			"params": [
 				{
 					"name": "eventName",
-					"description": "If given, all handlers listening to this event will be \n    unregistered.",
+					"description": "If given, all handlers listening to this event will be \n    unlistened.",
 					"type": "String="
 				},
 				{
 					"name": "handler",
-					"description": "Handler to unregister.",
+					"description": "Handler to unlisten.",
 					"type": "Function="
 				}
 			],
@@ -2238,7 +2412,78 @@
 		},
 		{
 			"file": "src/events.js",
-			"line": 111,
+			"line": 195,
+			"itemtype": "method",
+			"name": "hasListener",
+			"params": [
+				{
+					"name": "eventName",
+					"description": "Name of the event to be checked.",
+					"type": "String"
+				},
+				{
+					"name": "handler",
+					"description": "The function to be checked.",
+					"type": "Function="
+				}
+			],
+			"return": {
+				"description": "If handler is given, true iff the handler is listening to the given event\n    name. Otherwise, true iff there is a handler registered to the event name.",
+				"type": "Boolean"
+			},
+			"class": "Events"
+		},
+		{
+			"file": "src/events.js",
+			"line": 206,
+			"description": "Calls jQuery's on method on the element, registering the given event name and handler.",
+			"itemtype": "method",
+			"name": "on",
+			"params": [
+				{
+					"name": "eventName",
+					"description": "Name of the event to register the handler to.",
+					"type": "String"
+				},
+				{
+					"name": "handler",
+					"description": "Handler to be called for the given event.",
+					"type": "!Function"
+				}
+			],
+			"return": {
+				"description": "The Events object for chaining.",
+				"type": "Events"
+			},
+			"class": "Events"
+		},
+		{
+			"file": "src/events.js",
+			"line": 218,
+			"description": "Calls jQuery's off method on the element, unregistering the handlers in the scope for the \nelement.\n\n- If eventName and handler are given, only the handler listening to that event will be \n  unlistened.\n- If only eventName is given, all handlers listening to that event name will be unlistened.\n- If nothing is given, all handlers in the scope will be unlistened.",
+			"itemtype": "method",
+			"name": "unlisten",
+			"params": [
+				{
+					"name": "eventName",
+					"description": "If given, all handlers listening to this event will be \n    unlistened.",
+					"type": "String="
+				},
+				{
+					"name": "handler",
+					"description": "Handler to unlisten.",
+					"type": "Function="
+				}
+			],
+			"return": {
+				"description": "The Events object for chaining.",
+				"type": "!Events"
+			},
+			"class": "Events"
+		},
+		{
+			"file": "src/events.js",
+			"line": 239,
 			"description": "Creates an Events object that operates on the given element with the given scope.",
 			"itemtype": "method",
 			"name": "of",
@@ -2530,6 +2775,10 @@
 		},
 		{
 			"message": "Missing item type",
+			"line": " src/ability/droppable.js:32"
+		},
+		{
+			"message": "Missing item type",
 			"line": " src/ability/rotateable.js:59"
 		},
 		{
@@ -2566,11 +2815,7 @@
 		},
 		{
 			"message": "Missing item type",
-			"line": " src/events.js:17"
-		},
-		{
-			"message": "Missing item type\nUnregisters the handlers in the scope for the element.\n\n- If eventName and handler are given, only the handler listening to that event will be\nunregistered.\n- If only eventName is given, all handlers listening to that event name will be unregistered.\n- If no eventName is given, all handlers in the scope will be unregistered.",
-			"line": " src/events.js:69"
+			"line": " src/events.js:45"
 		},
 		{
 			"message": "Missing item type\nReferences all the modules.",

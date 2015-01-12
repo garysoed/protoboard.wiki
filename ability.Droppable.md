@@ -1,5 +1,5 @@
 # ability.Droppable
-**static**
+
 
 **extends**: [[<code>ability.Ability</code>|ability.Ability]]
 
@@ -7,17 +7,21 @@
 
 Provides decorator to make an element be a drop target for drag and drop.
 
+```javascript
+ability.Droppable(Boolean defaultValue)
+```
+
+<table><tr><td colspan="1">defaultValue</td><td><code>Boolean</code></td><td>True iff the ability should be enabled.</td></tr></table>
 
 
-
-## Attributes
+## Properties
 <table>
 <tr>
-<td><code>name</code></td>
-<td>The name of the ability.</td>
+<td>name</td>
+<td><code>string</code></td>
+<td><b>readonly</b> The name of the ability. This is used as an ID to refer to the registered abilities.</td>
 </tr>
 </table>
-
 
 ## Methods
 ### setDefaultValue
