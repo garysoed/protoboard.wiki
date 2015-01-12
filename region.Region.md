@@ -25,7 +25,7 @@ element.</td>
 <table>
 <tr>
 <td>ATTR_DROPPABLE</td>
-<td><b>Static</b> <code>string</code></td>
+<td><b>static</b> <code>string</code></td>
 <td>Refers to pb-droppable attribute</td>
 </tr>
 </table>

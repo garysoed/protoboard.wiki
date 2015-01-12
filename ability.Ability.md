@@ -14,7 +14,7 @@ Base class for all abilities.
 <tr>
 <td>name</td>
 <td><code>string</code></td>
-<td>The name of the ability.</td>
+<td>**readonly** The name of the ability.</td>
 </tr>
 </table>
 
