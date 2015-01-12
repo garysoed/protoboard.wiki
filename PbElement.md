@@ -7,8 +7,9 @@
 
 Base class of all ProtoBoard elements.
 
-## Constructor
-#### PbElement()
+```javascript
+PbElement()
+```
 
 
 

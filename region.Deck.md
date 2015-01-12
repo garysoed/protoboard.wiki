@@ -8,8 +8,9 @@
 Represents a collection of items that can be sorted. To use this, create a `pb-r-deck` element.
 Any child elements of this class are considered to be in the deck.
 
-## Constructor
-#### region.Deck()
+```javascript
+region.Deck()
+```
 
 
 

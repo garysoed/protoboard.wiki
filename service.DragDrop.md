@@ -7,8 +7,9 @@
 
 Service that keeps track of drag and drop.
 
-## Constructor
-#### service.DragDrop()
+```javascript
+service.DragDrop()
+```
 
 
 

@@ -11,8 +11,9 @@ To make a bag, create a `pb-r-bag` element. You can override the content of the 
 creating a child element with a `pb-placeholder-content` attribute. This element will be used for
 the placeholder content.
 
-## Constructor
-#### region.Bag()
+```javascript
+region.Bag()
+```
 
 
 

@@ -13,8 +13,9 @@ A simple movable component with only one state. Examples of token:
 To use this, create a `pb-c-token` element with one child element. This child element will be
 displayed as the token.
 
-## Constructor
-#### component.Token()
+```javascript
+component.Token()
+```
 
 
 

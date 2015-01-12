@@ -9,8 +9,9 @@ Element that displays the innerHTML of the `pb-u-preview` of element currently b
 over. This works in tandem with [[ui.Preview|ui.Preview]] and 
 [[service.Preview|service.Preview]].
 
-## Constructor
-#### ui.Previewer()
+```javascript
+ui.Previewer()
+```
 
 
 

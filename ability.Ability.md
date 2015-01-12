@@ -8,8 +8,9 @@
 Base class for all abilities. Any abilities must extend this class and implement the methods
 in this class.
 
-## Constructor
-#### ability.Ability()
+```javascript
+ability.Ability()
+```
 
 
 

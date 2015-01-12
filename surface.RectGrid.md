@@ -11,8 +11,9 @@ A surface that lays out its components in a grid. To use this, add attributes `p
 Add the contents of the grid as children of this element. Use `pb-row` and `pb-col` attributes on
 them to indicate their positions in the grid.
 
-## Constructor
-#### surface.RectGrid()
+```javascript
+surface.RectGrid()
+```
 
 
 

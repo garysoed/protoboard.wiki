@@ -7,8 +7,9 @@
 
 Base class for all components.
 
-## Constructor
-#### component.Component()
+```javascript
+component.Component()
+```
 
 
 

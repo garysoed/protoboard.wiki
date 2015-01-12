@@ -14,8 +14,9 @@ This class also registers a `{{#pb-for <from> <to> <step>}}` block helper. This 
 loop that copies the inner block several times. You can access the index of the loop using the
 `@index` variable.
 
-## Constructor
-#### ui.Template()
+```javascript
+ui.Template()
+```
 
 
 
