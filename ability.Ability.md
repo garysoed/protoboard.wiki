@@ -3,7 +3,8 @@
 
 **subclasses**: [[<code>ability.Contextable</code>|ability.Contextable]] [[<code>ability.Draggable</code>|ability.Draggable]] [[<code>ability.Droppable</code>|ability.Droppable]] [[<code>ability.Rotateable</code>|ability.Rotateable]] [[<code>ability.Shuffleable</code>|ability.Shuffleable]] [[<code>ability.Toggleable</code>|ability.Toggleable]] [[<code>ability.Triggerable</code>|ability.Triggerable]]
 
-Base class for all abilities.
+Base class for all abilities. Any new abilities must extend this class and implement the methods
+in this class.
 
 
 
@@ -34,15 +35,15 @@ Sets the default value of the given element.
 ### attributeChangedCallback
 
 ```javascript
-attributeChangedCallback(!Element el, String name, Object= oldValue, Object= newValue)
+attributeChangedCallback(!Element el, String name, Object oldValue, Object newValue)
 ```
 
 Called when an attribute was changed.
 
 <table><tr><td colspan="1">el</td><td>!<code>Element</code></td><td>The element whose attribute was changed.</td></tr>
 <tr><td colspan="1">name</td><td><code>String</code></td><td>The name of the attribute that was changed.</td></tr>
-<tr><td colspan="1">oldValue</td><td><code>Object</code>=</td><td>The old value of the attribute.</td></tr>
-<tr><td colspan="1">newValue</td><td><code>Object</code>=</td><td>The new value of the attribute.</td></tr></table>
+<tr><td colspan="1">oldValue</td><td><code>Object</code></td><td>The old value of the attribute.</td></tr>
+<tr><td colspan="1">newValue</td><td><code>Object</code></td><td>The new value of the attribute.</td></tr></table>
 
 
 ---

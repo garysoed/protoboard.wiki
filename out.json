@@ -291,7 +291,7 @@
 			"extension_for": [],
 			"file": "src/ability/ability.js",
 			"line": 3,
-			"description": "Base class for all abilities.",
+			"description": "Base class for all abilities. Any new abilities must extend this class and implement the methods\nin this class.",
 			"static": 1
 		},
 		"ability.Contextable": {
@@ -675,7 +675,7 @@
 		},
 		{
 			"file": "src/ability/ability.js",
-			"line": 11,
+			"line": 12,
 			"description": "Sets the default value of the given element.",
 			"itemtype": "method",
 			"name": "setDefaultValue",
@@ -690,7 +690,7 @@
 		},
 		{
 			"file": "src/ability/ability.js",
-			"line": 19,
+			"line": 20,
 			"description": "Called when an attribute was changed.",
 			"itemtype": "method",
 			"name": "attributeChangedCallback",
@@ -708,19 +708,19 @@
 				{
 					"name": "oldValue",
 					"description": "The old value of the attribute.",
-					"type": "Object="
+					"type": "Object"
 				},
 				{
 					"name": "newValue",
 					"description": "The new value of the attribute.",
-					"type": "Object="
+					"type": "Object"
 				}
 			],
 			"class": "ability.Ability"
 		},
 		{
 			"file": "src/ability/ability.js",
-			"line": 30,
+			"line": 31,
 			"description": "Called when the element is attached to the document.",
 			"itemtype": "method",
 			"name": "attachedCallback",
@@ -735,7 +735,7 @@
 		},
 		{
 			"file": "src/ability/ability.js",
-			"line": 38,
+			"line": 39,
 			"description": "Called when the element is detached from the document.",
 			"itemtype": "method",
 			"name": "detachedCallback",
@@ -750,7 +750,7 @@
 		},
 		{
 			"file": "src/ability/ability.js",
-			"line": 46,
+			"line": 47,
 			"description": "Triggers the effect of the ability on the given element.",
 			"itemtype": "method",
 			"name": "trigger",
@@ -765,7 +765,7 @@
 		},
 		{
 			"file": "src/ability/ability.js",
-			"line": 54,
+			"line": 55,
 			"description": "The name of the ability.",
 			"itemtype": "property",
 			"name": "name",
