@@ -1,8 +1,6 @@
 # ui.Template
 
-
 **extends**: [[<code>PbElement</code>|PbElement]]
-
 
 
 Contains a handlebars js template. When this element is created, it will process the handlebars

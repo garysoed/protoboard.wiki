@@ -1,8 +1,6 @@
 # ability.Triggerable
 
-
 **extends**: [[<code>ability.Ability</code>|ability.Ability]]
-
 
 
 Provides triggers to abilities supported by the app. Normally you don't need to register this to

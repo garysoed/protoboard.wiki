@@ -3,8 +3,6 @@
 
 
 
-
-
 Service that manages the distributing action.
 
 

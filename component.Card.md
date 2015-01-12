@@ -1,8 +1,6 @@
 # component.Card
 
-
 **extends**: [[<code>component.Component</code>|component.Component]]
-
 
 
 A representation of a card. To use this, create a `pb-c-card` element with two child elements:

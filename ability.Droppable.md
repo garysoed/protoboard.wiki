@@ -1,8 +1,6 @@
 # ability.Droppable
 **static**
-
 **extends**: [[<code>ability.Ability</code>|ability.Ability]]
-
 
 
 Provides decorator to make an element be a drop target for drag and drop.

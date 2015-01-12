@@ -3,8 +3,6 @@
 
 
 
-
-
 Wrapper around Hammer JS.
 
 

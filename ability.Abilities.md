@@ -3,8 +3,6 @@
 
 
 
-
-
 Entry point to add any abilities to custom elements. Note that this only works on custom
 elements.
 

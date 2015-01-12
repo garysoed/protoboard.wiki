@@ -1,8 +1,6 @@
 # region.Region
 
-
 **extends**: <code>HTMLElement</code>
-
 **subclasses**: [[<code>region.Bag</code>|region.Bag]] [[<code>region.Deck</code>|region.Deck]] [[<code>region.Rect</code>|region.Rect]]
 
 Base class of all regions. All regions are drop targets.

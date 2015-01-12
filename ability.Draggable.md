@@ -1,8 +1,6 @@
 # ability.Draggable
 **static**
-
 **extends**: [[<code>ability.Ability</code>|ability.Ability]]
-
 
 
 Provides decorator to make an element draggable. Use [[Abilities|ability.Abilities]] to decorate

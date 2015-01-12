@@ -3,8 +3,6 @@
 
 
 
-
-
 Service that keeps track of drag and drop.
 
 ## Constructor

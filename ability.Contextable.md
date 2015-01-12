@@ -1,8 +1,6 @@
 # ability.Contextable
 **static**
-
 **extends**: [[<code>ability.Ability</code>|ability.Ability]]
-
 
 
 Provides decorator to show context menu on an element. To use this, pass a configuration object

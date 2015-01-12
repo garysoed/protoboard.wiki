@@ -1,8 +1,6 @@
 # ability.Toggleable
 **static**
-
 **extends**: [[<code>ability.Ability</code>|ability.Ability]]
-
 
 
 

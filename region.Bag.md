@@ -1,8 +1,6 @@
 # region.Bag
 
-
 **extends**: [[<code>region.Region</code>|region.Region]]
-
 
 
 A collection of components. You cannot see the component until you drag one out of it.

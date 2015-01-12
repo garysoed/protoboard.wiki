@@ -1,8 +1,6 @@
 # surface.RectGrid
 
-
 **extends**: [[<code>PbElement</code>|PbElement]]
-
 
 
 A surface that lays out its components in a grid. To use this, add attributes `pb-row` and
