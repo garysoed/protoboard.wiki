@@ -8,9 +8,9 @@
 Provides decorator to show context menu on an element. To use this, pass a configuration object
 into the constructor. The configuration object determines the structure of the menu. The key of
 the object is the label to be shown on the menu. The value can be any of the following:
-- ability.Ability object: This will display the label as a menu item which triggers the ability
-  when clicked.
-- undefined: This will display a horizontal line. The label's value is ignored.
+- [[ability.Ability|ability.Ability]] object: This will display the label as a menu item which 
+  triggers the ability when clicked.
+- `undefined`: This will display a horizontal line. The label's value is ignored.
 - Configuration object: This will use the label as a menu item to open a submenu specified by the
   given configuration.
 

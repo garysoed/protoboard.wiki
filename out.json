@@ -303,7 +303,7 @@
 			"extension_for": [],
 			"file": "src/ability/contextable.js",
 			"line": 5,
-			"description": "Provides decorator to show context menu on an element. To use this, pass a configuration object\ninto the constructor. The configuration object determines the structure of the menu. The key of\nthe object is the label to be shown on the menu. The value can be any of the following:\n- ability.Ability object: This will display the label as a menu item which triggers the ability\n  when clicked.\n- undefined: This will display a horizontal line. The label's value is ignored.\n- Configuration object: This will use the label as a menu item to open a submenu specified by the\n  given configuration.\n\nTODO(gs): Maybe change the config to take an array of objects?",
+			"description": "Provides decorator to show context menu on an element. To use this, pass a configuration object\ninto the constructor. The configuration object determines the structure of the menu. The key of\nthe object is the label to be shown on the menu. The value can be any of the following:\n- [[ability.Ability|ability.Ability]] object: This will display the label as a menu item which \n  triggers the ability when clicked.\n- `undefined`: This will display a horizontal line. The label's value is ignored.\n- Configuration object: This will use the label as a menu item to open a submenu specified by the\n  given configuration.\n\nTODO(gs): Maybe change the config to take an array of objects?",
 			"extends": "ability.Ability"
 		},
 		"ability.Draggable": {
@@ -317,7 +317,6 @@
 			"file": "src/ability/draggable.js",
 			"line": 9,
 			"description": "Provides decorator to make an element draggable. Use [[Abilities|ability.Abilities]] to decorate\nthe element. Note that these methods should be called with the element to be decorated as the\nscope.",
-			"static": 1,
 			"extends": "ability.Ability"
 		},
 		"ability.Droppable": {
@@ -773,7 +772,7 @@
 		},
 		{
 			"file": "src/ability/contextable.js",
-			"line": 32,
+			"line": 33,
 			"is_constructor": 1,
 			"params": [
 				{
@@ -786,7 +785,72 @@
 		},
 		{
 			"file": "src/ability/contextable.js",
-			"line": 78,
+			"line": 43,
+			"description": "Creates a menu element based on the given configuration. See the class' description for the\nformat of the configuration.",
+			"itemtype": "method",
+			"name": "__createMenuEl__",
+			"params": [
+				{
+					"name": "config",
+					"description": "The configuration object used to create a menu element.",
+					"type": "!Object"
+				}
+			],
+			"return": {
+				"description": "The menu element created based on the configuration object.",
+				"type": "!Element"
+			},
+			"access": "private",
+			"tagname": "",
+			"class": "ability.Contextable"
+		},
+		{
+			"file": "src/ability/contextable.js",
+			"line": 80,
+			"description": "Triggers the given ability on the current element.",
+			"itemtype": "method",
+			"name": "__trigger__",
+			"params": [
+				{
+					"name": "ability",
+					"description": "The ability to trigger.",
+					"type": "ability.Ability"
+				}
+			],
+			"access": "private",
+			"tagname": "",
+			"class": "ability.Contextable"
+		},
+		{
+			"file": "src/ability/contextable.js",
+			"line": 91,
+			"description": "Handles event called when the context menu is shown.",
+			"itemtype": "method",
+			"name": "__onShow__",
+			"params": [
+				{
+					"name": "config",
+					"description": "The configuration object passed into jQuery's contextMenu.",
+					"type": "!Object"
+				}
+			],
+			"access": "private",
+			"tagname": "",
+			"class": "ability.Contextable"
+		},
+		{
+			"file": "src/ability/contextable.js",
+			"line": 102,
+			"description": "Handles event called when the context menu is hidden.",
+			"itemtype": "method",
+			"name": "__onHide__",
+			"access": "private",
+			"tagname": "",
+			"class": "ability.Contextable"
+		},
+		{
+			"file": "src/ability/contextable.js",
+			"line": 112,
 			"description": "Creates the context menu and append it to the element.",
 			"itemtype": "method",
 			"name": "setDefaultValue",
@@ -801,7 +865,7 @@
 		},
 		{
 			"file": "src/ability/contextable.js",
-			"line": 101,
+			"line": 136,
 			"description": "Name of the ability.",
 			"itemtype": "property",
 			"name": "name",
@@ -811,7 +875,7 @@
 		},
 		{
 			"file": "src/ability/draggable.js",
-			"line": 19,
+			"line": 18,
 			"description": "Set to true to make this element draggable.",
 			"itemtype": "attribute",
 			"name": "pb-draggable",
@@ -832,7 +896,80 @@
 		},
 		{
 			"file": "src/ability/draggable.js",
-			"line": 78,
+			"line": 45,
+			"description": "Handler called when the dragging has ended.",
+			"itemtype": "method",
+			"name": "__onDragEnd__",
+			"params": [
+				{
+					"name": "el",
+					"description": "Element being dragged.",
+					"type": "!Element"
+				}
+			],
+			"access": "private",
+			"tagname": "",
+			"class": "ability.Draggable"
+		},
+		{
+			"file": "src/ability/draggable.js",
+			"line": 56,
+			"description": "Handler called when dragging has started.",
+			"itemtype": "method",
+			"name": "__onDragStart__",
+			"params": [
+				{
+					"name": "el",
+					"description": "Element being dragged.",
+					"type": "!Element"
+				},
+				{
+					"name": "event",
+					"description": "The drag start event.",
+					"type": "!Event"
+				}
+			],
+			"access": "private",
+			"tagname": "",
+			"class": "ability.Draggable"
+		},
+		{
+			"file": "src/ability/draggable.js",
+			"line": 76,
+			"description": "Registers the handlers associated with this ability to the given element.",
+			"itemtype": "method",
+			"name": "__register__",
+			"params": [
+				{
+					"name": "element",
+					"description": "The element to register the handlers to.",
+					"type": "!Element"
+				}
+			],
+			"access": "private",
+			"tagname": "",
+			"class": "ability.Draggable"
+		},
+		{
+			"file": "src/ability/draggable.js",
+			"line": 93,
+			"description": "Unregisters the handlers associated with this ability from the given element.",
+			"itemtype": "method",
+			"name": "__unregister__",
+			"params": [
+				{
+					"name": "element",
+					"description": "The element to unregister the handlers from.",
+					"type": "!Element"
+				}
+			],
+			"access": "private",
+			"tagname": "",
+			"class": "ability.Draggable"
+		},
+		{
+			"file": "src/ability/draggable.js",
+			"line": 107,
 			"description": "Sets the default value of the given element.",
 			"itemtype": "method",
 			"name": "setDefaultValue",
@@ -847,7 +984,7 @@
 		},
 		{
 			"file": "src/ability/draggable.js",
-			"line": 90,
+			"line": 119,
 			"description": "Handles attribute change.",
 			"itemtype": "method",
 			"name": "attributeChangedCallback",
@@ -877,7 +1014,7 @@
 		},
 		{
 			"file": "src/ability/draggable.js",
-			"line": 110,
+			"line": 139,
 			"description": "Handles registration when the element is attached to the document.",
 			"itemtype": "method",
 			"name": "attachedCallback",
@@ -892,7 +1029,7 @@
 		},
 		{
 			"file": "src/ability/draggable.js",
-			"line": 122,
+			"line": 151,
 			"description": "Handles unregistration when the element is detached from the document.",
 			"itemtype": "method",
 			"name": "detachedCallback",
@@ -907,7 +1044,7 @@
 		},
 		{
 			"file": "src/ability/draggable.js",
-			"line": 132,
+			"line": 161,
 			"description": "Returns the element that will be moved, if the given element were to be dragged and dropped.",
 			"itemtype": "method",
 			"name": "getMovedElement",
@@ -926,11 +1063,12 @@
 		},
 		{
 			"file": "src/ability/draggable.js",
-			"line": 143,
-			"description": "The name of the ability.",
-			"itemtype": "attribute",
+			"line": 172,
+			"description": "The name of the ability. This is used as an ID to refer to the registered abilities.",
+			"itemtype": "property",
 			"name": "name",
 			"type": "string",
+			"readonly": "",
 			"class": "ability.Draggable"
 		},
 		{
@@ -2384,7 +2522,7 @@
 	"warnings": [
 		{
 			"message": "Missing item type",
-			"line": " src/ability/contextable.js:32"
+			"line": " src/ability/contextable.js:33"
 		},
 		{
 			"message": "Missing item type",

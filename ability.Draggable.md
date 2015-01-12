@@ -1,5 +1,5 @@
 # ability.Draggable
-**static**
+
 
 **extends**: [[<code>ability.Ability</code>|ability.Ability]]
 
@@ -9,6 +9,9 @@ Provides decorator to make an element draggable. Use [[Abilities|ability.Abiliti
 the element. Note that these methods should be called with the element to be decorated as the
 scope.
 
+```javascript
+ability.Draggable(Boolean defaultValue)
+```
 
 <table><tr><td colspan="1">defaultValue</td><td><code>Boolean</code></td><td>Default value of the element. True iff the element should be    enabled by default.</td></tr></table>
 
@@ -18,12 +21,16 @@ scope.
 <td><code>pb-draggable</code></td>
 <td>Set to true to make this element draggable.</td>
 </tr>
-<tr>
-<td><code>name</code></td>
-<td>The name of the ability.</td>
-</tr>
 </table>
 
+## Properties
+<table>
+<tr>
+<td>name</td>
+<td><code>string</code></td>
+<td><b>readonly</b> The name of the ability. This is used as an ID to refer to the registered abilities.</td>
+</tr>
+</table>
 
 ## Methods
 ### setDefaultValue
