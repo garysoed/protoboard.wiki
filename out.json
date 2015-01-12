@@ -764,7 +764,7 @@
 		{
 			"file": "src/ability/ability.js",
 			"line": 54,
-			"description": "The name of the ability.",
+			"description": "The name of the ability. This is used as an ID to refer to the registered abilities.",
 			"itemtype": "property",
 			"name": "name",
 			"type": "string",
@@ -802,10 +802,11 @@
 		{
 			"file": "src/ability/contextable.js",
 			"line": 101,
-			"description": "The name of the ability.",
-			"itemtype": "attribute",
+			"description": "Name of the ability.",
+			"itemtype": "property",
 			"name": "name",
 			"type": "string",
+			"readonly": "",
 			"class": "ability.Contextable"
 		},
 		{

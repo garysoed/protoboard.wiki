@@ -22,14 +22,15 @@ ability.Contextable(Object config)
 
 <table><tr><td colspan="1">config</td><td><code>Object</code></td><td>The configuration object to describe the menu. See the class'   description for this.</td></tr></table>
 
-## Attributes
+
+## Properties
 <table>
 <tr>
-<td><code>name</code></td>
-<td>The name of the ability.</td>
+<td>name</td>
+<td><code>string</code></td>
+<td><b>readonly</b> Name of the ability.</td>
 </tr>
 </table>
-
 
 ## Methods
 ### setDefaultValue
