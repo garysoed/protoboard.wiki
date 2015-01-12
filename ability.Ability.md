@@ -1,9 +1,9 @@
 # ability.Ability
-**Static**
+**static**
 
 
 
-**Subclasses**: [[<code>ability.Contextable</code>|ability.Contextable]] [[<code>ability.Draggable</code>|ability.Draggable]] [[<code>ability.Droppable</code>|ability.Droppable]] [[<code>ability.Rotateable</code>|ability.Rotateable]] [[<code>ability.Shuffleable</code>|ability.Shuffleable]] [[<code>ability.Toggleable</code>|ability.Toggleable]] [[<code>ability.Triggerable</code>|ability.Triggerable]]
+**subclasses**: [[<code>ability.Contextable</code>|ability.Contextable]] [[<code>ability.Draggable</code>|ability.Draggable]] [[<code>ability.Droppable</code>|ability.Droppable]] [[<code>ability.Rotateable</code>|ability.Rotateable]] [[<code>ability.Shuffleable</code>|ability.Shuffleable]] [[<code>ability.Toggleable</code>|ability.Toggleable]] [[<code>ability.Triggerable</code>|ability.Triggerable]]
 
 Base class for all abilities.
 

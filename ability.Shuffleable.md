@@ -1,7 +1,7 @@
 # ability.Shuffleable
 
 
-**Extends**: [[<code>ability.Ability</code>|ability.Ability]]
+**extends**: [[<code>ability.Ability</code>|ability.Ability]]
 
 
 

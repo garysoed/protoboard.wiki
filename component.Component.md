@@ -1,9 +1,9 @@
 # component.Component
 
 
-**Extends**: [[<code>PbElement</code>|PbElement]]
+**extends**: [[<code>PbElement</code>|PbElement]]
 
-**Subclasses**: [[<code>component.Card</code>|component.Card]] [[<code>component.Token</code>|component.Token]]
+**subclasses**: [[<code>component.Card</code>|component.Card]] [[<code>component.Token</code>|component.Token]]
 
 Base class for all components.
 

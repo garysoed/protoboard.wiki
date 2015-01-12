@@ -1,5 +1,5 @@
 # pb.HammerWrapper
-**Static**
+**static**
 
 
 

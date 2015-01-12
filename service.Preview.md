@@ -1,5 +1,5 @@
 # service.Preview
-**Static**
+**static**
 
 
 

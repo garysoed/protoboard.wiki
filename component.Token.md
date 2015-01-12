@@ -1,7 +1,7 @@
 # component.Token
 
 
-**Extends**: [[<code>component.Component</code>|component.Component]]
+**extends**: [[<code>component.Component</code>|component.Component]]
 
 
 

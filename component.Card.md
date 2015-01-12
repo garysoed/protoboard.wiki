@@ -1,7 +1,7 @@
 # component.Card
 
 
-**Extends**: [[<code>component.Component</code>|component.Component]]
+**extends**: [[<code>component.Component</code>|component.Component]]
 
 
 

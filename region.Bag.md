@@ -1,7 +1,7 @@
 # region.Bag
 
 
-**Extends**: [[<code>region.Region</code>|region.Region]]
+**extends**: [[<code>region.Region</code>|region.Region]]
 
 
 

@@ -1,5 +1,5 @@
 # Events
-**Static**
+**static**
 
 
 

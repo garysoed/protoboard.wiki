@@ -1,5 +1,5 @@
 # ability.Abilities
-**Static**
+**static**
 
 
 

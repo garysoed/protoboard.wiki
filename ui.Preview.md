@@ -1,7 +1,7 @@
 # ui.Preview
 
 
-**Extends**: [[<code>PbElement</code>|PbElement]]
+**extends**: [[<code>PbElement</code>|PbElement]]
 
 
 
