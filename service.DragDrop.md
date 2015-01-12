@@ -16,17 +16,17 @@ Service that keeps track of drag and drop.
 <tr>
 <td>lastDraggedEl</td>
 <td><code>Element</code></td>
-<td>**readonly** Last element that was dragged.</td>
+<td><b>readonly</b> Last element that was dragged.</td>
 </tr>
 <tr>
 <td>offsetX</td>
 <td><code>number</code></td>
-<td>**readonly** The x offset from the mouse cursor to the top left edge of the element being dragged.</td>
+<td><b>readonly</b> The x offset from the mouse cursor to the top left edge of the element being dragged.</td>
 </tr>
 <tr>
 <td>offsetY</td>
 <td><code>number</code></td>
-<td>**readonly** The y offset from the mouse cursor to the top left edge of the element being dragged.</td>
+<td><b>readonly</b> The y offset from the mouse cursor to the top left edge of the element being dragged.</td>
 </tr>
 </table>
 
