@@ -19,8 +19,7 @@ Supported triggers:
 ability.Triggerable(Object= defaultValue, Array.<ability.Ability>= knownAbilities)
 ```
 
-<table><tr><td colspan="1">defaultValue</td><td><code>Object</code>=</td><td>An object with the triggerable type string as the key, and     the triggered ability's name as the value. These keys correspond to the element's     attributes. Defaults to empty object.</td></tr>
-<tr><td colspan="1">knownAbilities</td><td><code>Array.</code>&lt;[[<code>ability.Ability</code>|ability.Ability]]&gt;=</td><td>A list of known abilities. This is used     when the element's attribute value is changed. Defaults to empty array.</td></tr></table>
+<table><tr><td colspan="1">defaultValue</td><td><code>Object</code>=</td><td>An object with the triggerable type string as the key, and     the triggered ability's name as the value. These keys correspond to the element's     attributes. Defaults to empty object.</td></tr><tr><td colspan="1">knownAbilities</td><td><code>Array.</code>&lt;[[<code>ability.Ability</code>|ability.Ability]]&gt;=</td><td>A list of known abilities. This is used     when the element's attribute value is changed. Defaults to empty array.</td></tr></table>
 
 ## Attributes
 <table>
@@ -64,10 +63,7 @@ attributeChangedCallback(!Element el, String name, String oldValue, String newVa
 
 Handles attribute change.
 
-<table><tr><td colspan="1">el</td><td>!<code>Element</code></td><td>The element whose attribute was changed.</td></tr>
-<tr><td colspan="1">name</td><td><code>String</code></td><td>Name of the attribute that was changed.</td></tr>
-<tr><td colspan="1">oldValue</td><td><code>String</code></td><td>Old value of the changed attribute.</td></tr>
-<tr><td colspan="1">newValue</td><td><code>String</code></td><td>New value of the changed attribute.</td></tr></table>
+<table><tr><td colspan="1">el</td><td>!<code>Element</code></td><td>The element whose attribute was changed.</td></tr><tr><td colspan="1">name</td><td><code>String</code></td><td>Name of the attribute that was changed.</td></tr><tr><td colspan="1">oldValue</td><td><code>String</code></td><td>Old value of the changed attribute.</td></tr><tr><td colspan="1">newValue</td><td><code>String</code></td><td>New value of the changed attribute.</td></tr></table>
 
 
 ---

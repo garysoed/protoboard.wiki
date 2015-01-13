@@ -64,9 +64,7 @@ attributeChangedCallback(String name, String oldValue, String newValue)
 
 Called when the element's attribute has changed
 
-<table><tr><td colspan="1">name</td><td><code>String</code></td><td>The name of the changed attribute.</td></tr>
-<tr><td colspan="1">oldValue</td><td><code>String</code></td><td>The old value of the attribute.</td></tr>
-<tr><td colspan="1">newValue</td><td><code>String</code></td><td>The new value of the attribute.</td></tr></table>
+<table><tr><td colspan="1">name</td><td><code>String</code></td><td>The name of the changed attribute.</td></tr><tr><td colspan="1">oldValue</td><td><code>String</code></td><td>The old value of the attribute.</td></tr><tr><td colspan="1">newValue</td><td><code>String</code></td><td>The new value of the attribute.</td></tr></table>
 
 
 ---
@@ -78,8 +76,7 @@ static [type] register(!Document currentDoc, !Element bagTemplate)
 
 Registers `pb-r-bag` to the document.
 
-<table><tr><td colspan="1">currentDoc</td><td>!<code>Document</code></td><td>The document object to register the element to.</td></tr>
-<tr><td colspan="1">bagTemplate</td><td>!<code>Element</code></td><td>The template for the pb-r-bag's element DOM.</td></tr></table>
+<table><tr><td colspan="1">currentDoc</td><td>!<code>Document</code></td><td>The document object to register the element to.</td></tr><tr><td colspan="1">bagTemplate</td><td>!<code>Element</code></td><td>The template for the pb-r-bag's element DOM.</td></tr></table>
 
 **returns** <code>[type]</code>: [description]
 
