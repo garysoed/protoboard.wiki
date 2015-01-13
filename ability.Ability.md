@@ -9,7 +9,7 @@ Base class for all abilities. Any abilities must extend this class and implement
 in this class.
 
 ```javascript
-ability.Ability()
+new ability.Ability()
 ```
 
 

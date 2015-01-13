@@ -13,7 +13,7 @@ By default, the card starts by showing its back. If you want to make it start by
 front face, add `pb-showfront="true"` to the `pb-c-card`.
 
 ```javascript
-component.Card()
+new component.Card()
 ```
 
 

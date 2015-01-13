@@ -12,7 +12,7 @@ Add the contents of the grid as children of this element. Use `pb-row` and `pb-c
 them to indicate their positions in the grid.
 
 ```javascript
-surface.RectGrid()
+new surface.RectGrid()
 ```
 
 

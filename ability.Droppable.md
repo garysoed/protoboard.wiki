@@ -8,7 +8,7 @@
 Provides decorator to make an element be a drop target for drag and drop.
 
 ```javascript
-ability.Droppable(Boolean defaultValue)
+new ability.Droppable(Boolean defaultValue)
 ```
 
 <table><tr><td colspan="1">defaultValue</td><td><code>Boolean</code></td><td>True iff the ability should be enabled.</td></tr></table>

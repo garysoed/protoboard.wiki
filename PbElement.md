@@ -8,7 +8,7 @@
 Base class of all ProtoBoard elements.
 
 ```javascript
-PbElement()
+new PbElement()
 ```
 
 

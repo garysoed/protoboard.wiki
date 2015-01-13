@@ -8,7 +8,7 @@
 Provides decorator to make the component be able to shuffle the child elements.
 
 ```javascript
-ability.Shuffleable(Boolean= defaultEnabled)
+new ability.Shuffleable(Boolean= defaultEnabled)
 ```
 
 <table><tr><td colspan="1">defaultEnabled</td><td><code>Boolean</code>=</td><td>True iff this ability should be enabled by default. Defaults    to true.</td></tr></table>

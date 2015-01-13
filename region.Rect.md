@@ -8,7 +8,7 @@
 An arbitrary rectangular region. You can position elements anywhere in this region.
 
 ```javascript
-region.Rect()
+new region.Rect()
 ```
 
 

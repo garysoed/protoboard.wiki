@@ -8,7 +8,7 @@
 Provides decorator to make an element toggleable between two states.
 
 ```javascript
-ability.Toggleable(Boolean defaultEnabled, Boolean defaultShowFront)
+new ability.Toggleable(Boolean defaultEnabled, Boolean defaultShowFront)
 ```
 
 <table><tr><td colspan="1">defaultEnabled</td><td><code>Boolean</code></td><td>True iff the element registered to this ability will have    this ability enabled by default.</td></tr><tr><td colspan="1">defaultShowFront</td><td><code>Boolean</code></td><td>True iff the element registered to this ability will    show the front side by default.</td></tr></table>

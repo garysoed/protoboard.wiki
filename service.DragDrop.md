@@ -8,7 +8,7 @@
 Service that keeps track of drag and drop.
 
 ```javascript
-service.DragDrop()
+new service.DragDrop()
 ```
 
 

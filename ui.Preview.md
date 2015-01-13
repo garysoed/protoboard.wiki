@@ -9,7 +9,7 @@ Class that contains a preview if the mouse enters the parent element. This will 
 the children element as preview.
 
 ```javascript
-ui.Preview()
+new ui.Preview()
 ```
 
 

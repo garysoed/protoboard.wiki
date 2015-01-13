@@ -14,7 +14,7 @@ To use this, create a `pb-c-token` element with one child element. This child el
 displayed as the token.
 
 ```javascript
-component.Token()
+new component.Token()
 ```
 
 

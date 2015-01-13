@@ -8,7 +8,7 @@
 Base class of all regions. All regions are drop targets.
 
 ```javascript
-region.Region()
+new region.Region()
 ```
 
 

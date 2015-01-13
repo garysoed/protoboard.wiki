@@ -10,7 +10,7 @@ the element. Note that these methods should be called with the element to be dec
 scope.
 
 ```javascript
-ability.Draggable(Boolean defaultValue)
+new ability.Draggable(Boolean defaultValue)
 ```
 
 <table><tr><td colspan="1">defaultValue</td><td><code>Boolean</code></td><td>Default value of the element. True iff the element should be    enabled by default.</td></tr></table>

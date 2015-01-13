@@ -12,7 +12,7 @@ creating a child element with a `pb-placeholder-content` attribute. This element
 the placeholder content.
 
 ```javascript
-region.Bag()
+new region.Bag()
 ```
 
 

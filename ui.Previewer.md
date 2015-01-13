@@ -10,7 +10,7 @@ over. This works in tandem with [[ui.Preview|ui.Preview]] and
 [[service.Preview|service.Preview]].
 
 ```javascript
-ui.Previewer()
+new ui.Previewer()
 ```
 
 

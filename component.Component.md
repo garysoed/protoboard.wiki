@@ -8,7 +8,7 @@
 Base class for all components.
 
 ```javascript
-component.Component()
+new component.Component()
 ```
 
 

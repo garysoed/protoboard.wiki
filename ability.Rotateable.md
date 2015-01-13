@@ -8,7 +8,7 @@
 Makes the component rotateable. This adds a transform rotateZ CSS rule to the component.
 
 ```javascript
-ability.Rotateable(Array.<number> defaultOrientations, Number defaultIndex)
+new ability.Rotateable(Array.<number> defaultOrientations, Number defaultIndex)
 ```
 
 <table><tr><td colspan="1">defaultOrientations</td><td><code>Array.</code>&lt;<code>number</code&gt;></td><td>Array of default orientations, in degrees.</td></tr><tr><td colspan="1">defaultIndex</td><td><code>Number</code></td><td>The index of the default orientation.</td></tr></table>

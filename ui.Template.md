@@ -15,7 +15,7 @@ loop that copies the inner block several times. You can access the index of the 
 `@index` variable.
 
 ```javascript
-ui.Template()
+new ui.Template()
 ```
 
 

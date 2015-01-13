@@ -9,7 +9,7 @@ Represents a collection of items that can be sorted. To use this, create a `pb-r
 Any child elements of this class are considered to be in the deck.
 
 ```javascript
-region.Deck()
+new region.Deck()
 ```
 
 
