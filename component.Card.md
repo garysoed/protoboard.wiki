@@ -12,6 +12,16 @@ A representation of a card. To use this, create a `pb-c-card` element with two c
 By default, the card starts by showing its back. If you want to make it start by showing the 
 front face, add `pb-showfront="true"` to the `pb-c-card`.
 
+## Example 0
+```
+
+   <!-- Create a card that starts by displaying its front side -->
+   <pb-c-card pb-showfront="true">
+     <div class="pb-front">Front side</div>
+     <div class="pb-back">Back side</div>
+   </pb-c-card>
+```
+
 ```javascript
 new component.Card()
 ```
@@ -21,6 +31,18 @@ new component.Card()
 
 
 ## Methods
+### createdCallback
+
+```javascript
+createdCallback()
+```
+
+Called when the element is created
+
+
+
+
+---
 ### register
 
 ```javascript
