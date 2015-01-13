@@ -1306,7 +1306,7 @@
 				{
 					"name": "defaultOrientations",
 					"description": "Array of default orientations, in degrees.",
-					"type": "Array.<number>"
+					"type": "Array"
 				},
 				{
 					"name": "defaultIndex",
