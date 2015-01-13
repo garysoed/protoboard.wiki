@@ -20,10 +20,10 @@ front face, add `pb-showfront="true"` to the `pb-c-card`.
 </pb-c-card>
 ```
 
-Supported actions:
-- [[Draggable|action.Draggable]]: Default enabled.
-- [[Toggleable|action.Toggleable]]: Default enabled on click.
-- [[Rotateable|action.Rotateable]]: Default disabled.
+Supported abilities:
+- [[Draggable|ability.Draggable]]: Default enabled.
+- [[Toggleable|ability.Toggleable]]: Default enabled on click.
+- [[Rotateable|ability.Rotateable]]: Default disabled.
 
 ```javascript
 new component.Card()
