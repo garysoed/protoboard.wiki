@@ -42,9 +42,7 @@ dragStart(!Element draggedEl, Number offsetX, Number offsetY)
 
 Start dragging the given element.
 
-<table><tr><td colspan="1">draggedEl</td><td>!<code>Element</code></td><td>The element that is dragged.</td></tr>
-<tr><td colspan="1">offsetX</td><td><code>Number</code></td><td>The x offset from the mouse cursor to the top left edge of the element    being dragged.</td></tr>
-<tr><td colspan="1">offsetY</td><td><code>Number</code></td><td>The y offset from the mouse cursor to the top left edge of the element    being dragged.</td></tr></table>
+<table><tr><td colspan="1">draggedEl</td><td>!<code>Element</code></td><td>The element that is dragged.</td></tr><tr><td colspan="1">offsetX</td><td><code>Number</code></td><td>The x offset from the mouse cursor to the top left edge of the element    being dragged.</td></tr><tr><td colspan="1">offsetY</td><td><code>Number</code></td><td>The y offset from the mouse cursor to the top left edge of the element    being dragged.</td></tr></table>
 
 
 ---
