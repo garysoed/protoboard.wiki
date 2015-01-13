@@ -8,7 +8,8 @@
 
 
 
-<table><tr><td colspan="1">defaultEnabled</td><td><code>Boolean</code></td><td>True iff the element registered to this ability will have    this ability enabled by default.</td></tr><tr><td colspan="1">defaultShowFront</td><td><code>Boolean</code></td><td>True iff the element registered to this ability will    show the front side by default.</td></tr></table>
+<table><tr><td colspan="1">defaultEnabled</td><td><code>Boolean</code></td><td>True iff the element registered to this ability will have    this ability enabled by default.</td></tr>
+<tr><td colspan="1">defaultShowFront</td><td><code>Boolean</code></td><td>True iff the element registered to this ability will    show the front side by default.</td></tr></table>
 
 ## Attributes
 <table>
@@ -20,12 +21,16 @@
 <td><code>pb-showfront</code></td>
 <td>Set to true to show the front side of the element, however front is defined.</td>
 </tr>
-<tr>
-<td><code>name</code></td>
-<td>The name of the ability.</td>
-</tr>
 </table>
 
+## Properties
+<table>
+<tr>
+<td>name</td>
+<td><code>string</code></td>
+<td><b>readonly</b> The name of the ability. This is used as an ID to refer to the registered abilities.</td>
+</tr>
+</table>
 
 ## Methods
 ### setDefaultValue

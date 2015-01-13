@@ -25,7 +25,9 @@ for custom elements.
 
 Look at other classes in ability module to see what are supported.
 
-<table><tr><td colspan="1">ctor</td><td>!<code>Function</code></td><td>Constructor of the element to add the abilities to.</td></tr><tr><td colspan="1">cfg</td><td>!<code>Map.</code>&lt;<code>string</code>, [[<code>ability.Ability</code>|ability.Ability]]&gt;</td><td>Map with the trigger type as the key, and ability   to be triggered as the value.</td></tr><tr><td colspan="1">...abilities</td><td>[[<code>ability.Ability</code>|ability.Ability]]</td><td>Other abilities to register.</td></tr></table>
+<table><tr><td colspan="1">ctor</td><td>!<code>Function</code></td><td>Constructor of the element to add the abilities to.</td></tr>
+<tr><td colspan="1">cfg</td><td>!<code>Map.</code>&lt;<code>string</code>, [[<code>ability.Ability</code>|ability.Ability]]&gt;</td><td>Map with the trigger type as the key, and ability   to be triggered as the value.</td></tr>
+<tr><td colspan="1">...abilities</td><td>[[<code>ability.Ability</code>|ability.Ability]]</td><td>Other abilities to register.</td></tr></table>
 
 
 ---

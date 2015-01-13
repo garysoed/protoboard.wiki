@@ -11,8 +11,22 @@ Makes the component rotateable. This adds a transform rotateZ CSS rule to the co
 ability.Rotateable(Array defaultOrientations, Number defaultIndex)
 ```
 
-<table><tr><td colspan="1">defaultOrientations</td><td><code>Array</code></td><td>Array of default orientations, in degrees.</td></tr><tr><td colspan="1">defaultIndex</td><td><code>Number</code></td><td>The index of the default orientation.</td></tr></table>
+<table><tr><td colspan="1">defaultOrientations</td><td><code>Array</code></td><td>Array of default orientations, in degrees.</td></tr>
+<tr><td colspan="1">defaultIndex</td><td><code>Number</code></td><td>The index of the default orientation.</td></tr></table>
 
+## Attributes
+<table>
+<tr>
+<td><code>pb-rotateable</code></td>
+<td>Set to space separated numbers indicating the orientations, in degrees, that this element can 
+take. You can also set this to "true" to use the default set of orientations.</td>
+</tr>
+<tr>
+<td><code>pb-rotateable</code></td>
+<td>This is the initial orientation index of the element. Set it to the index of the orientation 
+specified in `pb-rotateable` attribute.</td>
+</tr>
+</table>
 
 ## Properties
 <table>
@@ -44,7 +58,10 @@ attributeChangedCallback(!Element el, String name, String oldValue, String newVa
 
 Handles attribute change.
 
-<table><tr><td colspan="1">el</td><td>!<code>Element</code></td><td>The element whose attribute was changed.</td></tr><tr><td colspan="1">name</td><td><code>String</code></td><td>Name of the attribute that was changed.</td></tr><tr><td colspan="1">oldValue</td><td><code>String</code></td><td>Old value of the changed attribute.</td></tr><tr><td colspan="1">newValue</td><td><code>String</code></td><td>New value of the changed attribute.</td></tr></table>
+<table><tr><td colspan="1">el</td><td>!<code>Element</code></td><td>The element whose attribute was changed.</td></tr>
+<tr><td colspan="1">name</td><td><code>String</code></td><td>Name of the attribute that was changed.</td></tr>
+<tr><td colspan="1">oldValue</td><td><code>String</code></td><td>Old value of the changed attribute.</td></tr>
+<tr><td colspan="1">newValue</td><td><code>String</code></td><td>New value of the changed attribute.</td></tr></table>
 
 
 ---

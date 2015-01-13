@@ -45,7 +45,10 @@ attributeChangedCallback(!Element el, String name, Object oldValue, Object newVa
 
 Called when an attribute was changed.
 
-<table><tr><td colspan="1">el</td><td>!<code>Element</code></td><td>The element whose attribute was changed.</td></tr><tr><td colspan="1">name</td><td><code>String</code></td><td>The name of the attribute that was changed.</td></tr><tr><td colspan="1">oldValue</td><td><code>Object</code></td><td>The old value of the attribute.</td></tr><tr><td colspan="1">newValue</td><td><code>Object</code></td><td>The new value of the attribute.</td></tr></table>
+<table><tr><td colspan="1">el</td><td>!<code>Element</code></td><td>The element whose attribute was changed.</td></tr>
+<tr><td colspan="1">name</td><td><code>String</code></td><td>The name of the attribute that was changed.</td></tr>
+<tr><td colspan="1">oldValue</td><td><code>Object</code></td><td>The old value of the attribute.</td></tr>
+<tr><td colspan="1">newValue</td><td><code>Object</code></td><td>The new value of the attribute.</td></tr></table>
 
 
 ---

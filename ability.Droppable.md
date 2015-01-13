@@ -13,6 +13,13 @@ ability.Droppable(Boolean defaultValue)
 
 <table><tr><td colspan="1">defaultValue</td><td><code>Boolean</code></td><td>True iff the ability should be enabled.</td></tr></table>
 
+## Attributes
+<table>
+<tr>
+<td><code>pb-droppable</code></td>
+<td>Set to true to make it possible to drop elements into this element.</td>
+</tr>
+</table>
 
 ## Properties
 <table>
@@ -44,7 +51,10 @@ attributeChangedCallback(!Element el, String name, String oldValue, String newVa
 
 Handles attribute change.
 
-<table><tr><td colspan="1">el</td><td>!<code>Element</code></td><td>The element whose attribute was changed.</td></tr><tr><td colspan="1">name</td><td><code>String</code></td><td>Name of the attribute that was changed.</td></tr><tr><td colspan="1">oldValue</td><td><code>String</code></td><td>Old value of the changed attribute.</td></tr><tr><td colspan="1">newValue</td><td><code>String</code></td><td>New value of the changed attribute.</td></tr></table>
+<table><tr><td colspan="1">el</td><td>!<code>Element</code></td><td>The element whose attribute was changed.</td></tr>
+<tr><td colspan="1">name</td><td><code>String</code></td><td>Name of the attribute that was changed.</td></tr>
+<tr><td colspan="1">oldValue</td><td><code>String</code></td><td>Old value of the changed attribute.</td></tr>
+<tr><td colspan="1">newValue</td><td><code>String</code></td><td>New value of the changed attribute.</td></tr></table>
 
 
 ---
@@ -93,7 +103,8 @@ trigger(!Element el, !Event event)
 
 Drop the last dragged element on the given element
 
-<table><tr><td colspan="1">el</td><td>!<code>Element</code></td><td>The element to drop the dragged element into.</td></tr><tr><td colspan="1">event</td><td>!<code>Event</code></td><td>Event object that triggered the call.</td></tr></table>
+<table><tr><td colspan="1">el</td><td>!<code>Element</code></td><td>The element to drop the dragged element into.</td></tr>
+<tr><td colspan="1">event</td><td>!<code>Event</code></td><td>Event object that triggered the call.</td></tr></table>
 
 
 ---

@@ -13,6 +13,13 @@ ability.Shuffleable(Boolean= defaultEnabled)
 
 <table><tr><td colspan="1">defaultEnabled</td><td><code>Boolean</code>=</td><td>True iff this ability should be enabled by default. Defaults    to true.</td></tr></table>
 
+## Attributes
+<table>
+<tr>
+<td><code>pb-shuffleable</code></td>
+<td>Set to true to enable this element to be shuffleable.</td>
+</tr>
+</table>
 
 ## Properties
 <table>
