@@ -1299,7 +1299,65 @@
 		},
 		{
 			"file": "src/ability/rotateable.js",
-			"line": 34,
+			"line": 25,
+			"is_constructor": 1,
+			"params": [
+				{
+					"name": "defaultOrientations",
+					"description": "Array of default orientations, in degrees.",
+					"type": "Array.<number>"
+				},
+				{
+					"name": "defaultIndex",
+					"description": "The index of the default orientation.",
+					"type": "Number"
+				}
+			],
+			"class": "ability.Rotateable"
+		},
+		{
+			"file": "src/ability/rotateable.js",
+			"line": 35,
+			"itemtype": "method",
+			"name": "__getOrientations__",
+			"params": [
+				{
+					"name": "el",
+					"description": "The Element to get the possible orientations of.",
+					"type": "!Element"
+				}
+			],
+			"return": {
+				"description": "Array of possible orientations that the given element can take, in\n   degrees.",
+				"type": "Array.<number>"
+			},
+			"access": "private",
+			"tagname": "",
+			"class": "ability.Rotateable"
+		},
+		{
+			"file": "src/ability/rotateable.js",
+			"line": 48,
+			"itemtype": "method",
+			"name": "__getOrientationIndex__",
+			"params": [
+				{
+					"name": "el",
+					"description": "The Element to get the orientation index of.",
+					"type": "!Element"
+				}
+			],
+			"return": {
+				"description": "The index of orientation relative to the array returned by \n   __getOrientations__.",
+				"type": "Number"
+			},
+			"access": "private",
+			"tagname": "",
+			"class": "ability.Rotateable"
+		},
+		{
+			"file": "src/ability/rotateable.js",
+			"line": 59,
 			"description": "Sets the orientation index of the given element to the given value. This only updates\nthe pb-orientation-index attribute value.",
 			"itemtype": "method",
 			"name": "__setOrientationIndex__",
@@ -1321,25 +1379,7 @@
 		},
 		{
 			"file": "src/ability/rotateable.js",
-			"line": 59,
-			"is_constructor": 1,
-			"params": [
-				{
-					"name": "defaultOrientations",
-					"description": "Array of default orientations, in degrees.",
-					"type": "Array.<number>"
-				},
-				{
-					"name": "defaultIndex",
-					"description": "The index of the default orientation.",
-					"type": "Number"
-				}
-			],
-			"class": "ability.Rotateable"
-		},
-		{
-			"file": "src/ability/rotateable.js",
-			"line": 69,
+			"line": 84,
 			"description": "Sets the default value of the given element.",
 			"itemtype": "method",
 			"name": "setDefaultValue",
@@ -1354,7 +1394,7 @@
 		},
 		{
 			"file": "src/ability/rotateable.js",
-			"line": 85,
+			"line": 100,
 			"description": "Handles attribute change.",
 			"itemtype": "method",
 			"name": "attributeChangedCallback",
@@ -1384,7 +1424,7 @@
 		},
 		{
 			"file": "src/ability/rotateable.js",
-			"line": 106,
+			"line": 121,
 			"description": "Change the orientation of the element.",
 			"itemtype": "method",
 			"name": "trigger",
@@ -1399,11 +1439,12 @@
 		},
 		{
 			"file": "src/ability/rotateable.js",
-			"line": 116,
-			"description": "The name of the ability.",
-			"itemtype": "attribute",
+			"line": 131,
+			"description": "The name of the ability. This is used as an ID to refer to the registered abilities.",
+			"itemtype": "property",
 			"name": "name",
 			"type": "string",
+			"readonly": "",
 			"class": "ability.Rotateable"
 		},
 		{
@@ -2462,7 +2503,7 @@
 			"line": 218,
 			"description": "Calls jQuery's off method on the element, unregistering the handlers in the scope for the \nelement.\n\n- If eventName and handler are given, only the handler listening to that event will be \n  unlistened.\n- If only eventName is given, all handlers listening to that event name will be unlistened.\n- If nothing is given, all handlers in the scope will be unlistened.",
 			"itemtype": "method",
-			"name": "unlisten",
+			"name": "off",
 			"params": [
 				{
 					"name": "eventName",
@@ -2471,7 +2512,7 @@
 				},
 				{
 					"name": "handler",
-					"description": "Handler to unlisten.",
+					"description": "Handler to stop listening to.",
 					"type": "Function="
 				}
 			],
@@ -2779,7 +2820,7 @@
 		},
 		{
 			"message": "Missing item type",
-			"line": " src/ability/rotateable.js:59"
+			"line": " src/ability/rotateable.js:25"
 		},
 		{
 			"message": "Missing item type",

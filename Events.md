@@ -77,10 +77,10 @@ Calls jQuery's on method on the element, registering the given event name and ha
 **returns** [[<code>Events</code>|Events]]: The Events object for chaining.
 
 ---
-### unlisten
+### off
 
 ```javascript
-!Events unlisten(String= eventName, Function= handler)
+!Events off(String= eventName, Function= handler)
 ```
 
 Calls jQuery's off method on the element, unregistering the handlers in the scope for the 
@@ -92,7 +92,7 @@ element.
 - If nothing is given, all handlers in the scope will be unlistened.
 
 <table><tr><td colspan="1">eventName</td><td><code>String</code>=</td><td>If given, all handlers listening to this event will be     unlistened.</td></tr>
-<tr><td colspan="1">handler</td><td><code>Function</code>=</td><td>Handler to unlisten.</td></tr></table>
+<tr><td colspan="1">handler</td><td><code>Function</code>=</td><td>Handler to stop listening to.</td></tr></table>
 
 **returns** ![[<code>Events</code>|Events]]: The Events object for chaining.
 

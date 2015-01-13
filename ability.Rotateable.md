@@ -14,14 +14,15 @@ ability.Rotateable(Array.<number> defaultOrientations, Number defaultIndex)
 <table><tr><td colspan="1">defaultOrientations</td><td><code>Array.</code>&lt;<code>number</code&gt;></td><td>Array of default orientations, in degrees.</td></tr>
 <tr><td colspan="1">defaultIndex</td><td><code>Number</code></td><td>The index of the default orientation.</td></tr></table>
 
-## Attributes
+
+## Properties
 <table>
 <tr>
-<td><code>name</code></td>
-<td>The name of the ability.</td>
+<td>name</td>
+<td><code>string</code></td>
+<td><b>readonly</b> The name of the ability. This is used as an ID to refer to the registered abilities.</td>
 </tr>
 </table>
-
 
 ## Methods
 ### setDefaultValue
