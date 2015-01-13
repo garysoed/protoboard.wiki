@@ -393,7 +393,7 @@
 			"plugin_for": [],
 			"extension_for": [],
 			"file": "src/component/card.js",
-			"line": 16,
+			"line": 11,
 			"description": "A representation of a card. To use this, create a `pb-c-card` element with two child elements:\n- One must have a `pb-front` class. This is the front face of the card.\n- One must have a `pb-back` class. This is the back face of the card.\n\nBy default, the card starts by showing its back. If you want to make it start by showing the \nfront face, add `pb-showfront=\"true\"` to the `pb-c-card`.\n\n```html\n<!-- Example: Create a card that starts by displaying its front side -->\n<pb-c-card pb-showfront=\"true\">\n  <div class=\"pb-front\">Front side</div>\n  <div class=\"pb-back\">Back side</div>\n</pb-c-card>\n```\n\nSupported abilities:\n- [[Draggable|ability.Draggable]]: Default enabled.\n- [[Toggleable|ability.Toggleable]]: Default enabled on click.\n- [[Rotateable|ability.Rotateable]]: Default disabled.",
 			"extends": "component.Component"
 		},
@@ -420,7 +420,7 @@
 			"extension_for": [],
 			"file": "src/component/token.js",
 			"line": 11,
-			"description": "A simple movable component with only one state. Examples of token:\n- Chess piece\n- Cubes\n- Damage marker\n\nTo use this, create a `pb-c-token` element with one child element. This child element will be\ndisplayed as the token.",
+			"description": "A simple movable component with only one state. Examples of token:\n- Chess piece\n- Cubes\n- Damage marker\n\nTo use this, create a `pb-c-token` element with one child element. This child element will be\ndisplayed as the token.\n\n```html\n<!-- Example: A square token -->\n<pb-c-token>\n  <div style=\"background: red; width: 50px; height: 50px;\"></div>\n<pb-c-token>\n```\n\nSupported abilities:\n- [[Draggable|ability.Draggable]]: Default enabled.",
 			"extends": "component.Component"
 		},
 		"region.Bag": {
@@ -1890,7 +1890,7 @@
 		},
 		{
 			"file": "src/component/card.js",
-			"line": 42,
+			"line": 43,
 			"description": "Called when the element is created",
 			"itemtype": "method",
 			"name": "createdCallback",
@@ -1898,7 +1898,7 @@
 		},
 		{
 			"file": "src/component/card.js",
-			"line": 54,
+			"line": 55,
 			"description": "Registers `pb-c-card` to the document.",
 			"itemtype": "method",
 			"name": "register",
@@ -1925,7 +1925,15 @@
 		},
 		{
 			"file": "src/component/token.js",
-			"line": 30,
+			"line": 35,
+			"description": "Called when the element is created.",
+			"itemtype": "method",
+			"name": "createdCallback",
+			"class": "component.Token"
+		},
+		{
+			"file": "src/component/token.js",
+			"line": 45,
 			"description": "Registers `pb-c-token` to the document.",
 			"itemtype": "method",
 			"name": "register",
