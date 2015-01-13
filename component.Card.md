@@ -13,12 +13,17 @@ By default, the card starts by showing its back. If you want to make it start by
 front face, add `pb-showfront="true"` to the `pb-c-card`.
 
 ```html
-   <!-- Example 1: Create a card that starts by displaying its front side -->
-   <pb-c-card pb-showfront="true">
-     <div class="pb-front">Front side</div>
-     <div class="pb-back">Back side</div>
-   </pb-c-card>
+<!-- Example: Create a card that starts by displaying its front side -->
+<pb-c-card pb-showfront="true">
+  <div class="pb-front">Front side</div>
+  <div class="pb-back">Back side</div>
+</pb-c-card>
 ```
+
+Supported actions:
+- [[Draggable|action.Draggable]]: Default enabled.
+- [[Toggleable|action.Toggleable]]: Default enabled on click.
+- [[Rotateable|action.Rotateable]]: Default disabled.
 
 ```javascript
 new component.Card()

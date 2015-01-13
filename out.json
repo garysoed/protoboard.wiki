@@ -394,7 +394,7 @@
 			"extension_for": [],
 			"file": "src/component/card.js",
 			"line": 16,
-			"description": "A representation of a card. To use this, create a `pb-c-card` element with two child elements:\n- One must have a `pb-front` class. This is the front face of the card.\n- One must have a `pb-back` class. This is the back face of the card.\n\nBy default, the card starts by showing its back. If you want to make it start by showing the \nfront face, add `pb-showfront=\"true\"` to the `pb-c-card`.\n\n```html\n   <!-- Example 1: Create a card that starts by displaying its front side -->\n   <pb-c-card pb-showfront=\"true\">\n     <div class=\"pb-front\">Front side</div>\n     <div class=\"pb-back\">Back side</div>\n   </pb-c-card>\n```",
+			"description": "A representation of a card. To use this, create a `pb-c-card` element with two child elements:\n- One must have a `pb-front` class. This is the front face of the card.\n- One must have a `pb-back` class. This is the back face of the card.\n\nBy default, the card starts by showing its back. If you want to make it start by showing the \nfront face, add `pb-showfront=\"true\"` to the `pb-c-card`.\n\n```html\n<!-- Example: Create a card that starts by displaying its front side -->\n<pb-c-card pb-showfront=\"true\">\n  <div class=\"pb-front\">Front side</div>\n  <div class=\"pb-back\">Back side</div>\n</pb-c-card>\n```\n\nSupported actions:\n- [[Draggable|action.Draggable]]: Default enabled.\n- [[Toggleable|action.Toggleable]]: Default enabled on click.\n- [[Rotateable|action.Rotateable]]: Default disabled.",
 			"extends": "component.Component"
 		},
 		"component.Component": {
@@ -1890,7 +1890,7 @@
 		},
 		{
 			"file": "src/component/card.js",
-			"line": 37,
+			"line": 42,
 			"description": "Called when the element is created",
 			"itemtype": "method",
 			"name": "createdCallback",
@@ -1898,7 +1898,7 @@
 		},
 		{
 			"file": "src/component/card.js",
-			"line": 49,
+			"line": 54,
 			"description": "Registers `pb-c-card` to the document.",
 			"itemtype": "method",
 			"name": "register",
