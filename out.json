@@ -367,8 +367,8 @@
 			"plugin_for": [],
 			"extension_for": [],
 			"file": "src/ability/toggleable.js",
-			"line": 33,
-			"static": 1,
+			"line": 6,
+			"description": "Provides decorator to make an element toggleable between two states.",
 			"extends": "ability.Ability"
 		},
 		"ability.Triggerable": {
@@ -1317,7 +1317,7 @@
 		{
 			"file": "src/ability/rotateable.js",
 			"line": 21,
-			"description": "This is the initial orientation index of the element. Set it to the index of the orientation \nspecified in `pb-rotateable` attribute.",
+			"description": "This is the initial orientation index of the element. Set it to the index of the orientation \nspecified in pb-rotateable attribute.",
 			"itemtype": "attribute",
 			"name": "pb-rotateable",
 			"class": "ability.Rotateable"
@@ -1330,7 +1330,7 @@
 				{
 					"name": "defaultOrientations",
 					"description": "Array of default orientations, in degrees.",
-					"type": "Array"
+					"type": "Array.<number>"
 				},
 				{
 					"name": "defaultIndex",
@@ -1535,7 +1535,7 @@
 		},
 		{
 			"file": "src/ability/toggleable.js",
-			"line": 7,
+			"line": 13,
 			"description": "Set to true to make this element toggleable.",
 			"itemtype": "attribute",
 			"name": "pb-toggleable",
@@ -1543,7 +1543,7 @@
 		},
 		{
 			"file": "src/ability/toggleable.js",
-			"line": 14,
+			"line": 20,
 			"description": "Set to true to show the front side of the element, however front is defined.",
 			"itemtype": "attribute",
 			"name": "pb-showfront",
@@ -1551,7 +1551,7 @@
 		},
 		{
 			"file": "src/ability/toggleable.js",
-			"line": 40,
+			"line": 36,
 			"is_constructor": 1,
 			"params": [
 				{
@@ -1569,7 +1569,47 @@
 		},
 		{
 			"file": "src/ability/toggleable.js",
-			"line": 52,
+			"line": 48,
+			"itemtype": "method",
+			"name": "__isEnabled__",
+			"params": [
+				{
+					"name": "el",
+					"description": "Element to check.",
+					"type": "!Element"
+				}
+			],
+			"return": {
+				"description": "True iff the ability is enabled for the given element.",
+				"type": "Boolean"
+			},
+			"access": "private",
+			"tagname": "",
+			"class": "ability.Toggleable"
+		},
+		{
+			"file": "src/ability/toggleable.js",
+			"line": 58,
+			"itemtype": "method",
+			"name": "__isShowFront__",
+			"params": [
+				{
+					"name": "el",
+					"description": "Element to check.",
+					"type": "!Element"
+				}
+			],
+			"return": {
+				"description": "True iff the element is currently showing the \"front\" side.",
+				"type": "Boolean"
+			},
+			"access": "private",
+			"tagname": "",
+			"class": "ability.Toggleable"
+		},
+		{
+			"file": "src/ability/toggleable.js",
+			"line": 68,
 			"description": "Sets the default value of the given element.",
 			"itemtype": "method",
 			"name": "setDefaultValue",
@@ -1584,7 +1624,7 @@
 		},
 		{
 			"file": "src/ability/toggleable.js",
-			"line": 68,
+			"line": 84,
 			"description": "Toggles the state of the element.",
 			"itemtype": "method",
 			"name": "trigger",
@@ -1599,7 +1639,7 @@
 		},
 		{
 			"file": "src/ability/toggleable.js",
-			"line": 80,
+			"line": 96,
 			"description": "The name of the ability. This is used as an ID to refer to the registered abilities.",
 			"itemtype": "property",
 			"name": "name",
@@ -2864,7 +2904,7 @@
 		},
 		{
 			"message": "Missing item type",
-			"line": " src/ability/toggleable.js:40"
+			"line": " src/ability/toggleable.js:36"
 		},
 		{
 			"message": "Missing item type",
