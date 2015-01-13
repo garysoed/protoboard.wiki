@@ -5,7 +5,7 @@
 
 
 
-
+Provides decorator to make the component be able to shuffle the child elements.
 
 ```javascript
 ability.Shuffleable(Boolean= defaultEnabled)
@@ -13,14 +13,15 @@ ability.Shuffleable(Boolean= defaultEnabled)
 
 <table><tr><td colspan="1">defaultEnabled</td><td><code>Boolean</code>=</td><td>True iff this ability should be enabled by default. Defaults    to true.</td></tr></table>
 
-## Attributes
+
+## Properties
 <table>
 <tr>
-<td><code>name</code></td>
-<td>The name of the ability.</td>
+<td>name</td>
+<td><code>string</code></td>
+<td><b>readonly</b> The name of the ability. This is used as an ID to refer to the registered abilities.</td>
 </tr>
 </table>
-
 
 ## Methods
 ### setDefaultValue
