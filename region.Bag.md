@@ -11,6 +11,16 @@ To make a bag, create a `pb-r-bag` element. You can override the content of the 
 creating a child element with a `pb-placeholder-content` attribute. This element will be used for
 the placeholder content.
 
+```html
+<!-- Example: Create a bag with a place holder token displaying "SECRET!!" -->
+<pb-r-bag>
+  <div pb-placeholder-content>SECRET!!</div>
+</pb-r-bag>
+```
+
+Supported abilitie:
+- [[Droppable|ability.Droppable]]: Default enabled.
+
 ```javascript
 new region.Bag()
 ```
@@ -71,13 +81,12 @@ Called when the element's attribute has changed
 ### register
 
 ```javascript
-static [type] register(!Document currentDoc, !Element bagTemplate)
+static register(!Document currentDoc, !Element bagTemplate)
 ```
 
 Registers `pb-r-bag` to the document.
 
 <table><tr><td colspan="1">currentDoc</td><td>!<code>Document</code></td><td>The document object to register the element to.</td></tr><tr><td colspan="1">bagTemplate</td><td>!<code>Element</code></td><td>The template for the pb-r-bag's element DOM.</td></tr></table>
 
-**returns** <code>[type]</code>: [description]
 
 ---

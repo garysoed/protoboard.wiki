@@ -7,6 +7,10 @@
 
 An arbitrary rectangular region. You can position elements anywhere in this region.
 
+Supported abilities:
+- [[Droppable|ability.Droppable]]: Default enabled. This class uses a custom droppable that 
+  positions the element to the mouse's cursor.
+
 ```javascript
 new region.Rect()
 ```

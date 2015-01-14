@@ -394,7 +394,7 @@
 			"extension_for": [],
 			"file": "src/component/card.js",
 			"line": 11,
-			"description": "A representation of a card. To use this, create a `pb-c-card` element with two child elements:\n- One must have a `pb-front` class. This is the front face of the card.\n- One must have a `pb-back` class. This is the back face of the card.\n\nBy default, the card starts by showing its back. If you want to make it start by showing the \nfront face, add `pb-showfront=\"true\"` to the `pb-c-card`.\n\n```html\n<!-- Example: Create a card that starts by displaying its front side -->\n<pb-c-card pb-showfront=\"true\">\n  <div class=\"pb-front\">Front side</div>\n  <div class=\"pb-back\">Back side</div>\n</pb-c-card>\n```\n\nSupported abilities:\n- [[Draggable|ability.Draggable]]: Default enabled.\n- [[Toggleable|ability.Toggleable]]: Default enabled on click.\n- [[Rotateable|ability.Rotateable]]: Default disabled.",
+			"description": "A representation of a card. To use this, create a `pb-c-card` element with two child elements:\n- One must have a `pb-front` class. This is the front face of the card.\n- One must have a `pb-back` class. This is the back face of the card.\n\nBy default, the card starts by showing its back. If you want to make it start by showing the \nfront face, add `pb-showfront=\"true\"` to the `pb-c-card`.\n\n```html\n<!-- Example: Create a card that starts by displaying its front side -->\n<pb-c-card pb-showfront=\"true\">\n  <div class=\"pb-front\">Front side</div>\n  <div class=\"pb-back\">Back side</div>\n</pb-c-card>\n```\n\nSupported abilities:\n- [[Draggable|ability.Draggable]]: Default enabled.\n- [[Rotateable|ability.Rotateable]]: Default disabled.\n- [[Toggleable|ability.Toggleable]]: Default enabled on click.",
 			"extends": "component.Component"
 		},
 		"component.Component": {
@@ -433,7 +433,7 @@
 			"extension_for": [],
 			"file": "src/region/bag.js",
 			"line": 9,
-			"description": "A collection of components. You cannot see the component until you drag one out of it.\n\nTo make a bag, create a `pb-r-bag` element. You can override the content of the placeholder by\ncreating a child element with a `pb-placeholder-content` attribute. This element will be used for\nthe placeholder content.",
+			"description": "A collection of components. You cannot see the component until you drag one out of it.\n\nTo make a bag, create a `pb-r-bag` element. You can override the content of the placeholder by\ncreating a child element with a `pb-placeholder-content` attribute. This element will be used for\nthe placeholder content.\n\n```html\n<!-- Example: Create a bag with a place holder token displaying \"SECRET!!\" -->\n<pb-r-bag>\n  <div pb-placeholder-content>SECRET!!</div>\n</pb-r-bag>\n```\n\nSupported abilitie:\n- [[Droppable|ability.Droppable]]: Default enabled.",
 			"extends": "region.Region"
 		},
 		"region.Deck": {
@@ -445,8 +445,8 @@
 			"plugin_for": [],
 			"extension_for": [],
 			"file": "src/region/deck.js",
-			"line": 16,
-			"description": "Represents a collection of items that can be sorted. To use this, create a `pb-r-deck` element.\nAny child elements of this class are considered to be in the deck.",
+			"line": 11,
+			"description": "Represents a collection of items that can be sorted. To use this, create a `pb-r-deck` element.\nAny child elements of this class are considered to be in the deck.\n\n```html\n<!-- Example: Deck containing two cards -->\n<pb-r-deck>\n  <pb-c-card id=\"card1\">\n    <div class=\"pb-front\">Front</div>\n    <div class=\"pb-back\">Back</div>\n  </pb-c-card>\n  <pb-c-card id=\"card2\">\n    <div class=\"pb-front\">Front</div>\n    <div class=\"pb-back\">Back</div>\n  </pb-c-card>\n</pb-r-deck>\n```\n\nSupported abilities:\n- [[Droppable|ability.Droppable]]: Default enabled.\n- [[Shuffleable|ability.Shuffleable]]: Default enabled on double click.",
 			"extends": "region.Region"
 		},
 		"region.Rect": {
@@ -459,7 +459,7 @@
 			"extension_for": [],
 			"file": "src/region/rect.js",
 			"line": 15,
-			"description": "An arbitrary rectangular region. You can position elements anywhere in this region.",
+			"description": "An arbitrary rectangular region. You can position elements anywhere in this region.\n\nSupported abilities:\n- [[Droppable|ability.Droppable]]: Default enabled. This class uses a custom droppable that \n  positions the element to the mouse's cursor.",
 			"extends": "region.Region"
 		},
 		"region.Region": {
@@ -471,9 +471,9 @@
 			"plugin_for": [],
 			"extension_for": [],
 			"file": "src/region/region.js",
-			"line": 17,
-			"description": "Base class of all regions. All regions are drop targets.",
-			"extends": "HTMLElement"
+			"line": 10,
+			"description": "Base class of all regions.",
+			"extends": "PbElement"
 		},
 		"service.Distribute": {
 			"name": "service.Distribute",
@@ -1902,7 +1902,6 @@
 			"description": "Registers `pb-c-card` to the document.",
 			"itemtype": "method",
 			"name": "register",
-			"static": 1,
 			"params": [
 				{
 					"name": "currentDoc",
@@ -1915,6 +1914,7 @@
 					"type": "!Element"
 				}
 			],
+			"static": 1,
 			"class": "component.Card"
 		},
 		{
@@ -1937,7 +1937,6 @@
 			"description": "Registers `pb-c-token` to the document.",
 			"itemtype": "method",
 			"name": "register",
-			"static": 1,
 			"params": [
 				{
 					"name": "currentDoc",
@@ -1950,11 +1949,12 @@
 					"type": "!Element"
 				}
 			],
+			"static": 1,
 			"class": "component.Token"
 		},
 		{
 			"file": "src/region/bag.js",
-			"line": 50,
+			"line": 60,
 			"description": "Called when the element is created.",
 			"itemtype": "method",
 			"name": "createdCallback",
@@ -1962,7 +1962,7 @@
 		},
 		{
 			"file": "src/region/bag.js",
-			"line": 77,
+			"line": 87,
 			"description": "Called when the element is attached to the document.",
 			"itemtype": "method",
 			"name": "attachedCallback",
@@ -1970,7 +1970,7 @@
 		},
 		{
 			"file": "src/region/bag.js",
-			"line": 87,
+			"line": 97,
 			"description": "Called when the element is detached from the document.",
 			"itemtype": "method",
 			"name": "detachedCallback",
@@ -1978,7 +1978,7 @@
 		},
 		{
 			"file": "src/region/bag.js",
-			"line": 97,
+			"line": 107,
 			"description": "Called when the element's attribute has changed",
 			"itemtype": "method",
 			"name": "attributeChangedCallback",
@@ -2003,11 +2003,10 @@
 		},
 		{
 			"file": "src/region/bag.js",
-			"line": 109,
+			"line": 119,
 			"description": "Registers `pb-r-bag` to the document.",
 			"itemtype": "method",
 			"name": "register",
-			"static": 1,
 			"params": [
 				{
 					"name": "currentDoc",
@@ -2020,15 +2019,20 @@
 					"type": "!Element"
 				}
 			],
-			"return": {
-				"description": "[description]",
-				"type": "[type]"
-			},
+			"static": 1,
 			"class": "region.Bag"
 		},
 		{
 			"file": "src/region/deck.js",
-			"line": 31,
+			"line": 44,
+			"description": "Called when the element is created.",
+			"itemtype": "method",
+			"name": "createdCallback",
+			"class": "region.Deck"
+		},
+		{
+			"file": "src/region/deck.js",
+			"line": 55,
 			"description": "Called when the element is attached to the document.",
 			"itemtype": "method",
 			"name": "attachedCallback",
@@ -2036,7 +2040,7 @@
 		},
 		{
 			"file": "src/region/deck.js",
-			"line": 40,
+			"line": 64,
 			"description": "Called when the element is detached from the document.",
 			"itemtype": "method",
 			"name": "detachedCallback",
@@ -2044,11 +2048,10 @@
 		},
 		{
 			"file": "src/region/deck.js",
-			"line": 49,
+			"line": 73,
 			"description": "Registers `pb-r-deck` to the document.",
 			"itemtype": "method",
 			"name": "register",
-			"static": 1,
 			"params": [
 				{
 					"name": "currentDoc",
@@ -2061,6 +2064,7 @@
 					"type": "!Element"
 				}
 			],
+			"static": 1,
 			"class": "region.Deck"
 		},
 		{
@@ -2071,7 +2075,7 @@
 		},
 		{
 			"file": "src/region/rect.js",
-			"line": 28,
+			"line": 32,
 			"description": "Drop the last dragged element on the given element",
 			"itemtype": "method",
 			"name": "trigger",
@@ -2091,11 +2095,10 @@
 		},
 		{
 			"file": "src/region/rect.js",
-			"line": 69,
+			"line": 74,
 			"description": "Registers `pb-r-rect` to the document.",
 			"itemtype": "method",
 			"name": "register",
-			"static": 1,
 			"params": [
 				{
 					"name": "currentDoc",
@@ -2108,29 +2111,12 @@
 					"type": "!Element"
 				}
 			],
+			"static": 1,
 			"class": "region.Rect"
 		},
 		{
 			"file": "src/region/region.js",
-			"line": 24,
-			"class": "region.Region"
-		},
-		{
-			"file": "src/region/region.js",
-			"line": 63,
-			"description": "Refers to pb-droppable attribute",
-			"type": "string",
-			"itemtype": "property",
-			"name": "ATTR_DROPPABLE",
-			"static": 1,
-			"class": "region.Region"
-		},
-		{
-			"file": "src/region/region.js",
-			"line": 71,
-			"description": "If set to true, this will be droppable for any kind of elements.\nIf set to false, this will not be droppable.\nOtherwise, the string will be treated as a selector for elements that can be dropped into this\nelement.",
-			"itemtype": "attribute",
-			"name": "pb-droppable",
+			"line": 26,
 			"class": "region.Region"
 		},
 		{
@@ -2936,7 +2922,7 @@
 		},
 		{
 			"message": "Missing item type",
-			"line": " src/region/region.js:24"
+			"line": " src/region/region.js:26"
 		},
 		{
 			"message": "Missing item type\nReferences all surface files.",

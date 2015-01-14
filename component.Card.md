@@ -22,8 +22,8 @@ front face, add `pb-showfront="true"` to the `pb-c-card`.
 
 Supported abilities:
 - [[Draggable|ability.Draggable]]: Default enabled.
-- [[Toggleable|ability.Toggleable]]: Default enabled on click.
 - [[Rotateable|ability.Rotateable]]: Default disabled.
+- [[Toggleable|ability.Toggleable]]: Default enabled on click.
 
 ```javascript
 new component.Card()

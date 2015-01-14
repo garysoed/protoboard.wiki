@@ -8,6 +8,24 @@
 Represents a collection of items that can be sorted. To use this, create a `pb-r-deck` element.
 Any child elements of this class are considered to be in the deck.
 
+```html
+<!-- Example: Deck containing two cards -->
+<pb-r-deck>
+  <pb-c-card id="card1">
+    <div class="pb-front">Front</div>
+    <div class="pb-back">Back</div>
+  </pb-c-card>
+  <pb-c-card id="card2">
+    <div class="pb-front">Front</div>
+    <div class="pb-back">Back</div>
+  </pb-c-card>
+</pb-r-deck>
+```
+
+Supported abilities:
+- [[Droppable|ability.Droppable]]: Default enabled.
+- [[Shuffleable|ability.Shuffleable]]: Default enabled on double click.
+
 ```javascript
 new region.Deck()
 ```
@@ -17,6 +35,18 @@ new region.Deck()
 
 
 ## Methods
+### createdCallback
+
+```javascript
+createdCallback()
+```
+
+Called when the element is created.
+
+
+
+
+---
 ### attachedCallback
 
 ```javascript
