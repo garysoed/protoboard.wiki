@@ -2060,7 +2060,7 @@
 				},
 				{
 					"name": "deckTemplate",
-					"description": "The template for the `pb-r-deck`'s element shadow DOM.",
+					"description": "The template for the <code>pb-r-deck</code>'s element shadow \n   DOM.",
 					"type": "!Element"
 				}
 			],
