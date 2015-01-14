@@ -29,12 +29,12 @@ Service that manages the distributing action.
 ### begin
 
 ```javascript
-begin(!Bag distributeSource)
+begin(!Element distributeSource)
 ```
 
 Starts the distribution action.
 
-<table><tr><td colspan="1">distributeSource</td><td>!<code>Bag</code></td><td>Source to distribute the elements from.</td></tr></table>
+<table><tr><td colspan="1">distributeSource</td><td>!<code>Element</code></td><td>Source to distribute the elements from.</td></tr></table>
 
 
 ---

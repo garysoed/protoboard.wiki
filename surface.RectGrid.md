@@ -20,6 +20,44 @@ new surface.RectGrid()
 
 
 ## Methods
+### createdCallback
+
+```javascript
+createdCallback()
+```
+
+Called when the element is created
+
+
+
+
+---
+### attachedCallback
+
+```javascript
+attachedCallback()
+```
+
+Called when the element is attached to the document.
+
+
+
+
+---
+### get
+
+```javascript
+HTMLElement|null get(Number row, Number col)
+```
+
+Returns the element at the given row and column, or null if not found.
+
+<table><tr><td colspan="1">row</td><td><code>Number</code></td><td>The row index of the element to be returned.</td></tr><tr><td colspan="1">col</td><td><code>Number</code></td><td>The col index of the element to be returned.</td></tr></table>
+
+**returns** <code>HTMLElement</code>|<code>null</code>: The HTML element at the given row and col, or null if not
+    found.
+
+---
 ### register
 
 ```javascript

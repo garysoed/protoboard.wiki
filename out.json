@@ -497,8 +497,9 @@
 			"plugin_for": [],
 			"extension_for": [],
 			"file": "src/service/dragdrop.js",
-			"line": 8,
-			"description": "Service that keeps track of drag and drop."
+			"line": 3,
+			"description": "Service that keeps track of drag and drop.",
+			"static": 1
 		},
 		"service.Preview": {
 			"name": "service.Preview",
@@ -1910,7 +1911,7 @@
 				},
 				{
 					"name": "cardTemplate",
-					"description": "The template for the pb-c-card's element shadow DOM.",
+					"description": "The template for the <code>pb-c-card</code>'s element shadow \n   DOM.",
 					"type": "!Element"
 				}
 			],
@@ -1945,7 +1946,7 @@
 				},
 				{
 					"name": "tokenTemplate",
-					"description": "The template for the `pb-c-token`'s shadow DOM.",
+					"description": "The template for the <code>pb-c-token</code>'s shadow DOM.",
 					"type": "!Element"
 				}
 			],
@@ -2015,7 +2016,7 @@
 				},
 				{
 					"name": "bagTemplate",
-					"description": "The template for the pb-r-bag's element DOM.",
+					"description": "The template for the <code>pb-r-bag</code>'s element DOM.",
 					"type": "!Element"
 				}
 			],
@@ -2107,7 +2108,7 @@
 				},
 				{
 					"name": "rectTemplate",
-					"description": "The template for the `pb-r-rect`'s element shadow DOM.",
+					"description": "The template for the <code>pb-r-rect</code>'s element shadow \n   DOM.",
 					"type": "!Element"
 				}
 			],
@@ -2129,7 +2130,7 @@
 				{
 					"name": "distributeSource",
 					"description": "Source to distribute the elements from.",
-					"type": "!Bag"
+					"type": "!Element"
 				}
 			],
 			"class": "service.Distribute"
@@ -2166,25 +2167,25 @@
 		},
 		{
 			"file": "src/service/distribute.js",
-			"line": 59,
+			"line": 60,
 			"description": "Event type dispatched when the distribution is starting.",
-			"type": "string",
 			"itemtype": "property",
 			"name": "EventType.BEGIN",
+			"type": "string",
 			"class": "service.Distribute"
 		},
 		{
 			"file": "src/service/distribute.js",
-			"line": 67,
+			"line": 68,
 			"description": "Event type dispatched when the distribution is ending.",
-			"type": "string",
 			"itemtype": "property",
 			"name": "EventType.END",
+			"type": "string",
 			"class": "service.Distribute"
 		},
 		{
 			"file": "src/service/dragdrop.js",
-			"line": 17,
+			"line": 19,
 			"description": "Start dragging the given element.",
 			"itemtype": "method",
 			"name": "dragStart",
@@ -2209,7 +2210,7 @@
 		},
 		{
 			"file": "src/service/dragdrop.js",
-			"line": 34,
+			"line": 36,
 			"description": "Ends the drag process.",
 			"itemtype": "method",
 			"name": "dragEnd",
@@ -2217,7 +2218,7 @@
 		},
 		{
 			"file": "src/service/dragdrop.js",
-			"line": 46,
+			"line": 48,
 			"description": "Last element that was dragged.",
 			"itemtype": "property",
 			"name": "lastDraggedEl",
@@ -2227,7 +2228,7 @@
 		},
 		{
 			"file": "src/service/dragdrop.js",
-			"line": 57,
+			"line": 59,
 			"description": "The x offset from the mouse cursor to the top left edge of the element being dragged.",
 			"itemtype": "property",
 			"name": "offsetX",
@@ -2237,7 +2238,7 @@
 		},
 		{
 			"file": "src/service/dragdrop.js",
-			"line": 68,
+			"line": 70,
 			"description": "The y offset from the mouse cursor to the top left edge of the element being dragged.",
 			"itemtype": "property",
 			"name": "offsetY",
@@ -2246,12 +2247,21 @@
 			"class": "service.DragDrop"
 		},
 		{
+			"file": "src/service/dragdrop.js",
+			"line": 83,
+			"description": "Type of event dispatched when the last element that was dragged has changed.",
+			"itemtype": "property",
+			"name": "Events.LAST_DRAGGED_EL_CHANGED",
+			"type": "string",
+			"class": "service.DragDrop"
+		},
+		{
 			"file": "src/service/preview.js",
-			"line": 11,
+			"line": 17,
 			"description": "Element that is being previewed, if any.",
-			"type": "Element",
 			"itemtype": "property",
 			"name": "previewedEl",
+			"type": "Element",
 			"class": "service.Preview"
 		},
 		{
@@ -2262,8 +2272,26 @@
 		},
 		{
 			"file": "src/surface/rectgrid.js",
-			"line": 57,
+			"line": 24,
+			"description": "Called when the element is created",
+			"itemtype": "method",
+			"name": "createdCallback",
+			"class": "surface.RectGrid"
+		},
+		{
+			"file": "src/surface/rectgrid.js",
+			"line": 59,
+			"description": "Called when the element is attached to the document.",
+			"itemtype": "method",
+			"name": "attachedCallback",
+			"class": "surface.RectGrid"
+		},
+		{
+			"file": "src/surface/rectgrid.js",
+			"line": 68,
 			"description": "Returns the element at the given row and column, or null if not found.",
+			"itemtype": "method",
+			"name": "get",
 			"params": [
 				{
 					"name": "row",
@@ -2284,11 +2312,10 @@
 		},
 		{
 			"file": "src/surface/rectgrid.js",
-			"line": 70,
+			"line": 83,
 			"description": "Registers `pb-s-rectgrid` to the document.",
 			"itemtype": "method",
 			"name": "register",
-			"static": 1,
 			"params": [
 				{
 					"name": "currentDoc",
@@ -2318,6 +2345,7 @@
 					]
 				}
 			],
+			"static": 1,
 			"class": "surface.RectGrid"
 		},
 		{
@@ -2927,10 +2955,6 @@
 		{
 			"message": "Missing item type\nReferences all surface files.",
 			"line": " src/surface/modules.js:1"
-		},
-		{
-			"message": "Missing item type\nReturns the element at the given row and column, or null if not found.",
-			"line": " src/surface/rectgrid.js:57"
 		},
 		{
 			"message": "Missing item type",

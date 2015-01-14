@@ -1,5 +1,5 @@
 # service.DragDrop
-
+**static**
 
 
 
@@ -7,9 +7,6 @@
 
 Service that keeps track of drag and drop.
 
-```javascript
-new service.DragDrop()
-```
 
 
 
@@ -30,6 +27,11 @@ new service.DragDrop()
 <td>offsetY</td>
 <td><code>number</code></td>
 <td><b>readonly</b> The y offset from the mouse cursor to the top left edge of the element being dragged.</td>
+</tr>
+<tr>
+<td>Events.LAST_DRAGGED_EL_CHANGED</td>
+<td><code>string</code></td>
+<td>Type of event dispatched when the last element that was dragged has changed.</td>
 </tr>
 </table>
 

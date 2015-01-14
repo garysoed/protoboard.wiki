@@ -52,7 +52,7 @@ static register(!Document currentDoc, !Element tokenTemplate)
 
 Registers `pb-c-token` to the document.
 
-<table><tr><td colspan="1">currentDoc</td><td>!<code>Document</code></td><td>The document object to register the element to.</td></tr><tr><td colspan="1">tokenTemplate</td><td>!<code>Element</code></td><td>The template for the `pb-c-token`'s shadow DOM.</td></tr></table>
+<table><tr><td colspan="1">currentDoc</td><td>!<code>Document</code></td><td>The document object to register the element to.</td></tr><tr><td colspan="1">tokenTemplate</td><td>!<code>Element</code></td><td>The template for the <code>pb-c-token</code>'s shadow DOM.</td></tr></table>
 
 
 ---
