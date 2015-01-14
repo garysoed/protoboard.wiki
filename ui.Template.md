@@ -23,6 +23,18 @@ new ui.Template()
 
 
 ## Methods
+### createdCallback
+
+```javascript
+createdCallback()
+```
+
+Called when the element is created
+
+
+
+
+---
 ### register
 
 ```javascript

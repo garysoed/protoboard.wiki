@@ -537,7 +537,7 @@
 			"extension_for": [],
 			"file": "src/ui/preview.js",
 			"line": 7,
-			"description": "Class that contains a preview if the mouse enters the parent element. This will display\nthe children element as preview.",
+			"description": "Class that contains a preview if the mouse enters the parent element. This will display\nthe children element as preview.\n\n```html\n<!-- Hover over the div to show \"DETAILS\" -->\n<div id=\"hover_over_me\">\n  <pb-u-preview>\n    <div>DETAILS</div>\n  </pb-u-preview>\n</div>\n```",
 			"extends": "PbElement"
 		},
 		"ui.Previewer": {
@@ -2281,14 +2281,6 @@
 		{
 			"file": "src/surface/rectgrid.js",
 			"line": 59,
-			"description": "Called when the element is attached to the document.",
-			"itemtype": "method",
-			"name": "attachedCallback",
-			"class": "surface.RectGrid"
-		},
-		{
-			"file": "src/surface/rectgrid.js",
-			"line": 68,
 			"description": "Returns the element at the given row and column, or null if not found.",
 			"itemtype": "method",
 			"name": "get",
@@ -2312,7 +2304,7 @@
 		},
 		{
 			"file": "src/surface/rectgrid.js",
-			"line": 83,
+			"line": 74,
 			"description": "Registers `pb-s-rectgrid` to the document.",
 			"itemtype": "method",
 			"name": "register",
@@ -2350,7 +2342,51 @@
 		},
 		{
 			"file": "src/ui/preview.js",
-			"line": 50,
+			"line": 34,
+			"description": "Callback called when the mouse has left the parent element.",
+			"itemtype": "method",
+			"name": "__onMouseOut__",
+			"access": "private",
+			"tagname": "",
+			"class": "ui.Preview"
+		},
+		{
+			"file": "src/ui/preview.js",
+			"line": 44,
+			"description": "Callback called when the mouse has entered the parent element.",
+			"itemtype": "method",
+			"name": "__onMouseOver__",
+			"access": "private",
+			"tagname": "",
+			"class": "ui.Preview"
+		},
+		{
+			"file": "src/ui/preview.js",
+			"line": 54,
+			"description": "Called when the element is created",
+			"itemtype": "method",
+			"name": "createdCallback",
+			"class": "ui.Preview"
+		},
+		{
+			"file": "src/ui/preview.js",
+			"line": 65,
+			"description": "Called when the element is attached to the document.",
+			"itemtype": "method",
+			"name": "attachedCallback",
+			"class": "ui.Preview"
+		},
+		{
+			"file": "src/ui/preview.js",
+			"line": 79,
+			"description": "Called when the element is detached from the document.",
+			"itemtype": "method",
+			"name": "attachedCallback",
+			"class": "ui.Preview"
+		},
+		{
+			"file": "src/ui/preview.js",
+			"line": 91,
 			"description": "Registers `pb-u-preview` to the document.",
 			"itemtype": "method",
 			"name": "register",
@@ -2359,11 +2395,44 @@
 		},
 		{
 			"file": "src/ui/previewer.js",
-			"line": 51,
+			"line": 26,
+			"description": "Called when the preview element has changed.",
+			"itemtype": "method",
+			"name": "__onPreviewElChanged__",
+			"access": "private",
+			"tagname": "",
+			"class": "ui.Previewer"
+		},
+		{
+			"file": "src/ui/previewer.js",
+			"line": 40,
+			"description": "Called when the element is created",
+			"itemtype": "method",
+			"name": "createdCallback",
+			"class": "ui.Previewer"
+		},
+		{
+			"file": "src/ui/previewer.js",
+			"line": 53,
+			"description": "Called when the element is attached to the document.",
+			"itemtype": "method",
+			"name": "attachedCallback",
+			"class": "ui.Previewer"
+		},
+		{
+			"file": "src/ui/previewer.js",
+			"line": 66,
+			"description": "Called when the element is detached from the document.",
+			"itemtype": "method",
+			"name": "attachedCallback",
+			"class": "ui.Previewer"
+		},
+		{
+			"file": "src/ui/previewer.js",
+			"line": 76,
 			"description": "Registers `pb-u-previewer` to the document.",
 			"itemtype": "method",
 			"name": "register",
-			"static": 1,
 			"params": [
 				{
 					"name": "currentDoc",
@@ -2372,19 +2441,27 @@
 				},
 				{
 					"name": "previewerTemplate",
-					"description": "The template for the `pb-u-previewer`'s element shadow DOM.",
+					"description": "The template for the <code>pb-u-previewer</code>'s element \n   shadow DOM.",
 					"type": "!Element"
 				}
 			],
+			"static": 1,
 			"class": "ui.Previewer"
 		},
 		{
 			"file": "src/ui/template.js",
-			"line": 39,
+			"line": 25,
+			"description": "Called when the element is created",
+			"itemtype": "method",
+			"name": "createdCallback",
+			"class": "ui.Template"
+		},
+		{
+			"file": "src/ui/template.js",
+			"line": 41,
 			"description": "Registers `pb-u-template` to the document.",
 			"itemtype": "method",
 			"name": "register",
-			"static": 1,
 			"params": [
 				{
 					"name": "currentDoc",
@@ -2397,6 +2474,7 @@
 					"type": "!Handlebars"
 				}
 			],
+			"static": 1,
 			"class": "ui.Template"
 		},
 		{

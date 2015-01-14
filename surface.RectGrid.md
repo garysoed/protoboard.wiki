@@ -32,18 +32,6 @@ Called when the element is created
 
 
 ---
-### attachedCallback
-
-```javascript
-attachedCallback()
-```
-
-Called when the element is attached to the document.
-
-
-
-
----
 ### get
 
 ```javascript
