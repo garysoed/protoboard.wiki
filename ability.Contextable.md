@@ -17,10 +17,10 @@ the object is the label to be shown on the menu. The value can be any of the fol
 TODO(gs): Maybe change the config to take an array of objects?
 
 ```javascript
-new ability.Contextable(Object config)
+new ability.Contextable()
 ```
 
-<table><tr><td colspan="1">config</td><td><code>Object</code></td><td>The configuration object to describe the menu. See the class'   description for this.</td></tr></table>
+
 
 
 ## Properties

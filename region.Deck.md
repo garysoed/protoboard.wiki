@@ -71,15 +71,3 @@ Called when the element is detached from the document.
 
 
 ---
-### register
-
-```javascript
-static register(!Document currentDoc, !Element deckTemplate)
-```
-
-Registers `pb-r-deck` to the document.
-
-<table><tr><td colspan="1">currentDoc</td><td>!<code>Document</code></td><td>The document object to register the element to.</td></tr><tr><td colspan="1">deckTemplate</td><td>!<code>Element</code></td><td>The template for the <code>pb-r-deck</code>'s element shadow    DOM.</td></tr></table>
-
-
----

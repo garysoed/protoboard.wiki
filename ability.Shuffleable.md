@@ -8,10 +8,10 @@
 Provides decorator to make the component be able to shuffle the child elements.
 
 ```javascript
-new ability.Shuffleable(Boolean= defaultEnabled)
+new ability.Shuffleable()
 ```
 
-<table><tr><td colspan="1">defaultEnabled</td><td><code>Boolean</code>=</td><td>True iff this ability should be enabled by default. Defaults    to true.</td></tr></table>
+
 
 ## Attributes
 <table>
@@ -21,14 +21,6 @@ new ability.Shuffleable(Boolean= defaultEnabled)
 </tr>
 </table>
 
-## Properties
-<table>
-<tr>
-<td>name</td>
-<td><code>string</code></td>
-<td><b>readonly</b> The name of the ability. This is used as an ID to refer to the registered abilities.</td>
-</tr>
-</table>
 
 ## Methods
 ### setDefaultValue

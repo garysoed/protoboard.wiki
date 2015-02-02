@@ -5,7 +5,7 @@
 
 **subclasses**: [[<code>component.Card</code>|component.Card]] [[<code>component.Token</code>|component.Token]]
 
-Base class for all components.
+For testing only.
 
 ```javascript
 new component.Component()

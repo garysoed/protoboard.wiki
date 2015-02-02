@@ -29,3 +29,15 @@ Look at other classes in ability module to see what are supported.
 
 
 ---
+### trigger
+
+```javascript
+static trigger(!Element el, !Function abilityCtor)
+```
+
+Triggers the given ability that was registered on the given element.
+
+<table><tr><td colspan="1">el</td><td>!<code>Element</code></td><td>The element to trigger the ability on.</td></tr><tr><td colspan="1">abilityCtor</td><td>!<code>Function</code></td><td>The constructor of the Ability to trigger.</td></tr></table>
+
+
+---

@@ -78,15 +78,3 @@ Called when the element's attribute has changed
 
 
 ---
-### register
-
-```javascript
-static register(!Document currentDoc, !Element bagTemplate)
-```
-
-Registers `pb-r-bag` to the document.
-
-<table><tr><td colspan="1">currentDoc</td><td>!<code>Document</code></td><td>The document object to register the element to.</td></tr><tr><td colspan="1">bagTemplate</td><td>!<code>Element</code></td><td>The template for the <code>pb-r-bag</code>'s element DOM.</td></tr></table>
-
-
----

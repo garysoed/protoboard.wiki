@@ -26,6 +26,19 @@ Extracts the given template from the given document.
 **returns** !<code>Node</code>: The node in the template.
 
 ---
+### activateTemplate
+
+```javascript
+!Element activateTemplate(!Element template, !Document doc)
+```
+
+Activates the given teplate element.
+
+<table><tr><td colspan="1">template</td><td>!<code>Element</code></td><td>The template element.</td></tr><tr><td colspan="1">doc</td><td>!<code>Document</code></td><td>The document object to activate the template in.</td></tr></table>
+
+**returns** !<code>Element</code>: The activated template element.
+
+---
 ### nonNullFn
 
 ```javascript
@@ -66,16 +79,32 @@ condition.
 
 
 ---
-### makeGlobal
+### compare
 
 ```javascript
-makeGlobal(String namespace, Object= target)
+?number|undefined compare(Object a, Object b)
 ```
 
-Makes the given target to be globally available.
+A comparison function that handles every type.
 
-<table><tr><td colspan="1">namespace</td><td><code>String</code></td><td>The namespace of the target. This should be separated by '.'.</td></tr><tr><td colspan="1">target</td><td><code>Object</code>=</td><td>The target object to be made globally available.</td></tr></table>
+<table><tr><td colspan="1">a</td><td><code>Object</code></td><td>First object to compare.</td></tr><tr><td colspan="1">b</td><td><code>Object</code></td><td>Second object to compare.</td></tr></table>
 
+**returns** <code>?number</code>|<code>undefined</code>: -1 if the first object is smaller than the second, 0 if they are
+   equal, -1 if the second object is smaller than the first, or undefined if the two cannot 
+   be compared.
+
+---
+### toArray
+
+```javascript
+!Array toArray(!Object obj)
+```
+
+Converts the given "array like" object to array.
+
+<table><tr><td colspan="1">obj</td><td>!<code>Object</code></td><td>An array like object to convert.</td></tr></table>
+
+**returns** !<code>Array</code>: Array object converted from the given array like object.
 
 ---
 ### extendFn

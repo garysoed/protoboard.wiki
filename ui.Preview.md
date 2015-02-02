@@ -62,15 +62,3 @@ Called when the element is detached from the document.
 
 
 ---
-### register
-
-```javascript
-static register()
-```
-
-Registers `pb-u-preview` to the document.
-
-
-
-
----

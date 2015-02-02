@@ -8,10 +8,10 @@
 Provides decorator to make an element be a drop target for drag and drop.
 
 ```javascript
-new ability.Droppable(Boolean defaultValue)
+new ability.Droppable()
 ```
 
-<table><tr><td colspan="1">defaultValue</td><td><code>Boolean</code></td><td>True iff the ability should be enabled.</td></tr></table>
+
 
 ## Attributes
 <table>
@@ -21,14 +21,6 @@ new ability.Droppable(Boolean defaultValue)
 </tr>
 </table>
 
-## Properties
-<table>
-<tr>
-<td>name</td>
-<td><code>string</code></td>
-<td><b>readonly</b> The name of the ability. This is used as an ID to refer to the registered abilities.</td>
-</tr>
-</table>
 
 ## Methods
 ### setDefaultValue
@@ -101,6 +93,30 @@ trigger(!Element el, !Event event)
 Drop the last dragged element on the given element
 
 <table><tr><td colspan="1">el</td><td>!<code>Element</code></td><td>The element to drop the dragged element into.</td></tr><tr><td colspan="1">event</td><td>!<code>Event</code></td><td>Event object that triggered the call.</td></tr></table>
+
+
+---
+### register
+
+```javascript
+register(!Element el)
+```
+
+Registers the handlers for this ability to the given element.
+
+<table><tr><td colspan="1">el</td><td>!<code>Element</code></td><td>The element to register the ability to.</td></tr></table>
+
+
+---
+### \_\_unregister\_\_
+
+```javascript
+__unregister__(!Element el)
+```
+
+Unregisters the handlers for this ability from the given element.
+
+<table><tr><td colspan="1">el</td><td>!<code>Element</code></td><td>The element to unregister the ability from.</td></tr></table>
 
 
 ---

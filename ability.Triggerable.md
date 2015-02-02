@@ -16,10 +16,10 @@ Supported triggers:
 - `pb-dblclick`: Triggers when the element is double clicked.
 
 ```javascript
-new ability.Triggerable(Object= defaultValue, Array.<ability.Ability>= knownAbilities)
+new ability.Triggerable()
 ```
 
-<table><tr><td colspan="1">defaultValue</td><td><code>Object</code>=</td><td>An object with the triggerable type string as the key, and     the triggered ability's name as the value. These keys correspond to the element's     attributes. Defaults to empty object.</td></tr><tr><td colspan="1">knownAbilities</td><td><code>Array.</code>&lt;[[<code>ability.Ability</code>|ability.Ability]]&gt;=</td><td>A list of known abilities. This is used     when the element's attribute value is changed. Defaults to empty array.</td></tr></table>
+
 
 ## Attributes
 <table>

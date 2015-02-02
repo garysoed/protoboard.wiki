@@ -15,14 +15,6 @@ new ability.Ability()
 
 
 
-## Properties
-<table>
-<tr>
-<td>name</td>
-<td><code>string</code></td>
-<td><b>readonly</b> The name of the ability. This is used as an ID to refer to the registered abilities.</td>
-</tr>
-</table>
 
 ## Methods
 ### setDefaultValue
